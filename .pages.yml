@@ -29,7 +29,7 @@ content:
         label: Pièce
         type: select
         options:
-          values: [Salon, Cuisine, Chambre, "Salle d'eau", Entrée, Couloir, Extérieur]
+          values: [Salon, Cuisine, Chambre, "Salle d'eau", Entrée, "Cage d'escalier", Combles, Couloir, Extérieur]
       - name: alt
         label: "Description de la photo (lue par Google — aide au référencement)"
         type: text
