@@ -164,19 +164,34 @@ export default async function LocalPageRoute({
               ))}
             </ul>
           </div>
-          <aside className="h-fit rounded-2xl border border-line bg-white p-6 shadow-sm">
-            <p className="text-sm text-ink-soft">Tarif indicatif</p>
-            <p className="mt-1 font-serif text-3xl font-bold text-ink">{page.price}</p>
-            <p className="mt-3 text-sm text-ink-soft">
-              Le prix exact dépend de la surface et de l&apos;état des supports. Il figure ligne par
-              ligne sur votre devis, gratuit et sans engagement.
-            </p>
-            <div className="mt-5">
-              <BookingButton source={`local_${page.slug}_price`} action="form" variant="primary" withArrow className="w-full">
-                Obtenir mon devis
-              </BookingButton>
-            </div>
-          </aside>
+          <div className="space-y-6">
+            <aside className="h-fit rounded-2xl border border-line bg-white p-6 shadow-sm">
+              <p className="text-sm text-ink-soft">Tarif indicatif</p>
+              <p className="mt-1 font-serif text-3xl font-bold text-ink">{page.price}</p>
+              <p className="mt-3 text-sm text-ink-soft">
+                Le prix exact dépend de la surface et de l&apos;état des supports. Il figure ligne par
+                ligne sur votre devis, gratuit et sans engagement.
+              </p>
+              <div className="mt-5">
+                <BookingButton source={`local_${page.slug}_price`} action="form" variant="primary" withArrow className="w-full">
+                  Obtenir mon devis
+                </BookingButton>
+              </div>
+            </aside>
+            {page.heroPhoto && (
+              <figure className="overflow-hidden rounded-2xl border border-line bg-white">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={asset(page.heroPhoto.src)}
+                  alt={page.heroPhoto.alt}
+                  className="aspect-[4/5] w-full object-cover"
+                />
+                <figcaption className="px-4 py-2 text-xs text-ink-soft">
+                  {page.heroPhoto.caption}
+                </figcaption>
+              </figure>
+            )}
+          </div>
         </section>
 
         {/* Déroulé */}

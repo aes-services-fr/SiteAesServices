@@ -12,6 +12,7 @@ export type LocalPage = {
   steps: { title: string; text: string }[];
   forWho: string[]; // « Dans quels cas ? »
   price: string;
+  heroPhoto?: { src: string; alt: string; caption: string }; // photo de Sébastien au travail
   photos: string[]; // fragments de nom de fichier (content/realisations.json)
   beforeAfter: string[]; // fragments du nom de la photo « après »
   reviewAuthors: string[]; // avis mis en avant (content/avis.json)
@@ -51,6 +52,11 @@ export const localPages: LocalPage[] = [
       },
     ],
     price: "À partir de 20 €/m²",
+    heroPhoto: {
+      src: "/images/chantier-ratissage.jpg",
+      alt: "Sébastien Joaquim ratisse un mur à la lisseuse, peintre en bâtiment à Bourges",
+      caption: "Ratissage d'un mur à Bourges",
+    },
     photos: ["IMG_2068", "IMG_7587", "IMG_7775", "52438BFC", "A2439E8A", "18729B2F"],
     beforeAfter: ["041D4FBB", "818087FC", "5EAED12A"],
     reviewAuthors: ["Laure Mourlin", "Lilou Pasquet", "Frédérique Allard"],
