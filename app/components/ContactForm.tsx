@@ -78,7 +78,7 @@ export function ContactForm() {
         <p className="font-serif text-lg font-bold text-ink">Demande envoyée !</p>
         <p className="max-w-xs text-sm text-ink-soft">
           {useApi
-            ? "Merci, nous avons bien reçu votre demande et vous recontactons sous 48h."
+            ? "Merci, nous avons bien reçu votre demande et vous recontactons sous 24h."
             : "Votre logiciel de messagerie va s'ouvrir. Si rien ne se passe, écrivez-nous à " +
               site.email +
               "."}
@@ -129,7 +129,7 @@ export function ContactForm() {
         </p>
       )}
       <p className="text-xs text-muted">
-        Champs marqués d&apos;un * obligatoires. Nous vous recontactons sous 48h.
+        Champs marqués d&apos;un * obligatoires. Nous vous recontactons sous 24h.
       </p>
     </form>
   );

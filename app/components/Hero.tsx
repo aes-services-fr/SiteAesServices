@@ -1,7 +1,7 @@
 "use client";
 
 import { motion, useReducedMotion, type Variants } from "framer-motion";
-import { site, has } from "../lib/site";
+import { site } from "../lib/site";
 import { asset } from "../lib/asset";
 import { BookingButton } from "./BookingButton";
 import { GoogleRating } from "./GoogleRating";
@@ -13,9 +13,7 @@ export function Hero() {
   const reduce = useReducedMotion();
   const valueProps = [
     "Devis gratuit",
-    has(site.experienceYears)
-      ? `Plus de ${site.experienceYears} ans d'expérience`
-      : "Travail soigné & garanti",
+    "Assuré RC Pro",
     "Artisan local de confiance",
   ];
 

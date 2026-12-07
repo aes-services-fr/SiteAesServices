@@ -114,7 +114,7 @@ export const site = {
   },
 
   // --- Certifications / assurances -------------------------------------------
-  certifications: [] as string[], // aucune certification/assurance à afficher pour le moment
+  certifications: ["Assurance RC Pro"] as string[], // assurances à afficher
 
   // --- Réseaux sociaux -------------------------------------------------------
   social: {

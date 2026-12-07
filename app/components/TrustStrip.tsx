@@ -16,7 +16,7 @@ export function TrustStrip() {
   const count = Number(site.google.reviewCount) || 0;
 
   const pillars: Pillar[] = [
-    { icon: CheckIcon, title: "Devis gratuit", sub: "Sans engagement, sous 48h" },
+    { icon: CheckIcon, title: "Devis gratuit", sub: "Sans engagement, sous 24h" },
     {
       icon: MapPinIcon,
       title: (
@@ -48,7 +48,7 @@ export function TrustStrip() {
     pillars.push({
       icon: AwardIcon,
       title: site.certifications[0],
-      sub: site.certifications.slice(1).join(" · ") || "Artisan certifié",
+      sub: site.certifications.slice(1).join(" · ") || "Vos chantiers sont couverts",
     });
   } else {
     pillars.push({
