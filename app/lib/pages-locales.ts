@@ -1,0 +1,326 @@
+// Pages détaillées par prestation (référencement local).
+// Chaque page ne reprend que des faits connus de l'entreprise : prestations,
+// tarifs « à partir de », zone d'intervention, avis et chantiers réels.
+
+export type LocalPage = {
+  slug: string; // adresse : /<slug>/
+  serviceId: string; // lien avec la carte de la section « Prestations »
+  title: string; // balise <title> (le nom de l'entreprise est ajouté)
+  description: string; // meta description
+  h1: string;
+  intro: string[];
+  steps: { title: string; text: string }[];
+  forWho: string[]; // « Dans quels cas ? »
+  price: string;
+  photos: string[]; // fragments de nom de fichier (content/realisations.json)
+  beforeAfter: string[]; // fragments du nom de la photo « après »
+  reviewAuthors: string[]; // avis mis en avant (content/avis.json)
+  faqs: { q: string; a: string }[];
+};
+
+export const localPages: LocalPage[] = [
+  {
+    slug: "ratissage-bourges",
+    serviceId: "ratissage-poncage",
+    title: "Ratissage de murs et plafonds à Bourges",
+    description:
+      "Ratissage et ponçage de murs et plafonds à Bourges et dans le Cher : supports lisses avant peinture. À partir de 20 €/m². Devis gratuit sous 24h.",
+    h1: "Ratissage de murs et plafonds à Bourges",
+    intro: [
+      "Le ratissage consiste à appliquer un enduit en une à deux couches sur un mur ou un plafond, puis à le poncer, pour obtenir une surface parfaitement lisse. C'est l'étape qui décide du rendu final : une peinture, même de qualité, ne cache ni les fissures, ni les anciens enduits abîmés, ni les traces de papier peint.",
+      "AES SERVICES réalise vos travaux de ratissage à Bourges et dans un rayon de 30 km, pour des pièces isolées comme pour des logements entiers.",
+    ],
+    forWho: [
+      "Après la dépose d'un papier peint ou d'un ancien revêtement",
+      "Murs ou plafonds fissurés, enduits dégradés ou irréguliers",
+      "Rénovation complète d'une pièce ou d'un logement avant peinture",
+      "Préparation d'une cuisine avant la pose du mobilier",
+    ],
+    steps: [
+      {
+        title: "Protection et préparation",
+        text: "Protection des sols et du mobilier, dépose du papier peint si besoin, rebouchage des trous et fissures.",
+      },
+      {
+        title: "Enduit en une à deux couches",
+        text: "Application de l'enduit selon l'état du support, pour retrouver des surfaces planes.",
+      },
+      {
+        title: "Ponçage et dépoussiérage",
+        text: "Ponçage soigné, puis nettoyage des poussières avant la sous-couche et la peinture.",
+      },
+    ],
+    price: "À partir de 20 €/m²",
+    photos: ["IMG_2068", "IMG_7587", "IMG_7775", "52438BFC", "A2439E8A", "18729B2F"],
+    beforeAfter: ["041D4FBB", "818087FC", "5EAED12A"],
+    reviewAuthors: ["Laure Mourlin", "Lilou Pasquet", "Frédérique Allard"],
+    faqs: [
+      {
+        q: "Le ratissage est-il toujours nécessaire avant de peindre ?",
+        a: "Non. Sur un support sain et régulier, une révision d'enduit et une sous-couche suffisent. Le ratissage devient utile quand les murs sont abîmés, fissurés ou marqués par un ancien revêtement. Lors du devis gratuit, on vous dit ce dont vos murs ont réellement besoin.",
+      },
+      {
+        q: "Peut-on ratisser et peindre dans la même intervention ?",
+        a: "Oui. Beaucoup de chantiers regroupent ratissage, ponçage et mise en peinture, avec un seul interlocuteur du début à la fin.",
+      },
+      {
+        q: "Combien coûte un ratissage ?",
+        a: "À partir de 20 €/m². Le tarif exact dépend de la surface et de l'état des supports : il figure ligne par ligne sur votre devis gratuit.",
+      },
+    ],
+  },
+  {
+    slug: "peinture-interieure-bourges",
+    serviceId: "mise-en-peinture",
+    title: "Peinture intérieure à Bourges",
+    description:
+      "Peintre en bâtiment à Bourges : peinture de murs et plafonds, impression et deux couches de finition. À partir de 20 €/m². Devis gratuit sous 24h.",
+    h1: "Peinture intérieure à Bourges et dans le Cher",
+    intro: [
+      "Une belle peinture intérieure se joue d'abord dans la préparation : impression, révision de l'enduit, deux couches de finition. C'est ce qui rend des murs et des plafonds nets et durables.",
+      "AES SERVICES intervient chez les particuliers et les professionnels à Bourges et dans un rayon de 30 km, pour une chambre, un séjour ou un logement complet. Le chantier est protégé, rangé chaque jour et nettoyé à la fin.",
+    ],
+    forWho: [
+      "Rafraîchir une pièce ou un logement entier",
+      "Repeindre avant un emménagement ou une location",
+      "Murs et plafonds après des travaux (placo, enduit, parquet)",
+      "Locaux professionnels : commerces, bureaux",
+    ],
+    steps: [
+      {
+        title: "Protection et préparation",
+        text: "Protection des sols et du mobilier, rebouchage, ponçage léger là où c'est nécessaire.",
+      },
+      {
+        title: "Impression",
+        text: "Sous-couche adaptée au support pour une accroche et une teinte régulières.",
+      },
+      {
+        title: "Deux couches de finition",
+        text: "Application soignée dans la teinte et la finition de votre choix, puis nettoyage du chantier.",
+      },
+    ],
+    price: "À partir de 20 €/m²",
+    photos: ["r14.jpg", "r27.jpg", "r50.jpg", "r51.jpg", "r54.jpg", "r40.jpg"],
+    beforeAfter: ["r37.jpg", "r40.jpg", "r29.jpg"],
+    reviewAuthors: ["Emma Nicaud", "Alice Millet", "Caroline Menge"],
+    faqs: [
+      {
+        q: "Fournissez-vous la peinture ?",
+        a: "Oui, nous fournissons des produits professionnels adaptés à chaque support. Nous pouvons aussi travailler avec vos produits si vous le souhaitez.",
+      },
+      {
+        q: "Combien de temps dure le chantier ?",
+        a: "Cela dépend de la surface et de l'état des supports. La durée estimée et le planning figurent sur votre devis avant le début des travaux.",
+      },
+      {
+        q: "Dois-je vider la pièce ?",
+        a: "Pas forcément. Le mobilier est déplacé et protégé. Pour un chantier complet, on vous indique à l'avance ce qu'il vaut mieux dégager.",
+      },
+    ],
+  },
+  {
+    slug: "bandes-placo-bourges",
+    serviceId: "bandes-placo",
+    title: "Pose de bandes à placo à Bourges",
+    description:
+      "Pose et traitement des bandes (joints) sur plaques de plâtre à Bourges et dans le Cher : base saine avant peinture. À partir de 10 €/m². Devis gratuit.",
+    h1: "Pose de bandes à placo à Bourges",
+    intro: [
+      "Sur une cloison ou un plafond en plaques de plâtre, les joints entre les plaques doivent être traités avant toute peinture : collage de la bande, enduit, ponçage. Un joint bien fait disparaît complètement sous la peinture.",
+      "AES SERVICES réalise ce travail à Bourges et dans un rayon de 30 km, pour des pièces neuves, des étages entiers ou des reprises ponctuelles.",
+    ],
+    forWho: [
+      "Cloisons et plafonds en plaques de plâtre neufs",
+      "Logement ou étage refait à neuf",
+      "Reprise de joints, par exemple autour d'une fenêtre de toit",
+      "Préparation avant ratissage et mise en peinture",
+    ],
+    steps: [
+      {
+        title: "Collage des bandes",
+        text: "Pose de la bande sur les joints entre les plaques et sur les angles.",
+      },
+      {
+        title: "Enduit de finition",
+        text: "Passes d'enduit pour noyer les joints et les vis, en effaçant les surépaisseurs.",
+      },
+      {
+        title: "Ponçage",
+        text: "Ponçage de l'ensemble pour une surface prête à recevoir la sous-couche.",
+      },
+    ],
+    price: "À partir de 10 €/m²",
+    photos: ["IMG_2404", "69D76BD7", "2FFE2C3A", "IMG_2285", "2306BCA4", "IMG_2068"],
+    beforeAfter: [],
+    reviewAuthors: ["Caroline Menge", "Lilou Pasquet", "Laure Mourlin"],
+    faqs: [
+      {
+        q: "Pouvez-vous aussi peindre après la pose des bandes ?",
+        a: "Oui. Bandes, ponçage, sous-couche et peinture peuvent être faits dans le même chantier, avec un seul interlocuteur.",
+      },
+      {
+        q: "Intervenez-vous pour une simple reprise de joints ?",
+        a: "Oui, pour une reprise ponctuelle comme pour un étage entier. Décrivez-nous le chantier pour obtenir un devis gratuit.",
+      },
+      {
+        q: "Combien coûte la pose de bandes à placo ?",
+        a: "À partir de 10 €/m². Le tarif exact figure sur votre devis, selon la surface et l'état des supports.",
+      },
+    ],
+  },
+  {
+    slug: "peinture-facade-cher",
+    serviceId: "peinture-exterieure",
+    title: "Peinture de façade et volets dans le Cher",
+    description:
+      "Peinture extérieure à Bourges et dans le Cher : façades, volets, clôtures et rambardes protégés contre les intempéries. Devis gratuit sous 24h.",
+    h1: "Peinture de façade et volets à Bourges et dans le Cher",
+    intro: [
+      "Une façade, des volets ou une clôture subissent la pluie, le soleil et le gel. Une peinture extérieure durable demande un support propre et sain : nettoyage, rattrapage de l'enduit si nécessaire, puis application d'une peinture adaptée.",
+      "AES SERVICES intervient sur les façades, volets, clôtures et rambardes à Bourges et dans un rayon de 30 km. Chaque chantier est chiffré sur devis gratuit, après étude de l'état du support.",
+    ],
+    forWho: [
+      "Façade écaillée ou peinture très ancienne",
+      "Volets, lucarnes, hublots et menuiseries extérieures",
+      "Clôtures et rambardes",
+      "Mise en valeur d'une maison avant une vente ou une location",
+    ],
+    steps: [
+      {
+        title: "Nettoyage du support",
+        text: "Lavage de la façade pour retirer salissures et parties qui s'effritent.",
+      },
+      {
+        title: "Rattrapage de l'enduit",
+        text: "Reprise des zones abîmées pour obtenir une base régulière.",
+      },
+      {
+        title: "Mise en peinture",
+        text: "Application d'une peinture extérieure protégeant durablement des intempéries.",
+      },
+    ],
+    price: "Sur devis",
+    photos: ["r22.jpg", "AFAE382C", "6EC6D516"],
+    beforeAfter: ["r22.jpg", "6B186399"],
+    reviewAuthors: ["Frédérique Allard", "Caroline Menge", "Laure Mourlin"],
+    faqs: [
+      {
+        q: "Pourquoi un devis sur mesure pour l'extérieur ?",
+        a: "L'état d'une façade varie beaucoup d'une maison à l'autre. Le devis, gratuit et sans engagement, tient compte de la surface, de l'état du support et des protections nécessaires.",
+      },
+      {
+        q: "Peut-on repeindre uniquement les volets ?",
+        a: "Oui : volets, portes, fenêtres ou rambardes peuvent être traités seuls, sans refaire toute la façade.",
+      },
+      {
+        q: "Intervenez-vous dans tout le Cher ?",
+        a: "Nous intervenons à Bourges et dans un rayon d'environ 30 km. Si votre commune n'est pas listée, contactez-nous : nous étudions chaque demande.",
+      },
+    ],
+  },
+  {
+    slug: "peinture-boiseries-bourges",
+    serviceId: "boiseries-menuiseries",
+    title: "Peinture de boiseries et menuiseries à Bourges",
+    description:
+      "Peinture de portes, volets, radiateurs et fenêtres à Bourges et dans le Cher : ponçage et finition durable. Devis gratuit sous 24h.",
+    h1: "Peinture de boiseries et menuiseries à Bourges",
+    intro: [
+      "Portes, encadrements, volets, radiateurs et fenêtres vieillissent vite : jaunissement, éclats, traces d'usage. Les repeindre redonne un coup de neuf à une pièce pour un coût raisonnable.",
+      "AES SERVICES ponce, prépare et repeint vos boiseries et menuiseries dans la finition de votre choix, à Bourges et dans un rayon de 30 km.",
+    ],
+    forWho: [
+      "Portes et encadrements jaunis ou abîmés",
+      "Volets, fenêtres, hublots",
+      "Radiateurs à repeindre",
+      "Rénovation d'une pièce en complément des murs",
+    ],
+    steps: [
+      {
+        title: "Ponçage",
+        text: "Ponçage des supports pour retirer les éclats et assurer l'accroche de la peinture.",
+      },
+      {
+        title: "Préparation et sous-couche",
+        text: "Rebouchage des défauts, dépoussiérage, sous-couche adaptée au support.",
+      },
+      {
+        title: "Finition",
+        text: "Application de la peinture dans la finition choisie, durable dans le temps.",
+      },
+    ],
+    price: "Sur devis",
+    photos: ["F3BD1D2C", "6EC6D516", "324F4D3B-CC87-4106-941C-FDB6E0B507BE.jpeg", "r52.jpg"],
+    beforeAfter: ["324F4D3B-CC87-4106-941C-FDB6E0B507BE-1"],
+    reviewAuthors: ["Emma Nicaud", "Alice Millet", "Lilou Pasquet"],
+    faqs: [
+      {
+        q: "Peut-on changer la couleur de mes portes ?",
+        a: "Oui. Nous vous conseillons sur les teintes et les finitions adaptées à votre pièce.",
+      },
+      {
+        q: "Peut-on repeindre des radiateurs ?",
+        a: "Oui, radiateurs, volets, portes et fenêtres font partie des supports que nous traitons. Précisez-le dans votre demande de devis.",
+      },
+      {
+        q: "Combien coûte la peinture de boiseries ?",
+        a: "Sur devis : le prix dépend du nombre d'éléments et de leur état. Le devis est gratuit et sans engagement.",
+      },
+    ],
+  },
+  {
+    slug: "decoration-peinture-bourges",
+    serviceId: "decoration-couleur",
+    title: "Décoration et mise en couleur à Bourges",
+    description:
+      "Murs d'accent et teintes personnalisées à Bourges : bleu canard, taupe, sauge, terracotta… Conseils couleurs et devis gratuit sous 24h.",
+    h1: "Décoration murale et mise en couleur à Bourges",
+    intro: [
+      "Un mur d'accent, une teinte profonde ou un soubassement coloré change l'ambiance d'une pièce. Le choix de la couleur compte autant que la qualité de la mise en œuvre.",
+      "AES SERVICES vous conseille sur les couleurs et les finitions, puis réalise les travaux à Bourges et dans un rayon de 30 km. Vous retrouvez ci-dessous des chantiers réels : bleu canard, taupe, vert sauge, terracotta, rose poudré.",
+    ],
+    forWho: [
+      "Créer un mur d'accent dans un séjour ou une chambre",
+      "Redonner du caractère à un couloir ou une entrée",
+      "Harmoniser les couleurs d'une cuisine ou d'une pièce de vie",
+      "Avoir un avis sur le choix des teintes avant de se décider",
+    ],
+    steps: [
+      {
+        title: "Conseil couleurs",
+        text: "On échange sur votre projet, la luminosité de la pièce et vos envies de teintes.",
+      },
+      {
+        title: "Préparation des murs",
+        text: "Supports lissés et protégés pour que la couleur soit uniforme.",
+      },
+      {
+        title: "Mise en couleur",
+        text: "Application soignée, avec des lignes nettes entre les teintes.",
+      },
+    ],
+    price: "Sur devis",
+    photos: ["r42.jpg", "r33.jpg", "r36.jpg", "r02.jpg", "r47.jpg", "r45.jpg"],
+    beforeAfter: ["818087FC", "324F4D3B-CC87-4106-941C-FDB6E0B507BE-1"],
+    reviewAuthors: ["Alice Millet", "Emma Nicaud", "Caroline Menge"],
+    faqs: [
+      {
+        q: "Pouvez-vous m'aider à choisir mes couleurs ?",
+        a: "Oui, les conseils couleurs et matériaux font partie de l'accompagnement. Nous en discutons lors de la prise de contact.",
+      },
+      {
+        q: "Un mur foncé rend-il une pièce plus petite ?",
+        a: "Cela dépend de la lumière naturelle et de la taille de la pièce. Nous en parlons avec vous avant de décider.",
+      },
+      {
+        q: "Combien coûte une mise en couleur ?",
+        a: "Sur devis, selon la surface, le nombre de teintes et l'état des murs. Le devis est gratuit et sans engagement.",
+      },
+    ],
+  },
+];
+
+export const pageSlugByService: Record<string, string> = Object.fromEntries(
+  localPages.map((p) => [p.serviceId, p.slug]),
+);

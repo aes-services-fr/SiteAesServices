@@ -57,3 +57,23 @@ content:
       - name: afterAlt
         label: "Description de la photo « après »"
         type: text
+
+  # --- Section "Avis clients" (témoignages affichés sur le site) -------------
+  # Copiez ici le texte des nouveaux avis Google : les 6 premiers sont visibles
+  # directement, les suivants derrière le bouton « Voir plus d'avis ».
+  - name: avis
+    label: "Avis clients (témoignages)"
+    type: file
+    path: content/avis.json
+    format: json
+    list: true
+    fields:
+      - name: author
+        label: "Prénom et nom"
+        type: string
+      - name: rating
+        label: "Note (1 à 5)"
+        type: number
+      - name: text
+        label: "Texte de l'avis"
+        type: text

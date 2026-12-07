@@ -15,7 +15,8 @@ const NAV = [
   { href: "#contact", label: "Contact" },
 ];
 
-export function Header() {
+export function Header({ home = true }: { home?: boolean } = {}) {
+  const pre = home ? "" : "/";
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
 
@@ -41,7 +42,7 @@ export function Header() {
           scrolled ? "h-14" : "h-16"
         }`}
       >
-        <a href="#top" aria-label={`${site.name}, accueil`} className="flex items-center">
+        <a href={home ? "#top" : "/"} aria-label={`${site.name}, accueil`} className="flex items-center">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src={asset("/images/logo.png")}
@@ -54,7 +55,7 @@ export function Header() {
           {NAV.map((item) => (
             <a
               key={item.href}
-              href={item.href}
+              href={item.href === "#contact" ? item.href : `${pre}${item.href}`}
               className="text-sm font-medium text-ink-soft transition-colors hover:text-ink"
             >
               {item.label}
@@ -94,7 +95,7 @@ export function Header() {
             {NAV.map((item) => (
               <a
                 key={item.href}
-                href={item.href}
+                href={item.href === "#contact" ? item.href : `${pre}${item.href}`}
                 onClick={() => setOpen(false)}
                 className="border-b border-line/60 py-3 text-base font-medium text-ink"
               >
