@@ -1,7 +1,9 @@
 "use client";
 
 import { motion, useReducedMotion, type Variants } from "framer-motion";
+import Link from "next/link";
 import { site } from "../lib/site";
+import { pageSlugByService } from "../lib/pages-locales";
 import { asset } from "../lib/asset";
 import { BookingButton } from "./BookingButton";
 import { GoogleRating } from "./GoogleRating";
@@ -100,22 +102,23 @@ export function Hero() {
         </motion.div>
 
         <motion.div variants={item} className="w-full max-w-3xl border-t border-white/15 pt-5">
-          <p className="mb-2 text-sm text-bg/70">Prestations et tarifs indicatifs :</p>
+          <p className="mb-2 text-sm text-bg/70">Nos prestations :</p>
           <ul className="flex flex-wrap gap-2">
             {[
-              ["Ratissage & ponçage", "dès 20 €/m²"],
-              ["Mise en peinture", "dès 20 €/m²"],
-              ["Bandes à placo", "dès 10 €/m²"],
-              ["Façades & boiseries", "sur devis"],
-            ].map(([name, price]) => (
-              <li key={name}>
-                <a
-                  href="#prestations"
-                  className="inline-flex gap-1.5 rounded-full bg-white/10 px-3.5 py-1.5 text-sm ring-1 ring-white/20 transition-colors hover:bg-white/20"
+              ["Ratissage & ponçage", "ratissage-poncage"],
+              ["Mise en peinture", "mise-en-peinture"],
+              ["Bandes à placo", "bandes-placo"],
+              ["Décoration & couleurs", "decoration-couleur"],
+              ["Boiseries", "boiseries-menuiseries"],
+              ["Façades & volets", "peinture-exterieure"],
+            ].map(([name, id]) => (
+              <li key={id}>
+                <Link
+                  href={pageSlugByService[id] ? `/${pageSlugByService[id]}/` : "#prestations"}
+                  className="inline-flex rounded-full bg-white/10 px-3.5 py-1.5 text-sm font-semibold ring-1 ring-white/20 transition-colors hover:bg-white/20"
                 >
-                  <span className="font-semibold">{name}</span>
-                  <span className="text-bg/75">{price}</span>
-                </a>
+                  {name}
+                </Link>
               </li>
             ))}
           </ul>
