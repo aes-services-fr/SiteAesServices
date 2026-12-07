@@ -1,5 +1,50 @@
 [
   {
+    "src": "/images/realisations/chambre-porte-verte-parquet.jpg",
+    "category": "Chambre",
+    "alt": "Chambre claire avec grande fenêtre, radiateur ancien et porte peinte en vert olive, peinture décorative"
+  },
+  {
+    "src": "/images/realisations/escalier-porte-verte-placard.jpg",
+    "category": "Cage d'escalier",
+    "alt": "Cage d'escalier en bois avec porte de placard sous l'escalier peinte en vert olive et mur terracotta au fond"
+  },
+  {
+    "src": "/images/realisations/escalier-porte-verte-moulures.jpg",
+    "category": "Cage d'escalier",
+    "alt": "Porte moulurée sous escalier et pan de mur peints en vert olive, murs beiges et escalier en bois"
+  },
+  {
+    "src": "/images/realisations/escalier-mur-terracotta.jpg",
+    "category": "Cage d'escalier",
+    "alt": "Cage d'escalier en bois avec mur peint en terracotta et plafond blanc, finitions nettes"
+  },
+  {
+    "src": "/images/realisations/escalier-terracotta-montee.jpg",
+    "category": "Cage d'escalier",
+    "alt": "Montée d'escalier en bois avec mur terracotta bien droit et plafond blanc"
+  },
+  {
+    "src": "/images/realisations/combles-mur-vert-poutres.jpg",
+    "category": "Combles",
+    "alt": "Pièce sous combles avec mur vert olive, poutres apparentes en bois et banquette, peinture décorative"
+  },
+  {
+    "src": "/images/realisations/combles-mur-vert-fenetre.jpg",
+    "category": "Combles",
+    "alt": "Mur vert olive sous combles avec petite fenêtre et poutres apparentes"
+  },
+  {
+    "src": "/images/realisations/combles-velux-vert-fonce.jpg",
+    "category": "Combles",
+    "alt": "Étage sous combles avec pan de mur vert foncé autour d'une fenêtre de toit"
+  },
+  {
+    "src": "/images/realisations/escalier-terracotta-rampe.jpg",
+    "category": "Cage d'escalier",
+    "alt": "Cage d'escalier avec mur terracotta, plafond blanc et marches en bois"
+  },
+  {
     "src": "/images/realisations/783B93C5-18AE-4886-BAF8-478F59542825_1_105_c-1.jpeg",
     "category": "Salon",
     "alt": "Homegym repeint tout en noir dans une dépendance (garage)"
@@ -146,7 +191,7 @@
   },
   {
     "src": "/images/realisations/IMG_1550-1.jpeg",
-    "category": "Entrée",
+    "category": "Cage d'escalier",
     "alt": "Cage d'escalier refaite à neuf"
   },
   {

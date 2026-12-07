@@ -1,18 +1,34 @@
 [
   {
-    "src": "/images/realisations/r42.jpg",
-    "alt": "Cuisine aux meubles vert sauge et mur terracotta, mise en couleur à Bourges"
+    "src": "/images/realisations/escalier-porte-verte-placard.jpg",
+    "alt": "Cage d'escalier en bois avec porte de placard sous l'escalier peinte en vert olive et mur terracotta au fond"
   },
   {
-    "src": "/images/realisations/r33.jpg",
-    "alt": "Séjour aux murs taupe avec entrée noire, peinture décorative à Bourges"
+    "src": "/images/realisations/escalier-mur-terracotta.jpg",
+    "alt": "Cage d'escalier en bois avec mur peint en terracotta et plafond blanc, finitions nettes"
   },
   {
-    "src": "/images/realisations/r36.jpg",
-    "alt": "Chambre repeinte en rose poudré, peinture décorative à Bourges"
+    "src": "/images/realisations/combles-mur-vert-poutres.jpg",
+    "alt": "Pièce sous combles avec mur vert olive, poutres apparentes en bois et banquette, peinture décorative"
   },
   {
-    "src": "/images/realisations/r02.jpg",
-    "alt": "Dressing sous escalier peint en bleu canard, mise en couleur à Bourges"
+    "src": "/images/realisations/combles-mur-vert-fenetre.jpg",
+    "alt": "Mur vert olive sous combles avec petite fenêtre et poutres apparentes"
+  },
+  {
+    "src": "/images/realisations/escalier-porte-verte-moulures.jpg",
+    "alt": "Porte moulurée sous escalier et pan de mur peints en vert olive, murs beiges et escalier en bois"
+  },
+  {
+    "src": "/images/realisations/combles-velux-vert-fonce.jpg",
+    "alt": "Étage sous combles avec pan de mur vert foncé autour d'une fenêtre de toit"
+  },
+  {
+    "src": "/images/realisations/chambre-porte-verte-parquet.jpg",
+    "alt": "Chambre claire avec grande fenêtre, radiateur ancien et porte peinte en vert olive, peinture décorative"
+  },
+  {
+    "src": "/images/realisations/escalier-terracotta-montee.jpg",
+    "alt": "Montée d'escalier en bois avec mur terracotta bien droit et plafond blanc"
   }
 ]

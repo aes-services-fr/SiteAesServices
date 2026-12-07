@@ -26,6 +26,8 @@ export type GalleryCategory =
   | "Chambre"
   | "Salle d'eau"
   | "Entrée"
+  | "Cage d'escalier"
+  | "Combles"
   | "Couloir"
   | "Extérieur";
 
@@ -219,6 +221,8 @@ export const galleryCategories: GalleryCategory[] = [
   "Chambre",
   "Salle d'eau",
   "Entrée",
+  "Cage d'escalier",
+  "Combles",
   "Couloir",
   "Extérieur",
 ];
