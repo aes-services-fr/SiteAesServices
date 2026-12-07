@@ -77,3 +77,19 @@ content:
       - name: text
         label: "Texte de l'avis"
         type: text
+
+  # --- Section "Décoration d'intérieur" (photos des projets avec la décoratrice) ---
+  # Ajoutez ici vos photos de projets déco : elles s'affichent sous les 3 étapes.
+  - name: decoration
+    label: "Décoration d'intérieur — photos"
+    type: file
+    path: content/decoration.json
+    format: json
+    list: true
+    fields:
+      - name: src
+        label: Photo
+        type: image
+      - name: alt
+        label: "Description de la photo (lue par Google — aide au référencement)"
+        type: text
