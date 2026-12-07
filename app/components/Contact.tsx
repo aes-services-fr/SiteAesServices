@@ -114,7 +114,7 @@ export function Contact() {
                 withIcon
                 className="w-full"
               >
-                Être rappelé au {site.phoneDisplay}
+                Appeler maintenant : {site.phoneDisplay}
               </BookingButton>
             </div>
           </div>
