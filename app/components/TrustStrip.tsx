@@ -48,7 +48,7 @@ export function TrustStrip() {
     pillars.push({
       icon: AwardIcon,
       title: site.certifications[0],
-      sub: site.certifications.slice(1).join(" · ") || "Artisan certifié",
+      sub: site.certifications.slice(1).join(" · ") || "Vos chantiers sont couverts",
     });
   } else {
     pillars.push({
