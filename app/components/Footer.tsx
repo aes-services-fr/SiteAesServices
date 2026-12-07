@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { site } from "../lib/site";
+import { localPages } from "../lib/pages-locales";
 import { asset } from "../lib/asset";
 import { PhoneIcon, MailIcon, MapPinIcon, InstagramIcon, FacebookIcon } from "./icons";
 import { ManageCookiesButton } from "./Analytics";
@@ -73,6 +74,19 @@ export function Footer() {
           <p className="mt-4 text-sm text-bg/70">
             {site.areas.slice(0, 10).join(", ")} et alentours.
           </p>
+
+          <h3 className="mt-6 font-serif text-sm font-bold uppercase tracking-wide text-sage">
+            Prestations
+          </h3>
+          <ul className="mt-4 space-y-1.5 text-sm">
+            {localPages.map((lp) => (
+              <li key={lp.slug}>
+                <Link href={`/${lp.slug}/`} className="text-bg/70 hover:text-bg">
+                  {lp.title}
+                </Link>
+              </li>
+            ))}
+          </ul>
         </div>
       </div>
 

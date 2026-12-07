@@ -1,7 +1,9 @@
 "use client";
 
 import type { SVGProps, ReactNode } from "react";
+import Link from "next/link";
 import { services } from "../lib/site";
+import { pageSlugByService } from "../lib/pages-locales";
 import { BookingButton } from "./BookingButton";
 import {
   RollerIcon,
@@ -68,6 +70,14 @@ export function Services() {
               </h3>
 
               <p className="mt-1 text-sm text-ink-soft">{s.description}</p>
+              {pageSlugByService[s.id] && (
+                <Link
+                  href={`/${pageSlugByService[s.id]}/`}
+                  className="mt-2 self-start text-sm font-semibold text-ink underline decoration-accent underline-offset-4 hover:text-accent"
+                >
+                  En savoir plus sur cette prestation
+                </Link>
+              )}
 
               <div className="mt-auto flex items-center justify-between gap-3 pt-4">
                 <span className="text-sm font-semibold text-ink">{s.price}</span>

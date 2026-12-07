@@ -1,6 +1,23 @@
 import { site, reviews } from "../lib/site";
 import { GoogleRating } from "./GoogleRating";
 import { StarIcon } from "./icons";
+import type { Review } from "../lib/site";
+
+const VISIBLE = 6;
+
+function Card({ r }: { r: Review }) {
+  return (
+    <blockquote className="rounded-2xl bg-white p-5 shadow-sm transition-transform duration-200 hover:-translate-y-1">
+      <div className="flex gap-0.5 text-[#f5a623]">
+        {Array.from({ length: r.rating }).map((_, j) => (
+          <StarIcon key={j} className="text-sm" />
+        ))}
+      </div>
+      <p className="mt-2 text-sm leading-relaxed text-ink-soft">“{r.text}”</p>
+      <footer className="mt-3 text-sm font-semibold text-ink">{r.author}</footer>
+    </blockquote>
+  );
+}
 
 // Reviews section on a full-width charcoal band (marks a section change), with
 // white review cards.
@@ -23,26 +40,25 @@ export function Reviews() {
         </p>
 
         {reviews.length > 0 && (
-          <div className="mt-10 grid gap-4 text-left sm:grid-cols-2 lg:grid-cols-3">
-            {reviews.map((r, i) => (
-              <blockquote
-                key={i}
-                className="rounded-2xl bg-white p-5 shadow-sm transition-transform duration-200 hover:-translate-y-1"
-              >
-                <div className="flex gap-0.5 text-[#f5a623]">
-                  {Array.from({ length: r.rating }).map((_, j) => (
-                    <StarIcon key={j} className="text-sm" />
+          <>
+            <div className="mt-10 grid gap-4 text-left sm:grid-cols-2 lg:grid-cols-3">
+              {reviews.slice(0, VISIBLE).map((r, i) => (
+                <Card key={i} r={r} />
+              ))}
+            </div>
+            {reviews.length > VISIBLE && (
+              <details className="group mt-4">
+                <summary className="mx-auto inline-flex cursor-pointer list-none items-center gap-2 rounded-full px-6 py-3 text-sm font-semibold text-bg ring-1 ring-white/30 transition-colors hover:bg-white/10 group-open:hidden">
+                  Voir plus d&apos;avis ({reviews.length - VISIBLE})
+                </summary>
+                <div className="grid gap-4 text-left sm:grid-cols-2 lg:grid-cols-3">
+                  {reviews.slice(VISIBLE).map((r, i) => (
+                    <Card key={i} r={r} />
                   ))}
                 </div>
-                <p className="mt-2 text-sm leading-relaxed text-ink-soft">
-                  “{r.text}”
-                </p>
-                <footer className="mt-3 text-sm font-semibold text-ink">
-                  {r.author}
-                </footer>
-              </blockquote>
-            ))}
-          </div>
+              </details>
+            )}
+          </>
         )}
 
         {site.google.reviewUrl && (

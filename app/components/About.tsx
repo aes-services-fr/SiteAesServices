@@ -15,15 +15,29 @@ export function About() {
   return (
     <section id="a-propos" className="bg-bg-soft py-20">
       <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-2">
-        {/* Portrait */}
-        <div className="relative mx-auto aspect-[4/5] w-full max-w-sm overflow-hidden rounded-3xl bg-bg-soft lg:max-w-md">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src={asset("/images/portrait.jpg")}
-            alt={`${has(site.artisanName) ? site.artisanName + ", " : ""}peintre en bâtiment AES SERVICES à ${site.city}`}
-            className="h-full w-full object-cover"
-            loading="lazy"
-          />
+        {/* Portrait + photo de chantier */}
+        <div className="mx-auto w-full max-w-sm space-y-4 lg:max-w-md">
+          <div className="relative aspect-[4/5] w-full overflow-hidden rounded-3xl bg-bg-soft">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={asset("/images/portrait.jpg")}
+              alt={`${has(site.artisanName) ? site.artisanName + ", " : ""}peintre en bâtiment AES SERVICES à ${site.city}`}
+              className="h-full w-full object-cover"
+              loading="lazy"
+            />
+          </div>
+          <figure className="overflow-hidden rounded-2xl">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={asset("/images/chantier-ratissage.jpg")}
+              alt={`${has(site.artisanName) ? site.artisanName + " " : ""}ratisse un mur à la lisseuse, peintre en bâtiment à ${site.city}`}
+              className="aspect-[3/2] w-full object-cover object-[50%_38%]"
+              loading="lazy"
+            />
+            <figcaption className="bg-white px-4 py-2 text-xs text-ink-soft">
+              Ratissage d&apos;un mur à {site.city}
+            </figcaption>
+          </figure>
         </div>
 
         <div>
