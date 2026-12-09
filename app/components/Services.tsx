@@ -10,7 +10,6 @@ import {
   TrowelIcon,
   PanelIcon,
   PaletteIcon,
-  DoorIcon,
   HouseIcon,
   FloorIcon,
 } from "./icons";
@@ -21,7 +20,6 @@ const SERVICE_ICONS: Record<string, (p: SVGProps<SVGSVGElement>) => ReactNode> =
   "ratissage-poncage": TrowelIcon,
   "bandes-placo": PanelIcon,
   "decoration-couleur": PaletteIcon,
-  "boiseries-menuiseries": DoorIcon,
   "peinture-exterieure": HouseIcon,
   "pose-de-sol": FloorIcon,
 };
