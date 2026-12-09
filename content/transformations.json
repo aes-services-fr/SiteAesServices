@@ -1,5 +1,26 @@
 [
   {
+    "title": "Cage d'escalier terracotta",
+    "before": "/images/realisations/ba-escalier-avant.jpg",
+    "after": "/images/realisations/ba-escalier-apres.jpg",
+    "beforeAlt": "Cage d'escalier avec papier peint ancien, escalier protégé avant les travaux",
+    "afterAlt": "Cage d'escalier repeinte en terracotta, escalier en chêne et sol neuf"
+  },
+  {
+    "title": "Combles vert olive",
+    "before": "/images/realisations/ba-combles-canape-avant.jpg",
+    "after": "/images/realisations/ba-combles-canape-apres.jpg",
+    "beforeAlt": "Combles avant travaux, sol et poutres protégés",
+    "afterAlt": "Combles repeints : mur vert olive, poutre apparente et plinthes blanches"
+  },
+  {
+    "title": "Combles et fenêtre de toit",
+    "before": "/images/realisations/ba-combles-velux-avant.jpg",
+    "after": "/images/realisations/ba-combles-velux-apres.jpg",
+    "beforeAlt": "Combles avant peinture, fenêtre de toit et poutre protégée",
+    "afterAlt": "Combles peints en vert foncé autour de la fenêtre de toit"
+  },
+  {
     "title": "Couloir Terracotta",
     "before": "/images/realisations/B48A4F1E-DE47-40DB-A372-CBB7300E4DA8_1_102_o.jpeg",
     "after": "/images/realisations/818087FC-3631-4B06-82D5-E49B057D216E_1_102_o.jpeg",
