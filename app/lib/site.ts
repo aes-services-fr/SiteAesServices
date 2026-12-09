@@ -278,6 +278,42 @@ export const chantierVideos: ChantierVideo[] = [
     label: "Mise en couleur",
     alt: "Mise en peinture et application de couleur sur un mur, peintre à Bourges",
   },
+  {
+    src: "/videos/ratissage-piece.mp4",
+    poster: "/videos/ratissage-piece.jpg",
+    label: "Ratissage d'une pièce",
+    alt: "Ratissage complet d'un mur à l'enduit dans une pièce, peintre en bâtiment à Bourges",
+  },
+  {
+    src: "/videos/enduit-reprises.mp4",
+    poster: "/videos/enduit-reprises.jpg",
+    label: "Enduit & reprises",
+    alt: "Préparation de l'enduit et reprises sur les murs avant peinture, peintre à Bourges",
+  },
+  {
+    src: "/videos/peinture-combles.mp4",
+    poster: "/videos/peinture-combles.jpg",
+    label: "Peinture des combles",
+    alt: "Peinture d'un mur et d'un rampant de combles en vert, peintre en bâtiment à Bourges",
+  },
+  {
+    src: "/videos/peinture-porte.mp4",
+    poster: "/videos/peinture-porte.jpg",
+    label: "Peinture des boiseries",
+    alt: "Peinture d'une porte et de son encadrement en vert olive, peintre à Bourges",
+  },
+  {
+    src: "/videos/pose-sol.mp4",
+    poster: "/videos/pose-sol.jpg",
+    label: "Pose de sol",
+    alt: "Pose d'un sol dans une pièce après les travaux de peinture, Bourges",
+  },
+  {
+    src: "/videos/pose-sol-couloir.mp4",
+    poster: "/videos/pose-sol-couloir.jpg",
+    label: "Pose de sol (couloir)",
+    alt: "Pose d'un sol dans un couloir, chantier de rénovation à Bourges",
+  },
 ];
 
 // --- FAQ ---------------------------------------------------------------------
