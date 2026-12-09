@@ -1,38 +1,34 @@
 [
   {
-    "src": "/images/realisations/escalier-chene-terracotta-vert.jpg",
-    "alt": "Cage d'escalier en chêne : mur terracotta, porte de placard vert olive, murs clairs et sol stratifié neuf"
-  },
-  {
-    "src": "/images/realisations/escalier-porte-verte-placard.jpg",
-    "alt": "Cage d'escalier en bois avec porte de placard sous l'escalier peinte en vert olive et mur terracotta au fond"
-  },
-  {
-    "src": "/images/realisations/escalier-mur-terracotta.jpg",
-    "alt": "Cage d'escalier en bois avec mur peint en terracotta et plafond blanc, finitions nettes"
-  },
-  {
     "src": "/images/realisations/combles-mur-vert-poutres.jpg",
     "alt": "Pièce sous combles avec mur vert olive, poutres apparentes en bois et banquette, peinture décorative"
   },
   {
-    "src": "/images/realisations/combles-mur-vert-fenetre.jpg",
-    "alt": "Mur vert olive sous combles avec petite fenêtre et poutres apparentes"
-  },
-  {
-    "src": "/images/realisations/escalier-porte-verte-moulures.jpg",
-    "alt": "Porte moulurée sous escalier et pan de mur peints en vert olive, murs beiges et escalier en bois"
+    "src": "/images/realisations/escalier-chene-terracotta-vert.jpg",
+    "alt": "Cage d'escalier en chêne : mur terracotta, porte de placard vert olive, murs clairs et sol stratifié neuf"
   },
   {
     "src": "/images/realisations/combles-velux-vert-fonce.jpg",
     "alt": "Étage sous combles avec pan de mur vert foncé autour d'une fenêtre de toit"
   },
   {
-    "src": "/images/realisations/chambre-porte-verte-parquet.jpg",
-    "alt": "Chambre claire avec grande fenêtre, radiateur ancien et porte peinte en vert olive, peinture décorative"
+    "src": "/images/realisations/escalier-mur-terracotta.jpg",
+    "alt": "Cage d'escalier en bois avec mur peint en terracotta et plafond blanc, finitions nettes"
   },
   {
-    "src": "/images/realisations/escalier-terracotta-montee.jpg",
-    "alt": "Montée d'escalier en bois avec mur terracotta bien droit et plafond blanc"
+    "src": "/images/realisations/chambre-bleue-lit-arche.jpg",
+    "alt": "Chambre avec plafond bleu marine, mur d'accent en arche bleu et murs beiges, peinture décorative"
+  },
+  {
+    "src": "/images/realisations/chambre-bleue-arche-mur.jpg",
+    "alt": "Mur d'accent en arche bleu marine derrière une tête de lit, plafond bleu marine, peintre à Bourges"
+  },
+  {
+    "src": "/images/realisations/chambre-bleue-porte-arrondie.jpg",
+    "alt": "Porte bleu marine dans un encadrement arrondi peint en bleu sur mur beige, peinture décorative"
+  },
+  {
+    "src": "/images/realisations/chambre-bleue-armoire-porte.jpg",
+    "alt": "Chambre avec plafond bleu marine, murs beiges et porte bleue à encadrement arrondi, finitions soignées"
   }
 ]
