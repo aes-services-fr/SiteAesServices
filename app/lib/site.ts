@@ -191,9 +191,9 @@ export const services: Service[] = [
   },
   {
     id: "decoration-couleur",
-    title: "Décoration & mise en couleur",
+    title: "Projet déco complet",
     description:
-      "Murs d'accent et teintes personnalisées (bleu canard, taupe, sauge…) pour donner du caractère à vos pièces.",
+      "Conseil couleurs, murs d'accent et teintes personnalisées (bleu canard, taupe, sauge…), du projet jusqu'au chantier.",
     price: "Sur devis",
     category: "Décoration",
   },
@@ -202,7 +202,7 @@ export const services: Service[] = [
     title: "Pose de sol",
     description:
       "Parquet stratifié, lames PVC clipsables : un sol neuf posé proprement, en complément de vos travaux de peinture.",
-    price: "Sur devis",
+    price: "À partir de 40 €/m²",
     category: "Intérieur",
   },
   {
@@ -299,7 +299,7 @@ export const chantierVideos: ChantierVideo[] = [
   {
     src: "/videos/peinture-porte.mp4",
     poster: "/videos/peinture-porte.jpg",
-    label: "Peinture des boiseries",
+    label: "Peinture d'une porte",
     alt: "Peinture d'une porte et de son encadrement en vert olive, peintre à Bourges",
   },
   {

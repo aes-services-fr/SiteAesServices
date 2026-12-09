@@ -93,8 +93,8 @@ export function Hero() {
         </motion.h1>
 
         <motion.p variants={item} className="max-w-xl text-lg text-bg/80 xl:max-w-none">
-          Peinture intérieure et extérieure, boiseries et finitions
-          décoratives. Un travail propre, des délais tenus et un devis gratuit
+          Peinture intérieure et extérieure, pose de sol et
+          finitions décoratives. Un travail propre, des délais tenus et un devis gratuit
           sans engagement.
         </motion.p>
 
