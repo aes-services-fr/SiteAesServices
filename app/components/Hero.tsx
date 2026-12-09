@@ -31,6 +31,16 @@ export function Hero() {
   return (
     <section id="top" className="relative isolate overflow-hidden bg-ink text-bg">
       {/* Signature photo */}
+      {/* Portrait de Sébastien : panneau de gauche (ordinateur uniquement) */}
+      <div className="absolute inset-y-0 left-0 -z-20 hidden w-[58%] md:block">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src={asset("/images/hero-travail.jpg")}
+          alt="Sébastien en plein ratissage d'un mur, peintre en bâtiment AES SERVICES à Bourges"
+          className="h-full w-full object-cover object-[50%_35%] [mask-image:linear-gradient(270deg,transparent,#000_42%)]"
+          fetchPriority="high"
+        />
+      </div>
       {/* Signature photo: full on mobile, right-hand panel on desktop */}
       <div className="absolute inset-y-0 right-0 -z-20 w-full md:w-[60%]">
         {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -55,7 +65,7 @@ export function Hero() {
         className="absolute inset-0 -z-10 hidden md:block"
         style={{
           background:
-            "linear-gradient(180deg, transparent 70%, color-mix(in srgb, var(--color-ink) 70%, transparent) 100%)",
+            "linear-gradient(90deg, color-mix(in srgb, var(--color-ink) 72%, transparent) 0%, color-mix(in srgb, var(--color-ink) 58%, transparent) 40%, transparent 62%), linear-gradient(180deg, transparent 70%, color-mix(in srgb, var(--color-ink) 70%, transparent) 100%)",
         }}
       />
 
