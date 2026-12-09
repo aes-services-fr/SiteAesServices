@@ -190,6 +190,14 @@ export const services: Service[] = [
     category: "Intérieur",
   },
   {
+    id: "pose-de-sol",
+    title: "Pose de sol",
+    description:
+      "Parquet stratifié, lames PVC clipsables : un sol neuf posé proprement, en complément de vos travaux de peinture.",
+    price: "Sur devis",
+    category: "Intérieur",
+  },
+  {
     id: "decoration-couleur",
     title: "Décoration & mise en couleur",
     description:
