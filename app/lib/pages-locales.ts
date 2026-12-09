@@ -275,6 +275,64 @@ export const localPages: LocalPage[] = [
       },
     ],
   },
+  {
+    slug: "pose-de-sol-bourges",
+    serviceId: "pose-de-sol",
+    title: "Pose de sol à Bourges : parquet stratifié et lames PVC",
+    description:
+      "Pose de parquet stratifié et de lames PVC clipsables à Bourges et dans le Cher, en complément de vos travaux de peinture. Devis gratuit sous 24h.",
+    h1: "Pose de sol à Bourges : parquet stratifié et lames PVC clipsables",
+    intro: [
+      "Après la peinture, le sol donne le ton final d'une pièce. AES SERVICES pose parquet stratifié et lames PVC clipsables, pour un résultat net et durable.",
+      "Le gros avantage : un seul artisan pour les murs et le sol. Vous gagnez du temps et vous évitez de coordonner plusieurs intervenants. Nous intervenons à Bourges et dans un rayon de 30 km.",
+    ],
+    forWho: [
+      "Rénover le sol d'une chambre, d'un salon, d'un couloir ou d'une entrée",
+      "Enchaîner peinture et pose de sol avec le même artisan",
+      "Remplacer un ancien revêtement par un parquet stratifié ou des lames PVC clipsables",
+      "Hésiter sur le type de sol à choisir et avoir un conseil avant de décider",
+    ],
+    steps: [
+      {
+        title: "Devis gratuit",
+        text: "On échange sur votre projet, la pièce et le type de sol qui vous convient. Réponse sous 24h.",
+      },
+      {
+        title: "Pose du sol",
+        text: "Pose soignée des lames clipsables, avec des découpes propres et des finitions nettes.",
+      },
+      {
+        title: "Finitions",
+        text: "Contrôle final de la pièce, avec une cohérence entre le sol et la peinture des murs.",
+      },
+    ],
+    price: "Sur devis",
+    photos: [
+      "escalier-chene-terracotta-vert.jpg",
+      "chambre-porte-verte-parquet.jpg",
+      "2306BCA4-3220-4729-A996-EFA839B5A7D5",
+    ],
+    beforeAfter: [],
+    reviewAuthors: [],
+    faqs: [
+      {
+        q: "Quels types de sol posez-vous ?",
+        a: "Du parquet stratifié et des lames PVC clipsables. Nous ne posons ni moquette ni lino, mais nous pouvons vous conseiller un revêtement clipsable qui répond à votre besoin.",
+      },
+      {
+        q: "Puis-je combiner peinture et pose de sol ?",
+        a: "Oui, c'est même conseillé : un seul artisan pour toute la rénovation d'une pièce, avec un devis unique.",
+      },
+      {
+        q: "Combien coûte une pose de sol ?",
+        a: "Sur devis, selon la surface, la pièce et le revêtement choisi. Le devis est gratuit et sans engagement.",
+      },
+      {
+        q: "Intervenez-vous près de chez moi ?",
+        a: "Nous intervenons à Bourges et dans un rayon de 30 km, dans le Cher.",
+      },
+    ],
+  },
 ];
 
 export const pageSlugByService: Record<string, string> = Object.fromEntries(
