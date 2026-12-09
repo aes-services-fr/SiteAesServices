@@ -1,5 +1,25 @@
 [
   {
+    "src": "/images/realisations/chambre-bleue-lit-arche.jpg",
+    "alt": "Chambre avec plafond bleu marine, mur d'accent en arche bleu et murs beiges, peinture décorative",
+    "category": "Chambre"
+  },
+  {
+    "src": "/images/realisations/chambre-bleue-arche-mur.jpg",
+    "alt": "Mur d'accent en arche bleu marine derrière une tête de lit, plafond bleu marine, peintre à Bourges",
+    "category": "Chambre"
+  },
+  {
+    "src": "/images/realisations/chambre-bleue-porte-arrondie.jpg",
+    "alt": "Porte bleu marine dans un encadrement arrondi peint en bleu sur mur beige, peinture décorative",
+    "category": "Chambre"
+  },
+  {
+    "src": "/images/realisations/chambre-bleue-armoire-porte.jpg",
+    "alt": "Chambre avec plafond bleu marine, murs beiges et porte bleue à encadrement arrondi, finitions soignées",
+    "category": "Chambre"
+  },
+  {
     "src": "/images/realisations/escalier-chene-terracotta-vert.jpg",
     "alt": "Cage d'escalier en chêne : mur terracotta, porte de placard vert olive, murs clairs et sol stratifié neuf",
     "category": "Cage d'escalier"
