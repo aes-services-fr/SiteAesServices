@@ -31,20 +31,31 @@ export function Hero() {
   return (
     <section id="top" className="relative isolate overflow-hidden bg-ink text-bg">
       {/* Signature photo */}
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img
-        src={asset("/images/hero-couloir.jpg")}
-        alt="Couloir repeint par AES SERVICES à Bourges : soubassement bleu foncé, murs clairs, finitions soignées"
-        className="absolute inset-0 -z-20 h-full w-full object-cover animate-kenburns"
-        fetchPriority="high"
-      />
-      {/* Scrim + sage glow */}
+      {/* Signature photo: full on mobile, right-hand panel on desktop */}
+      <div className="absolute inset-y-0 right-0 -z-20 w-full md:w-[58%]">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src={asset("/images/hero-escalier.jpg")}
+          alt="Cage d'escalier repeinte par AES SERVICES à Bourges : mur terracotta, porte vert olive, sol neuf"
+          className="h-full w-full object-cover object-[50%_65%] md:[mask-image:linear-gradient(90deg,transparent,#000_20%)]"
+          fetchPriority="high"
+        />
+      </div>
+      {/* Scrim: mobile = text readability over the photo; desktop = light bottom fade only */}
       <div
         aria-hidden
-        className="absolute inset-0 -z-10"
+        className="absolute inset-0 -z-10 md:hidden"
         style={{
           background:
-            "linear-gradient(90deg, color-mix(in srgb, var(--color-ink) 86%, transparent) 0%, color-mix(in srgb, var(--color-ink) 62%, transparent) 45%, color-mix(in srgb, var(--color-ink) 18%, transparent) 100%), linear-gradient(180deg, transparent 65%, color-mix(in srgb, var(--color-ink) 80%, transparent) 100%)",
+            "linear-gradient(180deg, color-mix(in srgb, var(--color-ink) 42%, transparent) 0%, color-mix(in srgb, var(--color-ink) 58%, transparent) 55%, color-mix(in srgb, var(--color-ink) 88%, transparent) 100%)",
+        }}
+      />
+      <div
+        aria-hidden
+        className="absolute inset-0 -z-10 hidden md:block"
+        style={{
+          background:
+            "linear-gradient(180deg, transparent 70%, color-mix(in srgb, var(--color-ink) 70%, transparent) 100%)",
         }}
       />
 
