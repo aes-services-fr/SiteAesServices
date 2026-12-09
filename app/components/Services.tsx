@@ -12,6 +12,7 @@ import {
   PaletteIcon,
   DoorIcon,
   HouseIcon,
+  FloorIcon,
 } from "./icons";
 
 // One icon per service (keyed by service id).
@@ -22,6 +23,7 @@ const SERVICE_ICONS: Record<string, (p: SVGProps<SVGSVGElement>) => ReactNode> =
   "decoration-couleur": PaletteIcon,
   "boiseries-menuiseries": DoorIcon,
   "peinture-exterieure": HouseIcon,
+  "pose-de-sol": FloorIcon,
 };
 
 // Services grid. Descriptions are always visible (no tap needed) and each
