@@ -129,7 +129,7 @@ export function Hero() {
               ["Ratissage & ponçage", "ratissage-poncage"],
               ["Mise en peinture", "mise-en-peinture"],
               ["Bandes à placo", "bandes-placo"],
-              ["Décoration & couleurs", "decoration-couleur"],
+              ["Projet déco complet", "decoration-couleur"],
               ["Pose de sol", "pose-de-sol"],
               ["Façades & volets", "peinture-exterieure"],
             ].map(([name, id]) => (
