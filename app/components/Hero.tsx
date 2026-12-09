@@ -45,7 +45,7 @@ export function Hero() {
       <div className="absolute inset-y-0 left-0 -z-[15] hidden w-[40%] xl:block">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src={asset("/images/hero-portrait.jpg")}
+          src={asset("/images/hero-portrait-flou.jpg")}
           alt="Sébastien, peintre en bâtiment AES SERVICES à Bourges"
           className="h-full w-full object-cover object-[50%_18%] [mask-image:linear-gradient(270deg,transparent,#000_45%)]"
           fetchPriority="high"
