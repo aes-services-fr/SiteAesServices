@@ -32,12 +32,12 @@ export function Hero() {
     <section id="top" className="relative isolate overflow-hidden bg-ink text-bg">
       {/* Signature photo */}
       {/* Signature photo: full on mobile, right-hand panel on desktop */}
-      <div className="absolute inset-y-0 right-0 -z-20 w-full md:w-[58%]">
+      <div className="absolute inset-y-0 right-0 -z-20 w-full md:w-[60%]">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={asset("/images/hero-escalier.jpg")}
           alt="Cage d'escalier repeinte par AES SERVICES à Bourges : mur terracotta, porte vert olive, sol neuf"
-          className="h-full w-full object-cover object-[50%_65%] md:[mask-image:linear-gradient(90deg,transparent,#000_20%)]"
+          className="h-full w-full object-cover object-center md:[mask-image:linear-gradient(90deg,transparent,#000_20%)]"
           fetchPriority="high"
         />
       </div>

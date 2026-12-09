@@ -34,6 +34,10 @@ async function walk(dir) {
 
 async function optimize(file) {
   const stat = await fs.stat(file);
+  // Bannière d'accueil (hero-*) : gardée en pleine qualité, déjà optimisée à la main.
+  if (path.basename(file).startsWith("hero")) {
+    return { file, skipped: true };
+  }
   if (stat.size < MIN_SIZE_BYTES) {
     return { file, skipped: true };
   }
