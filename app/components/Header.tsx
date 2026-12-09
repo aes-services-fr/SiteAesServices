@@ -9,8 +9,8 @@ import { MenuIcon, CloseIcon, PhoneIcon } from "./icons";
 
 const NAV = [
   { href: "#prestations", label: "Prestations" },
-  { href: "#realisations", label: "Réalisations" },
   { href: "#avis", label: "Avis" },
+  { href: "#realisations", label: "Réalisations" },
   { href: "#faq", label: "FAQ" },
   { href: "#contact", label: "Contact" },
 ];
@@ -77,15 +77,26 @@ export function Header({ home = true }: { home?: boolean } = {}) {
           </BookingButton>
         </div>
 
+        <div className="flex items-center gap-1 lg:hidden">
+        <a
+          href={`tel:${site.phone}`}
+          onClick={() => trackEvent("cta_call", { source: "header_mobile" })}
+          aria-label={`Appeler ${site.phoneDisplay}`}
+          className="flex h-10 items-center gap-1.5 rounded-full bg-cta px-3.5 text-sm font-semibold text-ink"
+        >
+          <PhoneIcon className="text-base" />
+          Appeler
+        </a>
         <button
           type="button"
           aria-label={open ? "Fermer le menu" : "Ouvrir le menu"}
           aria-expanded={open}
           onClick={() => setOpen((v) => !v)}
-          className="flex h-10 w-10 items-center justify-center rounded-lg text-ink lg:hidden"
+          className="flex h-10 w-10 items-center justify-center rounded-lg text-ink"
         >
           {open ? <CloseIcon className="text-2xl" /> : <MenuIcon className="text-2xl" />}
         </button>
+        </div>
       </div>
 
       {/* Mobile menu */}

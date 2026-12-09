@@ -29,13 +29,13 @@ export default function Home() {
         <Hero />
         <TrustStrip />
         <Reveal><Services /></Reveal>
+        <Reveal><Reviews /></Reveal>
         <Reveal><Decoration /></Reveal>
         <Reveal><Gallery /></Reveal>
         <Reveal><BeforeAfter /></Reveal>
         <Reveal><Method /></Reveal>
         <Reveal><About /></Reveal>
         <Reveal><ChantierVideos /></Reveal>
-        <Reveal><Reviews /></Reveal>
         <Reveal><ServiceArea /></Reveal>
         <Reveal><Faq /></Reveal>
         <Reveal><FirstVisit /></Reveal>
