@@ -53,8 +53,8 @@ export function ChantierVideos() {
           AES SERVICES à l&apos;œuvre
         </h2>
         <p className="mt-3 text-ink-soft">
-          Quelques instants pris sur nos chantiers : ratissage, ponçage,
-          jointage et mise en couleur. Le savoir-faire, en mouvement.
+          Quelques instants pris sur nos chantiers : ratissage, enduit, ponçage,
+          jointage, peinture et pose de sol. Le savoir-faire, en mouvement.
         </p>
       </div>
 
