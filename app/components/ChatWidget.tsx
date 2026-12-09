@@ -25,7 +25,7 @@ const intents: Intent[] = [
     chip: "💶 Tarifs",
     reply: () => ({
       text:
-        "Voici nos tarifs de base :\n• Mise en peinture : dès 20 €/m²\n• Ratissage & ponçage : dès 20 €/m²\n• Pose de bandes à placo : dès 10 €/m²\n• Déco, boiseries & extérieur : sur devis\n\nLe plus juste reste un devis gratuit adapté à votre chantier.",
+        "Voici nos tarifs de base :\n• Mise en peinture : dès 20 €/m²\n• Ratissage & ponçage : dès 20 €/m²\n• Pose de bandes à placo : dès 10 €/m²\n• Déco, pose de sol & extérieur : sur devis\n\nLe plus juste reste un devis gratuit adapté à votre chantier.",
       actions: [{ kind: "devis" }, { kind: "tel" }],
     }),
   },
@@ -45,7 +45,7 @@ const intents: Intent[] = [
     chip: "🎨 Prestations",
     reply: () => ({
       text:
-        "AES SERVICES réalise : mise en peinture, ratissage & ponçage, pose de bandes/placo, décoration & mise en couleur, boiseries & menuiseries, et peinture extérieure.",
+        "AES SERVICES réalise : mise en peinture, ratissage & ponçage, pose de bandes/placo, décoration & mise en couleur, pose de sol, et peinture extérieure.",
       actions: [
         { kind: "scroll", label: "Voir les prestations", target: "prestations" },
         { kind: "devis" },

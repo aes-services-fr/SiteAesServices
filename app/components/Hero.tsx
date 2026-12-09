@@ -109,7 +109,7 @@ export function Hero() {
               ["Mise en peinture", "mise-en-peinture"],
               ["Bandes à placo", "bandes-placo"],
               ["Décoration & couleurs", "decoration-couleur"],
-              ["Boiseries", "boiseries-menuiseries"],
+              ["Pose de sol", "pose-de-sol"],
               ["Façades & volets", "peinture-exterieure"],
             ].map(([name, id]) => (
               <li key={id}>

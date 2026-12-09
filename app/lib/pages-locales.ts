@@ -226,56 +226,6 @@ export const localPages: LocalPage[] = [
     ],
   },
   {
-    slug: "peinture-boiseries-bourges",
-    serviceId: "boiseries-menuiseries",
-    title: "Peinture de boiseries et menuiseries à Bourges",
-    description:
-      "Peinture de portes, volets, radiateurs et fenêtres à Bourges et dans le Cher : ponçage et finition durable. Devis gratuit sous 24h.",
-    h1: "Peinture de boiseries et menuiseries à Bourges",
-    intro: [
-      "Portes, encadrements, volets, radiateurs et fenêtres vieillissent vite : jaunissement, éclats, traces d'usage. Les repeindre redonne un coup de neuf à une pièce pour un coût raisonnable.",
-      "AES SERVICES ponce, prépare et repeint vos boiseries et menuiseries dans la finition de votre choix, à Bourges et dans un rayon de 30 km.",
-    ],
-    forWho: [
-      "Portes et encadrements jaunis ou abîmés",
-      "Volets, fenêtres, hublots",
-      "Radiateurs à repeindre",
-      "Rénovation d'une pièce en complément des murs",
-    ],
-    steps: [
-      {
-        title: "Ponçage",
-        text: "Ponçage des supports pour retirer les éclats et assurer l'accroche de la peinture.",
-      },
-      {
-        title: "Préparation et sous-couche",
-        text: "Rebouchage des défauts, dépoussiérage, sous-couche adaptée au support.",
-      },
-      {
-        title: "Finition",
-        text: "Application de la peinture dans la finition choisie, durable dans le temps.",
-      },
-    ],
-    price: "Sur devis",
-    photos: ["F3BD1D2C", "6EC6D516", "324F4D3B-CC87-4106-941C-FDB6E0B507BE.jpeg", "r52.jpg"],
-    beforeAfter: ["324F4D3B-CC87-4106-941C-FDB6E0B507BE-1"],
-    reviewAuthors: ["Emma Nicaud", "Alice Millet", "Lilou Pasquet"],
-    faqs: [
-      {
-        q: "Peut-on changer la couleur de mes portes ?",
-        a: "Oui. Nous vous conseillons sur les teintes et les finitions adaptées à votre pièce.",
-      },
-      {
-        q: "Peut-on repeindre des radiateurs ?",
-        a: "Oui, radiateurs, volets, portes et fenêtres font partie des supports que nous traitons. Précisez-le dans votre demande de devis.",
-      },
-      {
-        q: "Combien coûte la peinture de boiseries ?",
-        a: "Sur devis : le prix dépend du nombre d'éléments et de leur état. Le devis est gratuit et sans engagement.",
-      },
-    ],
-  },
-  {
     slug: "decoration-peinture-bourges",
     serviceId: "decoration-couleur",
     title: "Décoration et mise en couleur à Bourges",

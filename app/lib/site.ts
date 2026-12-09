@@ -190,14 +190,6 @@ export const services: Service[] = [
     category: "Intérieur",
   },
   {
-    id: "pose-de-sol",
-    title: "Pose de sol",
-    description:
-      "Parquet stratifié, lames PVC clipsables : un sol neuf posé proprement, en complément de vos travaux de peinture.",
-    price: "Sur devis",
-    category: "Intérieur",
-  },
-  {
     id: "decoration-couleur",
     title: "Décoration & mise en couleur",
     description:
@@ -206,12 +198,12 @@ export const services: Service[] = [
     category: "Décoration",
   },
   {
-    id: "boiseries-menuiseries",
-    title: "Boiseries & menuiseries",
+    id: "pose-de-sol",
+    title: "Pose de sol",
     description:
-      "Peinture de portes, volets, radiateurs et fenêtres, dans la finition de votre choix.",
+      "Parquet stratifié, lames PVC clipsables : un sol neuf posé proprement, en complément de vos travaux de peinture.",
     price: "Sur devis",
-    category: "Décoration",
+    category: "Intérieur",
   },
   {
     id: "peinture-exterieure",
