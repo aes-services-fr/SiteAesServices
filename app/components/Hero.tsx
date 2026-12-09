@@ -31,23 +31,23 @@ export function Hero() {
   return (
     <section id="top" className="relative isolate overflow-hidden bg-ink text-bg">
       {/* Signature photo */}
-      {/* Portrait de Sébastien : panneau de gauche (ordinateur uniquement) */}
-      <div className="absolute inset-y-0 left-0 -z-20 hidden w-[58%] md:block">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src={asset("/images/hero-travail.jpg")}
-          alt="Sébastien en plein ratissage d'un mur, peintre en bâtiment AES SERVICES à Bourges"
-          className="h-full w-full object-cover object-[50%_35%] [mask-image:linear-gradient(270deg,transparent,#000_42%)]"
-          fetchPriority="high"
-        />
-      </div>
       {/* Signature photo: full on mobile, right-hand panel on desktop */}
-      <div className="absolute inset-y-0 right-0 -z-20 w-full md:w-[60%]">
+      <div className="absolute inset-y-0 right-0 -z-20 w-full md:w-[48%]">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={asset("/images/hero-escalier.jpg")}
           alt="Cage d'escalier repeinte par AES SERVICES à Bourges : mur terracotta, porte vert olive, sol neuf"
-          className="h-full w-full object-cover object-center md:[mask-image:linear-gradient(90deg,transparent,#000_20%)]"
+          className="h-full w-full object-cover object-center md:[mask-image:linear-gradient(90deg,transparent,#000_30%)]"
+          fetchPriority="high"
+        />
+      </div>
+      {/* Portrait de Sébastien : au centre de la bannière (ordinateur uniquement) */}
+      <div className="absolute inset-y-0 left-[39%] -z-[15] hidden w-[34%] md:block">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src={asset("/images/hero-portrait.jpg")}
+          alt="Sébastien, peintre en bâtiment AES SERVICES à Bourges"
+          className="h-full w-full object-cover object-[50%_18%] [mask-image:linear-gradient(90deg,transparent,#000_32%,#000_68%,transparent)]"
           fetchPriority="high"
         />
       </div>
@@ -86,13 +86,13 @@ export function Hero() {
 
         <motion.h1
           variants={item}
-          className="max-w-3xl font-serif text-4xl font-bold leading-[1.05] sm:text-5xl lg:text-6xl"
+          className="max-w-3xl font-serif text-4xl font-bold leading-[1.05] sm:text-5xl md:max-w-[560px] lg:text-6xl"
         >
           Peintre en bâtiment à {site.city}
           <span className="text-accent-soft"> et dans le Cher</span>
         </motion.h1>
 
-        <motion.p variants={item} className="max-w-xl text-lg text-bg/80">
+        <motion.p variants={item} className="max-w-xl text-lg text-bg/80 md:max-w-[540px]">
           Peinture intérieure et extérieure, boiseries et finitions
           décoratives. Un travail propre, des délais tenus et un devis gratuit
           sans engagement.
