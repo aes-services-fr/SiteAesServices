@@ -34,6 +34,7 @@ export const metadata: Metadata = {
   // plain "/…" paths (Next joins them to metadataBase). Only on-page asset
   // links (icons, <img>) use asset().
   alternates: { canonical: "/" },
+  verification: { google: "jtP7yyL6atrzvWVAT" },
   openGraph: {
     type: "website",
     locale: "fr_FR",
