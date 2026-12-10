@@ -12,8 +12,13 @@ const NAV = [
   { href: "#avis", label: "Avis" },
   { href: "#realisations", label: "Réalisations" },
   { href: "#faq", label: "FAQ" },
+  { href: "/blog/", label: "Blog" },
   { href: "#contact", label: "Contact" },
 ];
+
+// Les liens « #ancre » mènent à une section de l'accueil ; « /page/ » à une page.
+const linkTo = (href: string, pre: string) =>
+  href === "#contact" ? href : href.startsWith("/") ? asset(href) : `${pre}${href}`;
 
 export function Header({ home = true }: { home?: boolean } = {}) {
   const pre = home ? "" : "/";
@@ -55,7 +60,7 @@ export function Header({ home = true }: { home?: boolean } = {}) {
           {NAV.map((item) => (
             <a
               key={item.href}
-              href={item.href === "#contact" ? item.href : `${pre}${item.href}`}
+              href={linkTo(item.href, pre)}
               className="text-sm font-medium text-ink-soft transition-colors hover:text-ink"
             >
               {item.label}
@@ -106,7 +111,7 @@ export function Header({ home = true }: { home?: boolean } = {}) {
             {NAV.map((item) => (
               <a
                 key={item.href}
-                href={item.href === "#contact" ? item.href : `${pre}${item.href}`}
+                href={linkTo(item.href, pre)}
                 onClick={() => setOpen(false)}
                 className="border-b border-line/60 py-3 text-base font-medium text-ink"
               >

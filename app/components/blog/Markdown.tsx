@@ -1,0 +1,170 @@
+import type { ReactNode } from "react";
+import Link from "next/link";
+import { asset } from "../../lib/asset";
+
+// Rendu minimal du Markdown des articles : titres (##, ###), paragraphes,
+// listes (- ou 1.), citations (>), images (![alt](/chemin)), gras, italique et
+// liens. Aucun HTML brut n'est interprété : le texte reste sûr.
+
+function inline(text: string, keyBase: string): ReactNode[] {
+  const out: ReactNode[] = [];
+  const re = /(\*\*[^*]+\*\*|\*[^*\s][^*]*\*|\[[^\]]+\]\([^)\s]+\))/g;
+  let last = 0;
+  let n = 0;
+  for (const m of text.matchAll(re)) {
+    const i = m.index ?? 0;
+    if (i > last) out.push(text.slice(last, i));
+    const tok = m[0];
+    const key = `${keyBase}-${n++}`;
+    if (tok.startsWith("**")) {
+      out.push(
+        <strong key={key} className="font-semibold text-ink">
+          {tok.slice(2, -2)}
+        </strong>,
+      );
+    } else if (tok.startsWith("[")) {
+      const mm = tok.match(/^\[([^\]]+)\]\(([^)\s]+)\)$/);
+      if (mm) {
+        const [, label, href] = mm;
+        const cls = "font-semibold text-accent underline underline-offset-4 hover:no-underline";
+        out.push(
+          href.startsWith("/") ? (
+            <Link key={key} href={href} className={cls}>
+              {label}
+            </Link>
+          ) : (
+            <a key={key} href={href} target="_blank" rel="noopener noreferrer" className={cls}>
+              {label}
+            </a>
+          ),
+        );
+      }
+    } else {
+      out.push(<em key={key}>{tok.slice(1, -1)}</em>);
+    }
+    last = i + tok.length;
+  }
+  if (last < text.length) out.push(text.slice(last));
+  return out;
+}
+
+export function Markdown({ source }: { source: string }) {
+  const lines = source.replace(/\r\n/g, "\n").split("\n");
+  const blocks: ReactNode[] = [];
+  let i = 0;
+  let k = 0;
+
+  while (i < lines.length) {
+    const line = lines[i];
+    if (!line.trim()) {
+      i++;
+      continue;
+    }
+
+    // Titres
+    const h = line.match(/^(#{2,3})\s+(.*)$/);
+    if (h) {
+      const text = h[2].trim();
+      blocks.push(
+        h[1].length === 2 ? (
+          <h2 key={k++} className="mt-12 font-serif text-2xl font-bold leading-snug text-ink sm:text-3xl">
+            {inline(text, `h${k}`)}
+          </h2>
+        ) : (
+          <h3 key={k++} className="mt-8 font-serif text-xl font-bold leading-snug text-ink">
+            {inline(text, `h${k}`)}
+          </h3>
+        ),
+      );
+      i++;
+      continue;
+    }
+
+    // Image seule sur une ligne
+    const img = line.match(/^!\[([^\]]*)\]\(([^)\s]+)\)\s*$/);
+    if (img) {
+      blocks.push(
+        <figure key={k++} className="my-8 overflow-hidden rounded-2xl border border-line bg-white">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={asset(img[2])}
+            alt={img[1]}
+            loading="lazy"
+            className="aspect-[4/3] w-full object-cover"
+          />
+          {img[1] && <figcaption className="px-4 py-2 text-xs text-ink-soft">{img[1]}</figcaption>}
+        </figure>,
+      );
+      i++;
+      continue;
+    }
+
+    // Listes
+    if (/^\s*([-*])\s+/.test(line) || /^\s*\d+[.)]\s+/.test(line)) {
+      const ordered = /^\s*\d+[.)]\s+/.test(line);
+      const items: string[] = [];
+      while (
+        i < lines.length &&
+        (ordered ? /^\s*\d+[.)]\s+/.test(lines[i]) : /^\s*([-*])\s+/.test(lines[i]))
+      ) {
+        items.push(lines[i].replace(/^\s*([-*]|\d+[.)])\s+/, ""));
+        i++;
+      }
+      const Tag = ordered ? "ol" : "ul";
+      blocks.push(
+        <Tag
+          key={k++}
+          className={`my-5 space-y-2 pl-6 text-base leading-relaxed text-ink-soft ${
+            ordered ? "list-decimal" : "list-disc"
+          } marker:text-accent`}
+        >
+          {items.map((t, j) => (
+            <li key={j} className="pl-1">
+              {inline(t, `li${k}-${j}`)}
+            </li>
+          ))}
+        </Tag>,
+      );
+      continue;
+    }
+
+    // Citation / encart
+    if (line.startsWith(">")) {
+      const quote: string[] = [];
+      while (i < lines.length && lines[i].startsWith(">")) {
+        quote.push(lines[i].replace(/^>\s?/, ""));
+        i++;
+      }
+      blocks.push(
+        <aside
+          key={k++}
+          className="my-8 rounded-2xl border-l-4 border-accent bg-bg-soft px-5 py-4 text-base leading-relaxed text-ink"
+        >
+          {inline(quote.join(" "), `q${k}`)}
+        </aside>,
+      );
+      continue;
+    }
+
+    // Paragraphe (lignes consécutives)
+    const para: string[] = [];
+    while (
+      i < lines.length &&
+      lines[i].trim() &&
+      !/^(#{2,3})\s+/.test(lines[i]) &&
+      !/^\s*([-*]|\d+[.)])\s+/.test(lines[i]) &&
+      !lines[i].startsWith(">") &&
+      !/^!\[/.test(lines[i])
+    ) {
+      para.push(lines[i].trim());
+      i++;
+    }
+    blocks.push(
+      <p key={k++} className="my-5 text-base leading-[1.75] text-ink-soft">
+        {inline(para.join(" "), `p${k}`)}
+      </p>,
+    );
+  }
+
+  return <div>{blocks}</div>;
+}

@@ -1,0 +1,81 @@
+---
+title: "Mise en peinture à Bourges : étapes, prix au m² et conseils"
+description: "Murs et plafonds à Bourges : préparation, sous-couche, deux couches de finition, prix à partir de 20 €/m² et conseils d'un peintre en bâtiment."
+date: 2026-12-10
+category: mise-en-peinture
+city: Bourges
+image: /images/realisations/r54.jpg
+imageAlt: "Salon cosy repeint en blanc avec parquet, peintre en bâtiment à Bourges (18)"
+---
+
+Vous avez un salon, une chambre ou tout un logement à repeindre à Bourges ? Entre le choix des couleurs, la préparation des murs et le prix, il est facile de se perdre. Voici comment se déroule une mise en peinture bien faite, ce qui fait varier le tarif et comment éviter les mauvaises surprises.
+
+## Pourquoi la préparation compte autant que la peinture
+
+Une belle peinture sur un mur mal préparé se voit tout de suite : fissures qui réapparaissent, traces d'enduit, écailles, différences de brillance. À l'inverse, des murs bien préparés donnent un rendu net, même avec une peinture standard.
+
+C'est pourquoi un chantier sérieux ne commence jamais par le rouleau. Il commence par regarder l'état des murs et des plafonds, puis par décider de ce qu'il faut reprendre.
+
+## Les étapes d'une mise en peinture dans les règles
+
+1. **Protection du chantier.** Sols, fenêtres, prises et mobilier sont protégés avant toute intervention.
+2. **Révision des supports.** Les trous sont rebouchés, les fissures reprises, les surfaces abîmées remises à niveau avec un enduit.
+3. **Ponçage et dépoussiérage.** Les reprises sont poncées, puis les murs sont dépoussiérés pour que la peinture accroche.
+4. **Impression (sous-couche).** Elle uniformise le support et évite que la peinture soit absorbée de façon inégale.
+5. **Deux couches de finition.** La première couche pose la teinte, la seconde donne la couleur définitive et la résistance.
+6. **Finitions et nettoyage.** Retrait des protections, retouches éventuelles et remise en état de la pièce.
+
+C'est ce déroulé, impression, révision d'enduit et deux couches de finition, qui donne des murs et des plafonds nets et durables.
+
+## Quelle finition choisir : mat, satiné ou brillant ?
+
+- **Mat :** il masque mieux les petites irrégularités des murs. C'est le choix habituel pour un salon, une chambre ou un plafond.
+- **Satiné :** plus facile à nettoyer, il convient aux pièces où l'on touche les murs ou où l'humidité se fait sentir : cuisine, salle d'eau, couloir, cage d'escalier.
+- **Brillant ou laqué :** il met en valeur les boiseries et les portes, mais révèle le moindre défaut du support. Il demande donc une préparation irréprochable.
+
+![Grande pièce de vie repeinte en blanc avec poêle à granulés, à Bourges](/images/realisations/r14.jpg)
+
+## Combien coûte une mise en peinture à Bourges ?
+
+Chez AES SERVICES, la mise en peinture démarre **à partir de 20 €/m²**. Le prix exact dépend de plusieurs éléments :
+
+- la surface à peindre (murs et plafonds) ;
+- l'état des supports : des murs lisses demandent moins de préparation que des murs fissurés ou recouverts de papier peint ;
+- la hauteur sous plafond et la présence de boiseries, de moulures ou d'escaliers ;
+- la couleur : une teinte foncée ou très différente de l'existante demande plus de passes ;
+- les travaux annexes, comme un ratissage préalable, facturé à part.
+
+Pour vous donner un ordre d'idée, une chambre d'environ 12 m² représente à peu près 30 m² de murs et 12 m² de plafond, soit 42 m². Au tarif de départ, cela donne une base d'environ 840 € avant d'ajouter les éventuelles préparations. Ce calcul reste indicatif : seule une visite permet de chiffrer correctement.
+
+## Les murs des logements anciens : un point d'attention
+
+Dans les logements anciens, les murs sont souvent irréguliers ou ont reçu plusieurs couches de peinture et de papier peint au fil des années. Dans ce cas, une simple mise en peinture ne suffit pas toujours : un [ratissage des murs](/ratissage-bourges/) permet de repartir sur une surface lisse. Lors du devis, nous vous disons franchement si votre support en a besoin ou non.
+
+## Comment choisir son peintre à Bourges
+
+- **Un devis détaillé**, avec les surfaces, les prestations et le prix ligne par ligne.
+- **Une assurance** : demandez l'attestation de responsabilité civile professionnelle. AES SERVICES est assuré en RC Pro.
+- **Des chantiers visibles** : photos de réalisations, avis clients vérifiables sur Google.
+- **Un interlocuteur unique**, du devis à la fin du chantier.
+
+## Questions fréquentes
+
+### Faut-il toujours passer deux couches de peinture ?
+
+Oui. Une couche d'impression, puis deux couches de finition : c'est ce qui garantit une teinte homogène et une peinture qui tient dans le temps.
+
+### Peut-on peindre directement sur du papier peint ?
+
+C'est déconseillé : la peinture peut cloquer et le résultat vieillit mal. Le papier peint est en général déposé, puis les murs sont préparés avant la mise en peinture.
+
+### Dois-je vider la pièce ?
+
+Pas forcément. Nous protégeons les sols et le mobilier. Plus la pièce est dégagée, plus le chantier avance vite.
+
+### Combien de temps dure un chantier ?
+
+Cela dépend de la surface, de l'état des murs et du nombre de pièces. La durée figure sur le devis.
+
+## Un projet de peinture à Bourges ?
+
+Nous nous déplaçons gratuitement à Bourges et dans un rayon de 30 km pour voir vos murs et établir un devis clair, sans engagement. Pour en savoir plus sur la prestation, consultez notre page [peinture intérieure à Bourges](/peinture-interieure-bourges/). Vous avez des murs abîmés à reprendre avant de peindre ? Lisez aussi notre article sur le [ratissage à Marmagne](/blog/ratissage-marmagne/).

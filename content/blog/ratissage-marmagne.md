@@ -1,0 +1,82 @@
+---
+title: "Ratissage de murs à Marmagne : quand le faire et à quel prix ?"
+description: "Papier peint à retirer, murs fissurés, enduit irrégulier : à quoi sert le ratissage, ses étapes et son prix à partir de 20 €/m², à Marmagne et près de Bourges."
+date: 2026-12-10
+category: ratissage-poncage
+city: Marmagne
+image: /images/chantier-ratissage.jpg
+imageAlt: "Ratissage d'un mur à la lisseuse par un peintre en bâtiment du Cher"
+---
+
+Vous habitez Marmagne et vos murs ont mal vieilli : papier peint à enlever, fissures, enduit irrégulier ? Avant de repeindre, il faut souvent passer par une étape que l'on voit peu une fois le chantier terminé, mais qui décide de tout : le ratissage.
+
+Marmagne se trouve à environ 9 km de Bourges et fait partie de notre zone d'intervention : nous nous déplaçons gratuitement pour voir vos murs et établir le devis.
+
+## Le ratissage, c'est quoi ?
+
+Le ratissage consiste à appliquer un enduit en une à deux couches sur un mur ou un plafond, puis à le poncer. Le but : obtenir une surface parfaitement lisse et régulière, prête à recevoir de la peinture.
+
+Une peinture, même de bonne qualité, ne masque ni les fissures, ni les anciens enduits abîmés, ni les traces laissées par un papier peint. Le ratissage corrige le support, la peinture vient ensuite le mettre en valeur.
+
+## Dans quels cas faut-il ratisser ?
+
+- **Après la dépose d'un papier peint** : la colle et les déchirures laissent des surfaces irrégulières.
+- **Murs ou plafonds fissurés**, ou dont l'enduit s'est dégradé.
+- **Surfaces bosselées ou irrégulières**, que la lumière rasante révèle immédiatement.
+- **Rénovation complète d'une pièce ou d'un logement**, pour tout remettre à plat avant la peinture.
+- **Avant la pose d'une cuisine**, pour préparer les murs avant l'arrivée du mobilier.
+
+![Dépose de papier peint pour préparer le ratissage et la mise en peinture d'une entrée](/images/realisations/IMG_7775.jpeg)
+
+## Ratissage ou simple rebouchage ?
+
+Tout n'a pas besoin d'être ratissé. Sur un mur sain, avec quelques trous ou de petites fissures, un rebouchage et une sous-couche suffisent. Le ratissage devient utile quand l'état général du support est dégradé ou irrégulier.
+
+C'est le premier point que nous regardons lors de la visite : mieux vaut vous dire que votre mur n'a pas besoin d'être ratissé que de vous facturer une étape inutile.
+
+## Les étapes d'un ratissage
+
+1. **Protection et préparation.** Sols et mobilier sont protégés, le papier peint est déposé si besoin, les trous et fissures rebouchés.
+2. **Enduit en une à deux couches.** Il est appliqué à la lisseuse selon l'état du support, pour retrouver des surfaces planes.
+3. **Séchage.** L'enduit doit être sec avant d'être poncé. Le temps dépend de l'épaisseur appliquée et des conditions de la pièce.
+4. **Ponçage.** Il enlève les surépaisseurs et les traces pour obtenir un rendu lisse au toucher.
+5. **Dépoussiérage.** Le ponçage produit beaucoup de poussière fine : les murs sont nettoyés avant la sous-couche et la peinture.
+
+![Salon-séjour entièrement ratissé puis repeint en blanc](/images/realisations/A2439E8A-7499-4069-850D-A08E02F9C8BA_4_5005_c.jpeg)
+
+## Combien coûte un ratissage à Marmagne ?
+
+Chez AES SERVICES, le ratissage et le ponçage démarrent **à partir de 20 €/m²**. Le tarif exact dépend :
+
+- de la surface, murs et plafonds compris ;
+- de l'état de départ : un mur à peine irrégulier demande moins d'enduit qu'un mur très abîmé ;
+- du nombre de couches nécessaires ;
+- de la dépose éventuelle d'un papier peint ou d'un ancien revêtement.
+
+À titre d'ordre de grandeur, un plafond de 15 m² représente une base d'environ 300 € au tarif de départ, avant éventuelles reprises. Seul un passage sur place permet de confirmer le prix : il figure ensuite ligne par ligne sur votre devis, gratuit et sans engagement.
+
+## Ratisser et peindre dans la foulée
+
+Beaucoup de chantiers regroupent le ratissage, le ponçage et la [mise en peinture](/blog/mise-en-peinture-bourges/). Avantage : un seul interlocuteur du début à la fin, et un enchaînement des étapes sans temps mort entre deux intervenants.
+
+## Questions fréquentes
+
+### Peut-on ratisser par-dessus un papier peint ?
+
+Mieux vaut le déposer. Ratisser sur un papier peint risque de le faire cloquer ou décoller, et le résultat ne tient pas dans le temps.
+
+### Le ratissage fait-il beaucoup de poussière ?
+
+Le ponçage en produit, c'est inévitable. Nous protégeons la pièce, puis nous dépoussiérons soigneusement avant de passer à la peinture.
+
+### Peut-on peindre juste après le ratissage ?
+
+Pas immédiatement : l'enduit doit sécher, puis être poncé et dépoussiéré. Ensuite vient la sous-couche, puis la peinture.
+
+### Intervenez-vous à Marmagne ?
+
+Oui. Marmagne est dans notre zone d'intervention, comme Bourges et les communes situées dans un rayon de 30 km.
+
+## Un ratissage à prévoir à Marmagne ?
+
+Contactez-nous pour un devis gratuit : nous venons voir vos murs, nous vous disons ce dont ils ont réellement besoin et nous vous répondons sous 24 h. Pour en savoir plus, consultez notre page [ratissage de murs et plafonds à Bourges](/ratissage-bourges/).
