@@ -26,7 +26,9 @@ const SERVICE_ICONS: Record<string, (p: SVGProps<SVGSVGElement>) => ReactNode> =
 
 // Services grid. Descriptions are always visible (no tap needed) and each
 // card links straight to the quote form with the service pre-filled.
-export function Services() {
+// `aside` : encart affiché à droite des prestations sur grand écran (articles du blog),
+// sous les prestations sur mobile et tablette.
+export function Services({ aside }: { aside?: ReactNode }) {
   const prefill = (title: string) => {
     const ta = document.querySelector<HTMLTextAreaElement>(
       '#contact textarea[name="message"]',
@@ -53,7 +55,14 @@ export function Services() {
         </p>
       </div>
 
-      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <div
+        className={
+          aside ? "grid gap-8 lg:grid-cols-[minmax(0,1fr)_20rem] lg:items-start" : undefined
+        }
+      >
+      <div
+        className={`grid grid-cols-1 gap-4 sm:grid-cols-2 ${aside ? "" : "lg:grid-cols-3"}`}
+      >
         {services.map((s) => {
           const Icon = SERVICE_ICONS[s.id] ?? RollerIcon;
           return (
@@ -92,6 +101,8 @@ export function Services() {
             </article>
           );
         })}
+      </div>
+      {aside}
       </div>
 
       <div className="mt-10 flex flex-col items-start gap-3 rounded-2xl bg-ink p-6 text-bg sm:flex-row sm:items-center sm:justify-between sm:p-8">

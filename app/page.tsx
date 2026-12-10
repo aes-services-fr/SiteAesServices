@@ -19,8 +19,11 @@ import { MobileStickyCta } from "./components/MobileStickyCta";
 import { ChatWidget } from "./components/ChatWidget";
 import { JsonLd } from "./components/JsonLd";
 import { Reveal } from "./components/Reveal";
+import { BlogTeaser } from "./components/blog/BlogTeaser";
+import { getPosts } from "./lib/blog";
 
 export default function Home() {
+  const latestPosts = getPosts().slice(0, 3);
   return (
     <>
       <JsonLd />
@@ -28,7 +31,9 @@ export default function Home() {
       <main>
         <Hero />
         <TrustStrip />
-        <Reveal><Services /></Reveal>
+        <Reveal>
+          <Services aside={latestPosts.length > 0 ? <BlogTeaser posts={latestPosts} /> : undefined} />
+        </Reveal>
         <Reveal><Reviews /></Reveal>
         <Reveal><Decoration /></Reveal>
         <Reveal><Gallery /></Reveal>
