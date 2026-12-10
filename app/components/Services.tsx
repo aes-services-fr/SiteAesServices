@@ -68,32 +68,40 @@ export function Services({ aside }: { aside?: ReactNode }) {
           return (
             <article
               key={s.id}
-              className="flex flex-col rounded-2xl border border-line bg-white p-5 shadow-sm transition-all duration-200 hover:-translate-y-1 hover:border-accent/50 hover:shadow-md sm:p-6"
+              className="group relative flex flex-col overflow-hidden rounded-[2rem] bg-gradient-to-br from-sage-soft to-accent-soft/70 p-6 shadow-sm ring-1 ring-accent/10 transition-all duration-300 hover:-translate-y-1.5 hover:shadow-xl hover:ring-accent/30 sm:p-7"
             >
-              <span className="mb-3 flex h-10 w-10 items-center justify-center rounded-xl bg-accent/12 text-accent">
-                <Icon className="text-xl" />
+              {/* grand cercle décoratif en arrière-plan */}
+              <span
+                aria-hidden
+                className="pointer-events-none absolute -right-10 -top-10 h-36 w-36 rounded-full bg-white/45 transition-transform duration-500 group-hover:scale-125"
+              />
+
+              <span className="relative mb-4 flex h-14 w-14 items-center justify-center rounded-full bg-accent text-white shadow-md">
+                <Icon className="text-2xl" />
               </span>
 
-              <h3 className="font-serif text-lg font-bold text-ink">
+              <h3 className="relative font-serif text-xl font-bold text-ink">
                 {s.title}
               </h3>
 
-              <p className="mt-1 text-sm text-ink-soft">{s.description}</p>
+              <p className="relative mt-1.5 text-sm text-ink-soft">{s.description}</p>
               {pageSlugByService[s.id] && (
                 <Link
                   href={`/${pageSlugByService[s.id]}/`}
-                  className="mt-2 self-start text-sm font-semibold text-ink underline decoration-accent underline-offset-4 hover:text-accent"
+                  className="relative mt-3 self-start text-sm font-semibold text-ink underline decoration-accent underline-offset-4 hover:text-accent"
                 >
                   En savoir plus sur cette prestation
                 </Link>
               )}
 
-              <div className="mt-auto flex items-center justify-between gap-3 pt-4">
-                <span className="text-sm font-semibold text-ink">{s.price}</span>
+              <div className="relative mt-auto flex flex-wrap items-center justify-between gap-2 pt-5">
+                <span className="rounded-full bg-white/80 px-3.5 py-1.5 text-sm font-semibold text-ink">
+                  {s.price}
+                </span>
                 <a
                   href="#contact"
                   onClick={() => prefill(s.title)}
-                  className="text-sm font-semibold text-accent underline-offset-4 hover:underline"
+                  className="rounded-full bg-accent px-4 py-1.5 text-sm font-semibold text-white transition-colors hover:bg-ink"
                 >
                   Devis gratuit
                 </a>
