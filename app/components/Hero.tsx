@@ -2,7 +2,7 @@
 
 import { motion, useReducedMotion, type Variants } from "framer-motion";
 import Link from "next/link";
-import { site } from "../lib/site";
+import { site, services } from "../lib/site";
 import { pageSlugByService } from "../lib/pages-locales";
 import { asset } from "../lib/asset";
 import { BookingButton } from "./BookingButton";
@@ -125,20 +125,13 @@ export function Hero() {
         <motion.div variants={item} className="w-full max-w-3xl border-t border-white/15 pt-5">
           <p className="mb-2 text-sm text-bg/70">Nos prestations :</p>
           <ul className="flex flex-wrap gap-2">
-            {[
-              ["Ratissage & ponçage", "ratissage-poncage"],
-              ["Mise en peinture", "mise-en-peinture"],
-              ["Bandes à placo", "bandes-placo"],
-              ["Projet déco complet", "decoration-couleur"],
-              ["Pose de sol", "pose-de-sol"],
-              ["Façades & volets", "peinture-exterieure"],
-            ].map(([name, id]) => (
-              <li key={id}>
+            {services.map((s) => (
+              <li key={s.id}>
                 <Link
-                  href={pageSlugByService[id] ? `/${pageSlugByService[id]}/` : "#prestations"}
+                  href={pageSlugByService[s.id] ? `/${pageSlugByService[s.id]}/` : "#prestations"}
                   className="inline-flex rounded-full bg-white/10 px-3.5 py-1.5 text-sm font-semibold ring-1 ring-white/20 transition-colors hover:bg-white/20"
                 >
-                  {name}
+                  {s.title}
                 </Link>
               </li>
             ))}
