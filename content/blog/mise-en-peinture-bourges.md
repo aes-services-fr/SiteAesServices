@@ -8,7 +8,7 @@ image: /images/realisations/r54.jpg
 imageAlt: "Salon cosy repeint en blanc avec parquet, peintre en bâtiment à Bourges (18)"
 ---
 
-Vous avez un salon, une chambre ou tout un logement à repeindre à Bourges ? Entre le choix des couleurs, la préparation des murs et le prix, il est facile de se perdre. Voici comment se déroule une mise en peinture bien faite, ce qui fait varier le tarif et comment éviter les mauvaises surprises.
+Vous avez un salon, une chambre ou tout un logement à repeindre à Bourges ? Entre le choix des couleurs, la préparation des murs et le prix, il est facile de se perdre. Voici comment se déroule une mise en peinture bien faite par un peintre en bâtiment, ce qui fait varier le tarif et comment éviter les mauvaises surprises.
 
 ## Pourquoi la préparation compte autant que la peinture
 
@@ -27,9 +27,10 @@ C'est pourquoi un chantier sérieux ne commence jamais par le rouleau. Il commen
 
 C'est ce déroulé, impression, révision d'enduit et deux couches de finition, qui donne des murs et des plafonds nets et durables.
 
-## Quelle finition choisir : mat, satiné ou brillant ?
+## Quelle finition choisir : mat, velours, satiné ou brillant ?
 
 - **Mat :** il masque mieux les petites irrégularités des murs. C'est le choix habituel pour un salon, une chambre ou un plafond.
+- **Velours :** entre le mat et le satiné, il offre un rendu doux, légèrement soyeux, et se nettoie plus facilement qu'un mat tout en gardant un aspect discret. Très utilisé aujourd'hui, il convient bien aux pièces de vie, aux chambres et aux couloirs.
 - **Satiné :** plus facile à nettoyer, il convient aux pièces où l'on touche les murs ou où l'humidité se fait sentir : cuisine, salle d'eau, couloir, cage d'escalier.
 - **Brillant ou laqué :** il met en valeur les boiseries et les portes, mais révèle le moindre défaut du support. Il demande donc une préparation irréprochable.
 
@@ -45,7 +46,7 @@ Chez AES SERVICES, la mise en peinture démarre **à partir de 20 €/m²**. Le 
 - la couleur : une teinte foncée ou très différente de l'existante demande plus de passes ;
 - les travaux annexes, comme un ratissage préalable, facturé à part.
 
-Pour vous donner un ordre d'idée, une chambre d'environ 12 m² représente à peu près 30 m² de murs et 12 m² de plafond, soit 42 m². Au tarif de départ, cela donne une base d'environ 840 € avant d'ajouter les éventuelles préparations. Ce calcul reste indicatif : seule une visite permet de chiffrer correctement.
+Le tarif de départ est un point de repère, pas un prix fermé : seule une visite permet de chiffrer correctement. Le prix exact figure ensuite ligne par ligne sur votre devis, gratuit et sans engagement.
 
 ## Les murs des logements anciens : un point d'attention
 
@@ -72,9 +73,17 @@ C'est déconseillé : la peinture peut cloquer et le résultat vieillit mal. Le 
 
 Pas forcément. Nous protégeons les sols et le mobilier. Plus la pièce est dégagée, plus le chantier avance vite.
 
+### Combien coûte la peinture d'une pièce à Bourges ?
+
+La mise en peinture démarre à partir de 20 €/m². Le prix dépend de la surface, de l'état des murs et des préparations nécessaires. Nous nous déplaçons gratuitement pour établir un devis précis.
+
 ### Combien de temps dure un chantier ?
 
 Cela dépend de la surface, de l'état des murs et du nombre de pièces. La durée figure sur le devis.
+
+## Un peintre à Bourges et autour
+
+AES SERVICES est basé à La Chapelle-Saint-Ursin et intervient à Bourges et dans un rayon de 30 km : Saint-Doulchard, Saint-Germain-du-Puy, Trouy, Marmagne, Plaimpied-Givaudins, Saint-Florent-sur-Cher, Mehun-sur-Yèvre, Lévet, Saint-Just, Avord, Baugy, Dun-sur-Auron et les communes voisines du Cher. Votre commune n'est pas dans la liste ? Contactez-nous, nous étudions chaque demande.
 
 ## Un projet de peinture à Bourges ?
 
