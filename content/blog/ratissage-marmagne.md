@@ -53,7 +53,7 @@ Chez AES SERVICES, le ratissage et le ponçage démarrent **à partir de 20 €/
 - du nombre de couches nécessaires ;
 - de la dépose éventuelle d'un papier peint ou d'un ancien revêtement.
 
-À titre d'ordre de grandeur, un plafond de 15 m² représente une base d'environ 300 € au tarif de départ, avant éventuelles reprises. Seul un passage sur place permet de confirmer le prix : il figure ensuite ligne par ligne sur votre devis, gratuit et sans engagement.
+Ce tarif de départ est un point de repère : seule une visite sur place permet de confirmer le prix. Il figure ensuite ligne par ligne sur votre devis, gratuit et sans engagement.
 
 ## Ratisser et peindre dans la foulée
 
@@ -73,9 +73,17 @@ Le ponçage en produit, c'est inévitable. Nous protégeons la pièce, puis nous
 
 Pas immédiatement : l'enduit doit sécher, puis être poncé et dépoussiéré. Ensuite vient la sous-couche, puis la peinture.
 
+### Combien coûte un ratissage à Marmagne ?
+
+Le ratissage et le ponçage démarrent à partir de 20 €/m². Le tarif exact dépend de la surface et de l'état des murs ou des plafonds. Le devis est gratuit.
+
 ### Intervenez-vous à Marmagne ?
 
 Oui. Marmagne est dans notre zone d'intervention, comme Bourges et les communes situées dans un rayon de 30 km.
+
+## Ratissage à Marmagne, Bourges et dans le Cher
+
+Nous réalisons les travaux de ratissage et de ponçage à Marmagne, à Bourges et dans les communes voisines : Saint-Doulchard, Trouy, La Chapelle-Saint-Ursin, Saint-Germain-du-Puy, Plaimpied-Givaudins, Mehun-sur-Yèvre, Saint-Florent-sur-Cher et jusqu'à 30 km autour de Bourges. Dites-nous où se trouve votre logement : nous confirmons le déplacement et le devis sous 24 h.
 
 ## Un ratissage à prévoir à Marmagne ?
 
