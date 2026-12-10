@@ -93,3 +93,52 @@ content:
       - name: alt
         label: "Description de la photo (lue par Google — aide au référencement)"
         type: text
+
+  # --- Blog : un article = un fichier (conseils par prestation et par ville) ---
+  # Les articles s'affichent sur /blog/ et dans la page de la prestation choisie.
+  # Rythme visé : 2 articles par semaine.
+  - name: blog
+    label: "Blog — articles"
+    type: collection
+    path: content/blog
+    format: yaml-frontmatter
+    view:
+      fields: [title, category, city, date]
+      primary: title
+      sort: [date]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: "Titre de l'article (visible sur Google)"
+        type: string
+      - name: description
+        label: "Résumé en 1 ou 2 phrases (carte du blog et description Google, 160 caractères max)"
+        type: text
+      - name: date
+        label: "Date de publication"
+        type: date
+      - name: category
+        label: "Prestation concernée"
+        type: select
+        options:
+          values:
+            - { value: mise-en-peinture, label: "Mise en peinture" }
+            - { value: ratissage-poncage, label: "Ratissage & ponçage" }
+            - { value: bandes-a-placo, label: "Bandes à placo" }
+            - { value: projet-deco-complet, label: "Projet déco complet" }
+            - { value: pose-de-sol, label: "Pose de sol" }
+            - { value: facade-et-volets, label: "Façade et volets" }
+      - name: city
+        label: "Commune visée (ex. Bourges, Marmagne, Saint-Doulchard)"
+        type: string
+      - name: image
+        label: "Photo de couverture"
+        type: image
+      - name: imageAlt
+        label: "Description de la photo (lue par Google)"
+        type: string
+      - name: body
+        label: "Texte de l'article"
+        type: rich-text

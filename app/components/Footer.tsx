@@ -87,6 +87,17 @@ export function Footer() {
               </li>
             ))}
           </ul>
+
+          <h3 className="mt-6 font-serif text-sm font-bold uppercase tracking-wide text-sage">
+            Blog
+          </h3>
+          <ul className="mt-4 space-y-1.5 text-sm">
+            <li>
+              <Link href="/blog/" className="text-bg/70 hover:text-bg">
+                Conseils et exemples de chantiers
+              </Link>
+            </li>
+          </ul>
         </div>
       </div>
 
