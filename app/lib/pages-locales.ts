@@ -43,6 +43,10 @@ export const localPages: LocalPage[] = [
         text: "Protection des sols et du mobilier, dépose du papier peint si besoin, rebouchage des trous et fissures.",
       },
       {
+        title: "Primaire d'accrochage (murs en rénovation)",
+        text: "Sur un mur ancien ou rénové, application d'un primaire d'accrochage avant l'enduit pour qu'il adhère durablement. Sur du placo neuf, il n'est pas nécessaire.",
+      },
+      {
         title: "Enduit en une à deux couches",
         text: "Application de l'enduit selon l'état du support, pour retrouver des surfaces planes.",
       },
