@@ -84,13 +84,16 @@ export function Markdown({ source }: { source: string }) {
     const img = line.match(/^!\[([^\]]*)\]\(([^)\s]+)\)\s*$/);
     if (img) {
       blocks.push(
-        <figure key={k++} className="my-8 overflow-hidden rounded-2xl border border-line bg-white">
+        <figure
+          key={k++}
+          className="mx-auto my-8 w-fit max-w-full overflow-hidden rounded-2xl border border-line bg-white"
+        >
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src={asset(img[2])}
             alt={img[1]}
             loading="lazy"
-            className="aspect-[4/3] w-full object-cover"
+            className="max-h-[32rem] w-auto max-w-full"
           />
           {img[1] && <figcaption className="px-4 py-2 text-xs text-ink-soft">{img[1]}</figcaption>}
         </figure>,

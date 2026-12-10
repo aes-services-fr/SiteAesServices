@@ -46,7 +46,7 @@ Chez AES SERVICES, la mise en peinture démarre **à partir de 20 €/m²**. Le 
 - la couleur : une teinte foncée ou très différente de l'existante demande plus de passes ;
 - les travaux annexes, comme un ratissage préalable, facturé à part.
 
-Le tarif de départ est un point de repère, pas un prix fermé : seule une visite permet de chiffrer correctement. Le prix exact figure ensuite ligne par ligne sur votre devis, gratuit et sans engagement.
+Pour vous donner une idée : une chambre de 12 m² représente environ 30 m² de murs et 12 m² de plafond, soit 42 m². Au tarif de départ, cela correspond approximativement à 840 €. Ce chiffre reste indicatif et sous réserve d'une visite : le prix final dépend de l'état du support, des préparations nécessaires et de vos choix. Il figure ensuite ligne par ligne sur votre devis, gratuit et sans engagement.
 
 ## Les murs des logements anciens : un point d'attention
 
