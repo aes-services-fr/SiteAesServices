@@ -27,9 +27,10 @@ C'est pourquoi un chantier sérieux ne commence jamais par le rouleau. Il commen
 
 C'est ce déroulé, impression, révision d'enduit et deux couches de finition, qui donne des murs et des plafonds nets et durables.
 
-## Quelle finition choisir : mat, satiné ou brillant ?
+## Quelle finition choisir : mat, velours, satiné ou brillant ?
 
 - **Mat :** il masque mieux les petites irrégularités des murs. C'est le choix habituel pour un salon, une chambre ou un plafond.
+- **Velours :** entre le mat et le satiné, il offre un rendu doux, légèrement soyeux, et se nettoie plus facilement qu'un mat tout en gardant un aspect discret. Très utilisé aujourd'hui, il convient bien aux pièces de vie, aux chambres et aux couloirs.
 - **Satiné :** plus facile à nettoyer, il convient aux pièces où l'on touche les murs ou où l'humidité se fait sentir : cuisine, salle d'eau, couloir, cage d'escalier.
 - **Brillant ou laqué :** il met en valeur les boiseries et les portes, mais révèle le moindre défaut du support. Il demande donc une préparation irréprochable.
 
