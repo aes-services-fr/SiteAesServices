@@ -8,6 +8,7 @@ import { asset } from "../lib/asset";
 import { BookingButton } from "./BookingButton";
 import { GoogleRating } from "./GoogleRating";
 import { CheckIcon } from "./icons";
+import { InstagramCard } from "./InstagramCard";
 
 // Full-screen hero: signature photo (Ken Burns) behind a charcoal scrim, with
 // a staggered entrance for the content.
@@ -122,6 +123,10 @@ export function Hero() {
           </BookingButton>
         </motion.div>
 
+        <motion.div variants={item} className="xl:hidden">
+          <InstagramCard variant="pill" />
+        </motion.div>
+
         <motion.div variants={item} className="w-full max-w-3xl border-t border-white/15 pt-5">
           <p className="mb-2 text-sm text-bg/70">Nos prestations :</p>
           <ul className="flex flex-wrap gap-2">
@@ -137,6 +142,16 @@ export function Hero() {
             ))}
           </ul>
         </motion.div>
+      </motion.div>
+
+      {/* Carte Instagram : à droite, sur la photo de l'escalier (grand écran) */}
+      <motion.div
+        initial={reduce ? false : { opacity: 0, x: 24 }}
+        animate={reduce ? false : { opacity: 1, x: 0 }}
+        transition={{ duration: 0.6, delay: 0.7, ease: "easeOut" }}
+        className="absolute right-8 top-28 z-10 hidden w-[19rem] 2xl:right-14 xl:block"
+      >
+        <InstagramCard variant="card" />
       </motion.div>
     </section>
   );
