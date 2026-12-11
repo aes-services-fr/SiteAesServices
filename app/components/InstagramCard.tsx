@@ -24,9 +24,9 @@ export function InstagramCard({ variant }: { variant: "card" | "pill" }) {
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src={asset("/images/portrait.jpg")}
+          src={asset("/images/instagram-profile.jpg")}
           alt=""
-          className="h-10 w-10 rounded-full object-cover object-[50%_25%] ring-2 ring-accent"
+          className="h-10 w-10 rounded-full object-cover object-center ring-2 ring-accent"
         />
         <span className="leading-tight">
           <span className="block text-sm font-bold">Suivez mes chantiers</span>
@@ -48,9 +48,9 @@ export function InstagramCard({ variant }: { variant: "card" | "pill" }) {
       <div className="flex items-center gap-4">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src={asset("/images/portrait.jpg")}
+          src={asset("/images/instagram-profile.jpg")}
           alt="Sébastien, AES SERVICES"
-          className="h-16 w-16 rounded-full object-cover object-[50%_25%] ring-[3px] ring-accent ring-offset-2 ring-offset-white"
+          className="h-16 w-16 rounded-full object-cover object-center ring-[3px] ring-accent ring-offset-2 ring-offset-white"
         />
         <div className="min-w-0 leading-tight">
           <p className="font-serif text-lg font-bold">AES SERVICES</p>
