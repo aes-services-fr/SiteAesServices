@@ -209,7 +209,7 @@ export const services: Service[] = [
     id: "peinture-exterieure",
     title: "Peinture extérieure",
     description:
-      "Volets, façades et chantiers extérieurs, protégés durablement contre les intempéries.",
+      "Volets, portes, rambardes et façades en bon état : nettoyage, anti-mousse et peinture extérieure durable.",
     price: "Sur devis",
     category: "Extérieur",
   },
