@@ -41,7 +41,29 @@ export function ContactForm() {
           }),
         });
         setStatus(res.ok ? "success" : "error");
-        if (res.ok) form.reset();
+        if (res.ok) {
+          // Prévient Make pour le mail de confirmation au client. Envoi discret :
+          // une erreur ici ne doit jamais bloquer la demande de devis.
+          if (site.formWebhookUrl) {
+            try {
+              void fetch(site.formWebhookUrl, {
+                method: "POST",
+                mode: "no-cors",
+                keepalive: true,
+                body: new URLSearchParams({
+                  name,
+                  phone,
+                  email,
+                  message,
+                  page: window.location.pathname,
+                }),
+              }).catch(() => {});
+            } catch {
+              /* ignoré */
+            }
+          }
+          form.reset();
+        }
       } catch {
         setStatus("error");
       }
