@@ -182,32 +182,32 @@ export const localPages: LocalPage[] = [
   {
     slug: "peinture-facade-cher",
     serviceId: "peinture-exterieure",
-    title: "Peinture de façade et volets dans le Cher",
+    title: "Peinture extérieure à Bourges : volets, portes, rambardes",
     description:
-      "Peinture extérieure à Bourges et dans le Cher : façades, volets, clôtures et rambardes protégés contre les intempéries. Devis gratuit sous 24h.",
-    h1: "Peinture de façade et volets à Bourges et dans le Cher",
+      "Peinture extérieure à Bourges et dans le Cher : volets, portes d'entrée, rambardes, clôtures et façades en bon état. Devis gratuit sous 24h.",
+    h1: "Peinture extérieure à Bourges : volets, portes, rambardes et façades",
     intro: [
-      "Une façade, des volets ou une clôture subissent la pluie, le soleil et le gel. Une peinture extérieure durable demande un support propre et sain : nettoyage, rattrapage de l'enduit si nécessaire, puis application d'une peinture adaptée.",
-      "AES SERVICES intervient sur les façades, volets, clôtures et rambardes à Bourges et dans un rayon de 30 km. Chaque chantier est chiffré sur devis gratuit, après étude de l'état du support.",
+      "Volets, porte d'entrée, rambarde, clôture : les éléments extérieurs subissent la pluie, le soleil et le gel. Une peinture qui tient demande un support propre : nettoyage, traitement anti-mousse si besoin, puis une peinture extérieure adaptée.",
+      "AES SERVICES intervient à Bourges et dans un rayon de 30 km sur les éléments accessibles sans échafaudage, et sur les façades en bon état (crépi sain, sans reprise d'enduit) : nettoyage haute pression, anti-mousse et mise en peinture. Pas de ravalement de façade ni de travaux en hauteur. Chaque chantier est chiffré sur devis gratuit.",
     ],
     forWho: [
-      "Façade écaillée ou peinture très ancienne",
-      "Volets, lucarnes, hublots et menuiseries extérieures",
-      "Clôtures et rambardes",
+      "Volets, porte d'entrée et menuiseries extérieures accessibles",
+      "Rambardes et clôtures",
+      "Façade en bon état (crépi sain) à rafraîchir : nettoyage et mise en peinture",
       "Mise en valeur d'une maison avant une vente ou une location",
     ],
     steps: [
       {
         title: "Nettoyage du support",
-        text: "Lavage de la façade pour retirer salissures et parties qui s'effritent.",
+        text: "Lavage haute pression pour retirer salissures et parties qui s'effritent, avec un traitement anti-mousse si le support en a besoin.",
       },
       {
-        title: "Rattrapage de l'enduit",
-        text: "Reprise des zones abîmées pour obtenir une base régulière.",
+        title: "Préparation",
+        text: "Préparation des éléments (ponçage, protection des abords) pour que la peinture accroche correctement.",
       },
       {
         title: "Mise en peinture",
-        text: "Application d'une peinture extérieure protégeant durablement des intempéries.",
+        text: "Application d'une peinture extérieure adaptée au support, qui protège durablement des intempéries.",
       },
     ],
     price: "Sur devis",
@@ -216,12 +216,20 @@ export const localPages: LocalPage[] = [
     reviewAuthors: ["Frédérique Allard", "Caroline Menge", "Laure Mourlin"],
     faqs: [
       {
-        q: "Pourquoi un devis sur mesure pour l'extérieur ?",
-        a: "L'état d'une façade varie beaucoup d'une maison à l'autre. Le devis, gratuit et sans engagement, tient compte de la surface, de l'état du support et des protections nécessaires.",
+        q: "Faites-vous des ravalements de façade ?",
+        a: "Non. Nous peignons les façades en bon état, après un nettoyage haute pression et un traitement anti-mousse. Si votre façade demande une reprise d'enduit ou un ravalement complet, il vous faudra un façadier. Envoyez-nous des photos : nous vous disons si votre support convient.",
       },
       {
-        q: "Peut-on repeindre uniquement les volets ?",
-        a: "Oui : volets, portes, fenêtres ou rambardes peuvent être traités seuls, sans refaire toute la façade.",
+        q: "Peut-on repeindre uniquement les volets ou la porte d'entrée ?",
+        a: "Oui : volets, porte d'entrée ou rambardes peuvent être traités seuls, sans toucher à la façade.",
+      },
+      {
+        q: "Intervenez-vous en hauteur ?",
+        a: "Non. Nous intervenons sur ce qui est accessible sans échafaudage. Les lucarnes, hublots et façades hautes ne font pas partie de nos prestations.",
+      },
+      {
+        q: "Pourquoi un devis sur mesure pour l'extérieur ?",
+        a: "L'état du support varie d'une maison à l'autre. Le devis, gratuit et sans engagement, tient compte de la surface, de l'état du support et des protections nécessaires.",
       },
       {
         q: "Intervenez-vous dans tout le Cher ?",
