@@ -63,7 +63,7 @@ export const localPages: LocalPage[] = [
     },
     photos: ["IMG_2068", "IMG_7587", "IMG_7775", "52438BFC", "A2439E8A", "18729B2F"],
     beforeAfter: ["041D4FBB", "818087FC", "5EAED12A"],
-    reviewAuthors: ["L. M.", "L. P.", "F. A."],
+    reviewAuthors: ["Laure", "Lilou", "Frédérique"],
     faqs: [
       {
         q: "Le ratissage est-il toujours nécessaire avant de peindre ?",
@@ -113,7 +113,7 @@ export const localPages: LocalPage[] = [
     price: "À partir de 25 €/m²",
     photos: ["r14.jpg", "r27.jpg", "r50.jpg", "r51.jpg", "r54.jpg", "r40.jpg"],
     beforeAfter: ["r37.jpg", "r40.jpg", "r29.jpg"],
-    reviewAuthors: ["E. N.", "A. M.", "C. M."],
+    reviewAuthors: ["Emma", "Alice", "Caroline"],
     faqs: [
       {
         q: "Fournissez-vous la peinture ?",
@@ -163,7 +163,7 @@ export const localPages: LocalPage[] = [
     price: "À partir de 10 €/m²",
     photos: ["IMG_2404", "69D76BD7", "2FFE2C3A", "IMG_2285", "2306BCA4", "IMG_2068"],
     beforeAfter: [],
-    reviewAuthors: ["C. M.", "L. P.", "L. M."],
+    reviewAuthors: ["Caroline", "Lilou", "Laure"],
     faqs: [
       {
         q: "Pouvez-vous aussi peindre après la pose des bandes ?",
@@ -213,7 +213,7 @@ export const localPages: LocalPage[] = [
     price: "Sur devis",
     photos: ["r22.jpg", "AFAE382C", "6EC6D516"],
     beforeAfter: ["r22.jpg", "6B186399"],
-    reviewAuthors: ["F. A.", "C. M.", "L. M."],
+    reviewAuthors: ["Frédérique", "Caroline", "Laure"],
     faqs: [
       {
         q: "Faites-vous des ravalements de façade ?",
@@ -278,7 +278,7 @@ export const localPages: LocalPage[] = [
       "combles-velux-vert-fonce.jpg",
     ],
     beforeAfter: [],
-    reviewAuthors: ["A. M.", "E. N.", "C. M."],
+    reviewAuthors: ["Alice", "Emma", "Caroline"],
     faqs: [
       {
         q: "En quoi consiste le projet déco complet ?",
