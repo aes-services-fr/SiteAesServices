@@ -17,6 +17,7 @@ import { Footer } from "./components/Footer";
 import { WhatsAppButton } from "./components/WhatsAppButton";
 import { MobileStickyCta } from "./components/MobileStickyCta";
 import { ChatWidget } from "./components/ChatWidget";
+import { EstimatorPromo } from "./components/EstimatorPromo";
 import { JsonLd } from "./components/JsonLd";
 import { Reveal } from "./components/Reveal";
 import { BlogTeaser } from "./components/blog/BlogTeaser";
@@ -32,7 +33,14 @@ export default function Home() {
         <Hero />
         <TrustStrip />
         <Reveal>
-          <Services aside={latestPosts.length > 0 ? <BlogTeaser posts={latestPosts} /> : undefined} />
+          <Services
+            aside={
+              <div className="grid gap-6">
+                <EstimatorPromo />
+                {latestPosts.length > 0 && <BlogTeaser posts={latestPosts} />}
+              </div>
+            }
+          />
         </Reveal>
         <Reveal><Reviews /></Reveal>
         <Reveal><Method /></Reveal>

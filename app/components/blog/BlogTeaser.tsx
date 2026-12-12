@@ -8,7 +8,7 @@ export function BlogTeaser({ posts }: { posts: BlogPost[] }) {
   return (
     <aside
       aria-label="Derniers articles du blog"
-      className="rounded-2xl border border-line bg-bg-soft p-5 sm:p-6 lg:sticky lg:top-24"
+      className="rounded-2xl border border-line bg-bg-soft p-5 sm:p-6"
     >
       <p className="text-sm font-semibold uppercase tracking-wide text-accent">Le blog</p>
       <h3 className="mt-1 font-serif text-xl font-bold text-ink">Conseils de peintre</h3>
