@@ -1,7 +1,7 @@
 ---
 title: "Projet déco d'un grand couloir à Vierzon : terracotta terre battue, portes et plafond"
 description: "Ratissage, peinture des murs, du plafond et des portes, mur et plafond terracotta couleur terre battue : un projet déco complet pour un grand couloir à Vierzon, étapes et devis gratuit."
-date: 2026-12-14
+date: 2026-12-12
 category: projet-deco-complet
 city: Vierzon
 image: /images/realisations/vierzon-couloir-terracotta-banc-poutre.jpg

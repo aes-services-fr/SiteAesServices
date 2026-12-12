@@ -162,6 +162,8 @@ export const site = {
     "Plaimpied-Givaudins",
     "Saint-Florent-sur-Cher",
     "Mehun-sur-Yèvre",
+    "Vierzon",
+    "Saint-Martin-d'Auxigny",
     "Lévet",
     "Saint-Just",
     "Avord",
@@ -335,7 +337,7 @@ export const faqs: Faq[] = [
   },
   {
     q: "Dans quel secteur vous déplacez-vous ?",
-    a: "Nous intervenons à Bourges et dans les communes alentour, dans un rayon d'environ 30 km : Saint-Doulchard, Saint-Germain-du-Puy, Mehun-sur-Yèvre, Saint-Florent-sur-Cher, Trouy et les villages voisins.",
+    a: "Nous intervenons à Bourges et dans les communes alentour, dans un rayon d'environ 30 km : Saint-Doulchard, Saint-Germain-du-Puy, Mehun-sur-Yèvre, Saint-Florent-sur-Cher, Saint-Martin-d'Auxigny, Vierzon, Trouy et les villages voisins.",
   },
   {
     q: "Combien de temps dure un chantier de peinture ?",
