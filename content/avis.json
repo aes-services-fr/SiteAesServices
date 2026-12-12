@@ -1,31 +1,81 @@
 [
   {
-    "author": "Frédérique Allard",
+    "author": "M.",
+    "rating": 5,
+    "text": "Nous avons été très satisfaits du résultat. Il faut aussi souligner la gentillesse et l'efficacité de Sébastien. Il a su répondre parfaitement à nos demandes un peu particulières. À noter le rôle de son épouse qui propose une « prestation décoration » qui a permis de nous donner de très bonnes idées en nous proposant des visualisations très inspirantes. Vivement conseillé !"
+  },
+  {
+    "author": "A.",
+    "rating": 5,
+    "text": "Je recommande vivement l'entreprise AES et Sébastien qui est très réactif et très professionnel !"
+  },
+  {
+    "author": "C.",
+    "rating": 5,
+    "text": "Très bon professionnel, travail très soigné et sérieux, finitions impeccables. Je recommande vivement !"
+  },
+  {
+    "author": "A. S.",
+    "rating": 5,
+    "text": "Très contente du résultat. J'ai fait appel à AES pour repenser tout mon couloir. Résultat : ce n'est plus un simple couloir mais une pièce de vie avec des couleurs chaleureuses. Merci beaucoup pour les conseils de pro. Petit avant/après très parlant."
+  },
+  {
+    "author": "A. B.",
+    "rating": 5,
+    "text": "Excellente expérience avec AES Services ! Travail très soigné, finitions impeccables et chantier laissé parfaitement propre. Sébastien est professionnel, ponctuel, à l'écoute et donne de très bons conseils tout au long du projet. Les délais ont été respectés et le résultat est à la hauteur de mes attentes. Je recommande sans hésiter cette entreprise pour tous vos travaux de peinture."
+  },
+  {
+    "author": "D.",
+    "rating": 5,
+    "text": "Très bon professionnel avec savoir-être, ponctuel, courageux et motivé face à un chantier difficile d'une cage d'escalier, il ne minimise pas ses efforts pour apporter pleinement satisfaction. Bonne communication, de très bons conseils et chantier propre. Je recommande vivement ce peintre qui travaille avec précision et le goût du travail bien fait. Tarification raisonnable pour la prestation."
+  },
+  {
+    "author": "A.",
+    "rating": 5,
+    "text": "Un artisan très professionnel, consciencieux et minutieux dans son travail. Je recommande AES Services les yeux fermés."
+  },
+  {
+    "author": "É.",
+    "rating": 5,
+    "text": "Sébastien est un artisan très professionnel. Il a été très réactif pour la réalisation du devis. Travail propre et précis, je suis très satisfait de lui. Je recommande les yeux fermés."
+  },
+  {
+    "author": "C.",
+    "rating": 5,
+    "text": "Sébastien d'AES Services nous a fait du très bon travail ! C'est propre, précis et au-dessus de nos attentes ! Merci pour votre professionnalisme. Je recommande ses services !"
+  },
+  {
+    "author": "T. V.",
+    "rating": 5,
+    "text": "Chantier réalisé avec soin et dans le respect des délais, artisan sérieux !"
+  },
+  {
+    "author": "F. A.",
     "rating": 5,
     "text": "Un travail impeccable. 65 m² de plafond à enduire et repeindre, pour un résultat magnifique. Sébastien travaille avec beaucoup de soin, il est méticuleux et attentif au moindre détail. Je recommande fortement ses prestations."
   },
   {
-    "author": "Lilou Pasquet",
+    "author": "L. P.",
     "rating": 5,
     "text": "Travail impeccable du début à la fin ! Sébastien a enduit et rattrapé tous les murs du salon, de la salle à manger et de la chambre, et le résultat est vraiment parfait : des murs lisses, propres, avec des finitions soignées. Artisan sérieux, ponctuel, très professionnel et à l'écoute. Chantier laissé propre après son passage. Je recommande les yeux fermés !"
   },
   {
-    "author": "Laure Mourlin",
+    "author": "L. M.",
     "rating": 5,
     "text": "Travail d'une qualité irréprochable ! J'ai fait appel à Sébastien pour un ratissage complet de mon appartement. Résultat, un chantier rapide, soigné, avec des finitions impeccables. Je recommande vivement."
   },
   {
-    "author": "Caroline Menge",
+    "author": "C. M.",
     "rating": 5,
     "text": "J'ai sollicité Sébastien pour refaire une cage d'escalier et l'étage sous combles. Un chantier impeccable, rapide et propre. Le résultat est parfait ! Sébastien a été ponctuel et fiable. Je recommande ses services."
   },
   {
-    "author": "Emma Nicaud",
+    "author": "E. N.",
     "rating": 5,
     "text": "Très satisfaite de l'entreprise AES SERVICES ! Travail impeccable pour la peinture et le parquet, finitions soignées et chantier propre. Sébastien est au top : professionnel, à l'écoute et de très bon conseil. Je recommande les yeux fermés !"
   },
   {
-    "author": "Alice Millet",
+    "author": "A. M.",
     "rating": 5,
     "text": "Nous avons fait appel à M. Joaquim pour la chambre de notre futur bébé et le rendu est nickel. Travail rapide avec de belles finitions. Je recommande."
   }
