@@ -9,6 +9,7 @@ import { BookingButton } from "./BookingButton";
 import { GoogleRating } from "./GoogleRating";
 import { CheckIcon } from "./icons";
 import { InstagramCard } from "./InstagramCard";
+import { SocialCard } from "./SocialCards";
 
 // Full-screen hero: signature photo (Ken Burns) behind a charcoal scrim, with
 // a staggered entrance for the content.
@@ -123,8 +124,10 @@ export function Hero() {
           </BookingButton>
         </motion.div>
 
-        <motion.div variants={item} className="xl:hidden">
+        <motion.div variants={item} className="flex flex-wrap items-center gap-3 xl:hidden">
           <InstagramCard variant="pill" />
+          <SocialCard network="tiktok" variant="pill" />
+          <SocialCard network="linkedin" variant="pill" />
         </motion.div>
 
         <motion.div variants={item} className="w-full max-w-3xl border-t border-white/15 pt-5">
@@ -144,14 +147,16 @@ export function Hero() {
         </motion.div>
       </motion.div>
 
-      {/* Carte Instagram : à droite, sur la photo de l'escalier (grand écran) */}
+      {/* Cartes Instagram, TikTok, LinkedIn : à droite, sur la photo de l'escalier (grand écran) */}
       <motion.div
         initial={reduce ? false : { opacity: 0, x: 24 }}
         animate={reduce ? false : { opacity: 1, x: 0 }}
         transition={{ duration: 0.6, delay: 0.7, ease: "easeOut" }}
-        className="absolute right-8 top-28 z-10 hidden w-[19rem] 2xl:right-14 xl:block"
+        className="absolute right-8 top-28 z-10 hidden w-[19rem] flex-col gap-3 2xl:right-14 xl:flex"
       >
         <InstagramCard variant="card" />
+        <SocialCard network="tiktok" variant="card" />
+        <SocialCard network="linkedin" variant="card" />
       </motion.div>
     </section>
   );
