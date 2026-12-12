@@ -35,10 +35,10 @@ export default function Home() {
           <Services aside={latestPosts.length > 0 ? <BlogTeaser posts={latestPosts} /> : undefined} />
         </Reveal>
         <Reveal><Reviews /></Reveal>
+        <Reveal><Method /></Reveal>
         <Reveal><Decoration /></Reveal>
         <Reveal><Gallery /></Reveal>
         <Reveal><BeforeAfter /></Reveal>
-        <Reveal><Method /></Reveal>
         <Reveal><About /></Reveal>
         <Reveal><ChantierVideos /></Reveal>
         <Reveal><ServiceArea /></Reveal>
