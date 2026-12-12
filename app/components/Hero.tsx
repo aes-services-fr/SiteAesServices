@@ -152,7 +152,7 @@ export function Hero() {
         initial={reduce ? false : { opacity: 0, x: 24 }}
         animate={reduce ? false : { opacity: 1, x: 0 }}
         transition={{ duration: 0.6, delay: 0.7, ease: "easeOut" }}
-        className="absolute right-8 top-28 z-10 hidden w-[19rem] flex-col gap-3 2xl:right-14 xl:flex"
+        className="absolute right-8 top-28 z-10 hidden w-[19rem] origin-top-right flex-col gap-3 2xl:right-14 xl:flex [@media(max-height:860px)]:scale-[0.85] [@media(max-height:760px)]:!scale-[0.64] [@media(max-height:760px)]:!top-24"
       >
         <InstagramCard variant="card" />
         <SocialCard network="tiktok" variant="card" />
