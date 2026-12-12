@@ -26,11 +26,11 @@ Chaque étape salit ou abîme la précédente si elle est faite dans le mauvais 
 6. **Pose du sol.** Une fois la peinture sèche, on retire l'ancien revêtement si nécessaire, on prépare le support, on pose la sous-couche puis les lames, parquet stratifié ou lames PVC clipsables. Voir notre article sur la [pose de parquet à La Chapelle-Saint-Ursin](/blog/pose-parquet-la-chapelle-saint-ursin/).
 7. **Finitions.** Plinthes, seuils et retouches, puis nettoyage complet de la pièce.
 
-![Chambre avec placo neuf et parquet posé avant la mise en peinture](/images/realisations/2306BCA4-3220-4729-A996-EFA839B5A7D5_1_105_c.jpeg)
+![Chambre aux murs rose poudré et au parquet clair, après peinture](/images/realisations/r36.jpg)
 
 ## Pourquoi poser le sol en dernier ?
 
-Parce qu'un sol neuf n'aime pas les chantiers : poussière de ponçage, projections de peinture, passages d'échelle. En posant les lames une fois les murs et le plafond terminés, vous obtenez un sol parfaitement propre, sans avoir à le protéger pendant toute la durée des travaux. Dans certains cas, par exemple quand le sol est déjà posé comme sur le chantier ci-dessus, on le protège soigneusement et on peint par-dessus : nous voyons cela ensemble lors de la visite.
+Parce qu'un sol neuf n'aime pas les chantiers : poussière de ponçage, projections de peinture, passages d'échelle. En posant les lames une fois les murs et le plafond terminés, vous obtenez un sol parfaitement propre, sans avoir à le protéger pendant toute la durée des travaux. Si votre sol est déjà posé, nous le protégeons soigneusement avant de peindre : nous voyons cela ensemble lors de la visite.
 
 ## Combien de temps faut-il pour une chambre ?
 
