@@ -2,6 +2,7 @@ import Link from "next/link";
 import { site } from "./lib/site";
 import { asset } from "./lib/asset";
 import { PhoneIcon } from "./components/icons";
+import { TrackedPhoneLink } from "./components/TrackedPhoneLink";
 
 export default function NotFound() {
   return (
@@ -29,13 +30,13 @@ export default function NotFound() {
         >
           Retour à l&apos;accueil
         </Link>
-        <a
-          href={`tel:${site.phone}`}
+        <TrackedPhoneLink
+          source="404"
           className="inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold text-ink ring-1 ring-line hover:bg-bg-soft"
         >
           <PhoneIcon className="text-base text-accent" />
           {site.phoneDisplay}
-        </a>
+        </TrackedPhoneLink>
       </div>
     </main>
   );

@@ -2,6 +2,7 @@ import { site } from "../lib/site";
 import { ContactForm } from "./ContactForm";
 import { GoogleRating } from "./GoogleRating";
 import { BookingButton } from "./BookingButton";
+import { TrackedPhoneLink } from "./TrackedPhoneLink";
 import { PhoneIcon, WhatsAppIcon, MailIcon, MapPinIcon, ClockIcon } from "./icons";
 
 const PREFILLED = `Bonjour ${site.name}, je souhaite un devis gratuit pour des travaux de peinture.`;
@@ -33,8 +34,8 @@ export function Contact() {
         <div className="grid gap-8 lg:grid-cols-2">
           {/* Direct contact methods */}
           <div className="flex flex-col gap-3">
-            <a
-              href={`tel:${site.phone}`}
+            <TrackedPhoneLink
+              source="contact_section"
               className="flex items-center gap-4 rounded-2xl border border-line bg-white p-5 transition-colors hover:border-accent"
             >
               <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-accent/12 text-accent">
@@ -46,7 +47,7 @@ export function Contact() {
                   {site.phoneDisplay}
                 </span>
               </span>
-            </a>
+            </TrackedPhoneLink>
 
             {site.whatsappEnabled && (
               <a

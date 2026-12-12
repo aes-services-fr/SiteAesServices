@@ -4,6 +4,7 @@ import { localPages } from "../lib/pages-locales";
 import { asset } from "../lib/asset";
 import { PhoneIcon, MailIcon, MapPinIcon, InstagramIcon, FacebookIcon } from "./icons";
 import { ManageCookiesButton } from "./Analytics";
+import { TrackedPhoneLink } from "./TrackedPhoneLink";
 
 export function Footer() {
   const year = "2026"; // build-time constant (export statique)
@@ -26,9 +27,9 @@ export function Footer() {
           </p>
 
           <div className="mt-5 flex flex-col gap-2 text-sm">
-            <a href={`tel:${site.phone}`} className="flex items-center gap-2 text-bg/90 hover:text-bg">
+            <TrackedPhoneLink source="footer" className="flex items-center gap-2 text-bg/90 hover:text-bg">
               <PhoneIcon className="text-base text-accent-soft" /> {site.phoneDisplay}
-            </a>
+            </TrackedPhoneLink>
             <a href={`mailto:${site.email}`} className="flex items-center gap-2 text-bg/90 hover:text-bg">
               <MailIcon className="text-base text-accent-soft" /> {site.email}
             </a>
