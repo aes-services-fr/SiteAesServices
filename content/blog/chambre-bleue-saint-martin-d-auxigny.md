@@ -1,14 +1,14 @@
 ---
-title: "Chambre bleu marine avec arche et plafond peint : peinture décorative à Bourges"
-description: "Mur d'accent en arche, plafond et porte bleu marine sur fond beige : comment se réalise une chambre en peinture décorative à Bourges, préparation, finitions et devis gratuit."
+title: "Chambre bleu marine avec arche et plafond peint à Saint-Martin-d'Auxigny"
+description: "Mur d'accent en arche, plafond et porte bleu marine sur fond beige : comment se réalise une chambre en peinture décorative près de Bourges, préparation, finitions et devis gratuit."
 date: 2026-12-09
 category: projet-deco-complet
-city: Bourges
+city: Saint-Martin-d'Auxigny
 image: /images/realisations/chambre-bleue-lit-arche.jpg
-imageAlt: "Chambre avec plafond bleu marine, mur d'accent en arche bleu marine et murs beiges, peinture décorative à Bourges (18)"
+imageAlt: "Chambre avec plafond bleu marine, mur d'accent en arche bleu marine et murs beiges, peinture décorative à Saint-Martin-d'Auxigny (18)"
 ---
 
-Une chambre toute blanche, c'est sage. Une chambre avec une arche bleu marine derrière le lit, un plafond de la même teinte et une porte qui prolonge le motif, c'est une pièce qui a du caractère. C'est le type de projet que nous réalisons en peinture décorative : une idée précise, des teintes soutenues et des lignes nettes.
+Une chambre toute blanche, c'est sage. Une chambre avec une arche bleu marine derrière le lit, un plafond de la même teinte et une porte qui prolonge le motif, c'est une pièce qui a du caractère. Réalisée à Saint-Martin-d'Auxigny, près de Bourges, c'est le type de projet que nous réalisons en peinture décorative : une idée précise, des teintes soutenues et des lignes nettes.
 
 Voici comment se construit une chambre comme celle-ci, et ce qu'il faut savoir avant de se lancer.
 
@@ -82,8 +82,8 @@ Non. Nous intervenons à Bourges et dans les communes situées dans un rayon de 
 
 ## Peinture décorative à Bourges et dans le Cher
 
-Nous réalisons des chambres, séjours, cages d'escalier et couloirs en peinture décorative à Bourges et dans les communes voisines : Saint-Doulchard, Marmagne, Trouy, La Chapelle-Saint-Ursin, Saint-Germain-du-Puy, Plaimpied-Givaudins, Mehun-sur-Yèvre, Saint-Florent-sur-Cher et jusqu'à 30 km autour de Bourges.
+Nous réalisons des chambres, séjours, cages d'escalier et couloirs en peinture décorative à Bourges et dans les communes voisines : Saint-Doulchard, Marmagne, Trouy, La Chapelle-Saint-Ursin, Saint-Germain-du-Puy, Plaimpied-Givaudins, Saint-Martin-d'Auxigny, Mehun-sur-Yèvre, Saint-Florent-sur-Cher et jusqu'à 30 km autour de Bourges.
 
-## Un projet de chambre déco à Bourges ?
+## Un projet de chambre déco près de Bourges ?
 
 Contactez-nous pour un devis gratuit : nous venons voir votre pièce, nous échangeons sur vos envies et nous vous répondons sous 24 h. Pour en savoir plus, consultez notre page [projet déco complet à Bourges](/decoration-peinture-bourges/).
