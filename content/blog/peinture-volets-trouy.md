@@ -1,7 +1,7 @@
 ---
 title: "Peinture de volets à Trouy : préparation, étapes et conseils d'un peintre"
 description: "Volets écaillés, grisés ou abîmés à Trouy : nettoyage, ponçage, sous-couche et peinture extérieure durable, par un peintre en bâtiment près de Bourges. Devis gratuit."
-date: 2026-12-11
+date: 2026-12-02
 category: facade-et-volets
 city: Trouy
 image: /images/realisations/volets-trouy-13.jpg

@@ -1,7 +1,7 @@
 ---
 title: "Projet déco complet à Bourges : du conseil couleur au chantier de peinture"
 description: "Conseil déco, planche visuelle et chantier de peinture avec une seule équipe : comment se déroule un projet déco complet à Bourges, étapes, couleurs et devis gratuit."
-date: 2026-12-09
+date: 2026-12-07
 category: projet-deco-complet
 city: Bourges
 image: /images/realisations/escalier-chene-terracotta-vert.jpg
@@ -39,7 +39,7 @@ C'est important pour les teintes soutenues. Un vert foncé ou un bleu marine par
 
 - **Vert olive** : très apprécié sous combles et sur les poutres apparentes, il donne une ambiance chaleureuse et enveloppante.
 - **Terracotta** : sur un mur de cage d'escalier ou de couloir, il réchauffe un espace de passage et se marie bien avec le bois.
-- **Bleu marine** : en mur d'accent, en arche derrière une tête de lit ou sur le plafond, il crée une chambre profonde et apaisante.
+- **Bleu marine** : en mur d'accent, en arche derrière une tête de lit ou sur le plafond, il crée une chambre profonde et apaisante : voir notre article sur une [chambre bleu marine avec arche et plafond peint](/blog/chambre-bleue-saint-martin-d-auxigny/).
 - **Taupe** : une couleur douce et élégante pour une pièce de vie, facile à accorder avec les autres teintes.
 
 ![Pièce sous combles avec mur vert olive, poutres apparentes en bois et banquette](/images/realisations/combles-mur-vert-poutres.jpg)
