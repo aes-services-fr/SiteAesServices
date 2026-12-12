@@ -2,9 +2,17 @@ import Link from "next/link";
 import { site } from "../lib/site";
 import { localPages } from "../lib/pages-locales";
 import { asset } from "../lib/asset";
-import { PhoneIcon, MailIcon, MapPinIcon, InstagramIcon, FacebookIcon } from "./icons";
+import { PhoneIcon, MailIcon, MapPinIcon, InstagramIcon, FacebookIcon, TikTokIcon, LinkedInIcon } from "./icons";
+import { brand } from "../lib/brand";
 import { ManageCookiesButton } from "./Analytics";
 import { TrackedPhoneLink } from "./TrackedPhoneLink";
+
+const socials = [
+  { label: "Instagram", href: site.social.instagram, Icon: InstagramIcon, bg: brand.instagram.button, shadow: "none" },
+  { label: "Facebook", href: site.social.facebook, Icon: FacebookIcon, bg: "#1877f2", shadow: "none" },
+  { label: "TikTok", href: site.social.tiktok, Icon: TikTokIcon, bg: brand.tiktok.button, shadow: "-2px -2px 0 #25f4ee, 2px 2px 0 #fe2c55" },
+  { label: "LinkedIn", href: site.social.linkedin, Icon: LinkedInIcon, bg: brand.linkedin.button, shadow: "none" },
+];
 
 export function Footer() {
   const year = "2026"; // build-time constant (export statique)
@@ -39,30 +47,23 @@ export function Footer() {
             </span>
           </div>
 
-          <div className="mt-5 flex gap-3">
-            {site.social.instagram && (
-              <a
-                href={site.social.instagram}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Instagram"
-                className="inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1.5 text-xs font-medium hover:bg-white/20"
-              >
-                <InstagramIcon className="text-base" />
-                Instagram
-              </a>
-            )}
-            {site.social.facebook && (
-              <a
-                href={site.social.facebook}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Facebook"
-                className="inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1.5 text-xs font-medium hover:bg-white/20"
-              >
-                <FacebookIcon className="text-base" />
-                Facebook
-              </a>
+          <div className="mt-5 flex flex-wrap gap-3">
+            {socials.map(
+              (n) =>
+                n.href && (
+                  <a
+                    key={n.label}
+                    href={n.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={n.label}
+                    className="inline-flex items-center gap-2 rounded-full px-3.5 py-1.5 text-xs font-semibold text-white transition-transform hover:scale-105"
+                    style={{ background: n.bg, boxShadow: n.shadow }}
+                  >
+                    <n.Icon className="text-base" />
+                    {n.label}
+                  </a>
+                ),
             )}
           </div>
         </div>
