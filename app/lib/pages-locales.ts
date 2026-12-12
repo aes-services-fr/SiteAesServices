@@ -25,7 +25,7 @@ export const localPages: LocalPage[] = [
     serviceId: "ratissage-poncage",
     title: "Ratissage de murs et plafonds à Bourges",
     description:
-      "Ratissage et ponçage de murs et plafonds à Bourges et dans le Cher : supports lisses avant peinture. À partir de 20 €/m². Devis gratuit sous 24h.",
+      "Ratissage et ponçage de murs et plafonds à Bourges et dans le Cher : supports lisses avant peinture. À partir de 25 €/m². Devis gratuit sous 24h.",
     h1: "Ratissage de murs et plafonds à Bourges",
     intro: [
       "Le ratissage consiste à appliquer un enduit en une à deux couches sur un mur ou un plafond, puis à le poncer, pour obtenir une surface parfaitement lisse. C'est l'étape qui décide du rendu final : une peinture, même de qualité, ne cache ni les fissures, ni les anciens enduits abîmés, ni les traces de papier peint.",
@@ -55,7 +55,7 @@ export const localPages: LocalPage[] = [
         text: "Ponçage soigné, puis nettoyage des poussières avant la sous-couche et la peinture.",
       },
     ],
-    price: "À partir de 20 €/m²",
+    price: "À partir de 25 €/m²",
     heroPhoto: {
       src: "/images/chantier-ratissage.jpg",
       alt: "Sébastien Joaquim ratisse un mur à la lisseuse, peintre en bâtiment à Bourges",
@@ -75,7 +75,7 @@ export const localPages: LocalPage[] = [
       },
       {
         q: "Combien coûte un ratissage ?",
-        a: "À partir de 20 €/m². Le tarif exact dépend de la surface et de l'état des supports : il figure ligne par ligne sur votre devis gratuit.",
+        a: "À partir de 25 €/m². Le tarif exact dépend de la surface et de l'état des supports : il figure ligne par ligne sur votre devis gratuit.",
       },
     ],
   },
@@ -84,7 +84,7 @@ export const localPages: LocalPage[] = [
     serviceId: "mise-en-peinture",
     title: "Peinture intérieure à Bourges",
     description:
-      "Peintre en bâtiment à Bourges : peinture de murs et plafonds, impression et deux couches de finition. À partir de 20 €/m². Devis gratuit sous 24h.",
+      "Peintre en bâtiment à Bourges : peinture de murs et plafonds, impression et deux couches de finition. À partir de 25 €/m². Devis gratuit sous 24h.",
     h1: "Peinture intérieure à Bourges et dans le Cher",
     intro: [
       "Une belle peinture intérieure se joue d'abord dans la préparation : impression, révision de l'enduit, deux couches de finition. C'est ce qui rend des murs et des plafonds nets et durables.",
@@ -110,7 +110,7 @@ export const localPages: LocalPage[] = [
         text: "Application soignée dans la teinte et la finition de votre choix, puis nettoyage du chantier.",
       },
     ],
-    price: "À partir de 20 €/m²",
+    price: "À partir de 25 €/m²",
     photos: ["r14.jpg", "r27.jpg", "r50.jpg", "r51.jpg", "r54.jpg", "r40.jpg"],
     beforeAfter: ["r37.jpg", "r40.jpg", "r29.jpg"],
     reviewAuthors: ["Emma Nicaud", "Alice Millet", "Caroline Menge"],

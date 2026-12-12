@@ -172,7 +172,7 @@ export const services: Service[] = [
     title: "Mise en peinture",
     description:
       "Impression, révision d'enduit et deux couches de finition, pour des murs et plafonds nets et durables.",
-    price: "À partir de 20 €/m²",
+    price: "À partir de 25 €/m²",
     category: "Intérieur",
   },
   {
@@ -180,7 +180,7 @@ export const services: Service[] = [
     title: "Ratissage & ponçage",
     description:
       "Ratissage en une à deux couches puis ponçage, pour des supports parfaitement lisses avant peinture.",
-    price: "À partir de 20 €/m²",
+    price: "À partir de 25 €/m²",
     category: "Intérieur",
   },
   {

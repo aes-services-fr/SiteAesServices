@@ -1,6 +1,6 @@
 ---
 title: "Ratissage de murs à Marmagne : quand le faire et à quel prix ?"
-description: "Papier peint à retirer, murs fissurés, enduit irrégulier : à quoi sert le ratissage, ses étapes et son prix à partir de 20 €/m², à Marmagne et près de Bourges."
+description: "Papier peint à retirer, murs fissurés, enduit irrégulier : à quoi sert le ratissage, ses étapes et son prix à partir de 25 €/m², à Marmagne et près de Bourges."
 date: 2026-12-10
 category: ratissage-poncage
 city: Marmagne
@@ -49,14 +49,14 @@ Quand un ratissage est nécessaire, l'ordre compte : rebouchage, primaire d'accr
 
 ## Combien coûte un ratissage à Marmagne ?
 
-Chez AES SERVICES, le ratissage et le ponçage démarrent **à partir de 20 €/m²**. Le tarif exact dépend :
+Chez AES SERVICES, le ratissage et le ponçage démarrent **à partir de 25 €/m²**. Le tarif exact dépend :
 
 - de la surface, murs et plafonds compris ;
 - de l'état de départ : un mur à peine irrégulier demande moins d'enduit qu'un mur très abîmé ;
 - du nombre de couches nécessaires ;
 - de la dépose éventuelle d'un papier peint ou d'un ancien revêtement.
 
-Pour vous donner une idée : une chambre de 12 m² représente environ 30 m² de murs et 12 m² de plafond, soit 42 m². Si tout est ratissé, cela correspond approximativement à 840 € au tarif de départ. Ce chiffre reste indicatif et sous réserve d'un rendez-vous sur place : le prix final dépend de l'état du support et des préparations nécessaires. Il figure ensuite ligne par ligne sur votre devis, gratuit et sans engagement.
+Pour vous donner une idée : une chambre de 12 m² représente environ 30 m² de murs et 12 m² de plafond, soit 42 m². Si tout est ratissé, cela correspond approximativement à 1 050 € au tarif de départ. Ce chiffre reste indicatif et sous réserve d'un rendez-vous sur place : le prix final dépend de l'état du support et des préparations nécessaires. Il figure ensuite ligne par ligne sur votre devis, gratuit et sans engagement.
 
 ## Ratisser et peindre dans la foulée
 
@@ -82,7 +82,7 @@ Pas immédiatement : l'enduit doit sécher, puis être poncé et dépoussiéré.
 
 ### Combien coûte un ratissage à Marmagne ?
 
-Le ratissage et le ponçage démarrent à partir de 20 €/m². Le tarif exact dépend de la surface et de l'état des murs ou des plafonds. Le devis est gratuit.
+Le ratissage et le ponçage démarrent à partir de 25 €/m². Le tarif exact dépend de la surface et de l'état des murs ou des plafonds. Le devis est gratuit.
 
 ### Intervenez-vous à Marmagne ?
 
