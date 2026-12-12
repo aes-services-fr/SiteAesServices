@@ -38,8 +38,6 @@ C'est la question que l'on nous pose le plus souvent, et la réponse est simple 
 
 Si vous gardez vos plinthes, la finition au joint acrylique permet de raccorder proprement le sol au mur, sans les déposer. C'est l'un des avantages de confier la peinture et la pose de sol au même artisan : tout s'enchaîne dans le bon ordre, avec un seul interlocuteur.
 
-![Entrée rénovée avec un mur taupe et un sol imitation bois foncé](/images/realisations/r46.jpg)
-
 ## Quels sols peut-on recouvrir ?
 
 Le parquet clipsable se pose sur la plupart des sols existants, à condition qu'ils soient sains et plans : carrelage, ancien parquet, dalle, chape. Nous vérifions cela lors de la visite et nous vous disons honnêtement si une préparation supplémentaire est nécessaire.

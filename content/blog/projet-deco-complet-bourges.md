@@ -27,7 +27,7 @@ Il convient à ceux qui veulent repenser l'ambiance d'une pièce, pas seulement 
 2. **La planche visuelle.** Une planche visuelle vous permet de voir l'ambiance prévue avant de lancer les travaux. C'est elle qui évite les mauvaises surprises : vous validez un rendu, pas une promesse.
 3. **Le chantier déco.** Les travaux de peinture et de mise en couleur sont réalisés en suivant le projet validé : préparation des murs, sous-couche, couleurs, finitions.
 
-![Chambre avec mur d'accent en arche bleu marine, plafond bleu marine et murs beiges](/images/realisations/chambre-bleue-lit-arche.jpg)
+![Cage d'escalier en bois avec porte de placard sous l'escalier peinte en vert olive](/images/realisations/escalier-porte-verte-placard.jpg)
 
 ## Pourquoi tout confier à la même équipe ?
 
