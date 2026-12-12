@@ -4,8 +4,8 @@ description: "Volets écaillés, grisés ou abîmés à Trouy : nettoyage, ponç
 date: 2026-12-11
 category: facade-et-volets
 city: Trouy
-image: /images/realisations/r22.jpg
-imageAlt: "Façade et volet de lucarne repeints en blanc, peinture extérieure à Bourges (18)"
+image: /images/realisations/volets-trouy-13.jpg
+imageAlt: "Façade d'une maison à Trouy avec volets en bois repeints en bleu-gris"
 ---
 
 Vos volets ont perdu leur couleur, la peinture s'écaille ou le bois commence à grisonner ? À Trouy comme partout dans le Cher, les volets encaissent la pluie, le soleil et le gel toute l'année. Bien repeints, ils retrouvent leur allure et sont protégés pour plusieurs saisons. Voici comment se déroule une peinture de volets, ce qui compte vraiment et les questions à se poser avant de commencer.
@@ -26,7 +26,7 @@ Sur un élément extérieur, la peinture ne tient que si elle accroche à un sup
 6. **Sous-couche adaptée au support.** Le bois, le métal et le PVC n'ont pas les mêmes besoins. La sous-couche assure l'accroche et la protection du matériau.
 7. **Peinture de finition.** Deux couches de peinture extérieure, avec le temps de séchage entre chacune, pour un rendu régulier et durable.
 
-![Façade et volet de lucarne avant travaux, peinture écaillée](/images/realisations/r18.jpg)
+![Volet en bois à barre en Z repeint en bleu-gris, finition soignée, à Trouy](/images/realisations/volets-trouy-01.jpg)
 
 ## Bois, PVC, aluminium : le traitement n'est pas le même
 
@@ -35,6 +35,8 @@ Sur un élément extérieur, la peinture ne tient que si elle accroche à un sup
 - **Volets métalliques :** il faut traiter la rouille avant de peindre, sinon elle ressort sous la peinture.
 
 Lors de la visite, nous vous disons ce qui est possible et ce qui ne l'est pas sur vos volets : c'est le moment de parler matériau, couleur et finition.
+
+![Fenêtre blanche avec deux volets en bois repeints en bleu-gris à Trouy](/images/realisations/volets-trouy-03.jpg)
 
 ## Quelle période pour peindre des volets ?
 

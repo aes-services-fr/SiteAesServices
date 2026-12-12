@@ -4,8 +4,8 @@ description: "Parquet stratifié ou lames clipsables à La Chapelle-Saint-Ursin 
 date: 2026-12-02
 category: pose-de-sol
 city: La Chapelle-Saint-Ursin
-image: /images/realisations/r51.jpg
-imageAlt: "Pièce de vie ouverte repeinte en blanc avec parquet clipsable, peintre en bâtiment à Bourges (18)"
+image: /images/realisations/2306BCA4-3220-4729-A996-EFA839B5A7D5_1_105_c.jpeg
+imageAlt: "Chambre en cours de rénovation à La Chapelle-Saint-Ursin : murs en placo avec bandes et parquet clipsable brun foncé posé"
 ---
 
 Vous habitez La Chapelle-Saint-Ursin et vous voulez changer le sol de votre salon, de votre chambre ou de tout votre logement ? Parquet stratifié ou lames clipsables : la pose est rapide quand elle est bien préparée, et elle change complètement l'allure d'une pièce. Voici comment se déroule une pose de parquet, ce qui fait varier le prix et les points à surveiller.
