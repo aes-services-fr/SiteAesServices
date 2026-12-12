@@ -69,7 +69,7 @@ content:
     list: true
     fields:
       - name: author
-        label: "Prénom et nom"
+        label: "Initiales (avis anonymes, ex. A. M.)"
         type: string
       - name: rating
         label: "Note (1 à 5)"
