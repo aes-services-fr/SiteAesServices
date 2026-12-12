@@ -126,7 +126,7 @@ export const site = {
     instagram: "https://www.instagram.com/aesservices____/",
     // À renseigner : les cartes TikTok et LinkedIn de la bannière n'apparaissent que si le lien est rempli.
     tiktok: "https://www.tiktok.com/@aesservices",
-    linkedin: "",
+    linkedin: "https://www.linkedin.com/in/s%C3%A9bastien-joaquim-b26389455/",
     facebook: "https://www.facebook.com/profile.php?id=61570133319256",
   },
 

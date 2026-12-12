@@ -7,6 +7,7 @@ import { asset } from "../lib/asset";
 import { trackEvent } from "../lib/analytics";
 import { InstagramIcon } from "./icons";
 import { InstagramCard } from "./InstagramCard";
+import { SocialBubble, SocialCard } from "./SocialCards";
 
 // Bouton Instagram qui suit le visiteur sur tout le site. Il apparaît après
 // quelques centaines de pixels de défilement (la carte de la bannière est
@@ -58,6 +59,12 @@ export function InstagramFloating() {
           </span>
         </motion.a>
       )}
+      {visible && (
+        <>
+          <SocialBubble network="tiktok" className="bottom-[14rem]" />
+          <SocialBubble network="linkedin" className="bottom-[17.5rem]" />
+        </>
+      )}
       {visible && !closed && (
         <motion.div
           key="ig-card"
@@ -65,8 +72,10 @@ export function InstagramFloating() {
           animate={{ opacity: 1, y: 0 }}
           exit={reduce ? { opacity: 0 } : { opacity: 0, y: 16 }}
           transition={{ duration: 0.25 }}
-          className="fixed bottom-24 right-6 z-40 hidden w-[19rem] md:block"
+          className="fixed bottom-24 right-6 z-40 hidden w-[19rem] flex-col items-end gap-2 md:flex"
         >
+          <SocialCard network="linkedin" variant="pill" source="floating_card" />
+          <SocialCard network="tiktok" variant="pill" source="floating_card" />
           <InstagramCard variant="card" source="floating_card" />
           <button
             type="button"
