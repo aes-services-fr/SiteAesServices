@@ -12,6 +12,7 @@ const NAV = [
   { href: "#avis", label: "Avis" },
   { href: "#realisations", label: "Réalisations" },
   { href: "#faq", label: "FAQ" },
+  { href: "/estimation-devis/", label: "Estimer mon devis" },
   { href: "/blog/", label: "Blog" },
   { href: "#contact", label: "Contact" },
 ];

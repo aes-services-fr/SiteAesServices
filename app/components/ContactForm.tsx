@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { site } from "../lib/site";
 import { trackEvent } from "../lib/analytics";
 
@@ -11,6 +11,20 @@ type Status = "idle" | "loading" | "success" | "error";
 // falls back to a mailto: link, both work on a static export.
 export function ContactForm() {
   const [status, setStatus] = useState<Status>("idle");
+  const formRef = useRef<HTMLFormElement>(null);
+
+  // Pré-remplit le message avec l'estimation faite sur /estimation-devis/.
+  useEffect(() => {
+    const fill = () => {
+      try {
+        const txt = sessionStorage.getItem("aes_estimation");
+        const area = formRef.current?.elements.namedItem("message") as HTMLTextAreaElement | null;
+        if (txt && area) area.value = txt;
+      } catch {}
+    };
+    window.addEventListener("aes-estimation", fill);
+    return () => window.removeEventListener("aes-estimation", fill);
+  }, []);
   const useApi = Boolean(site.formAccessKey);
 
   const onSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
@@ -110,7 +124,7 @@ export function ContactForm() {
   }
 
   return (
-    <form onSubmit={onSubmit} className="grid gap-3">
+    <form ref={formRef} onSubmit={onSubmit} className="grid gap-3">
       {/* Honeypot anti-spam */}
       <input
         type="checkbox"
