@@ -3,11 +3,10 @@
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { site } from "../lib/site";
-import { asset } from "../lib/asset";
 import { trackEvent } from "../lib/analytics";
 import { InstagramIcon } from "./icons";
 import { InstagramCard } from "./InstagramCard";
-import { SocialBubble, SocialCard } from "./SocialCards";
+import { BrandAvatar, SocialBubble, SocialCard, brand } from "./SocialCards";
 
 // Bouton Instagram qui suit le visiteur sur tout le site. Il apparaît après
 // quelques centaines de pixels de défilement (la carte de la bannière est
@@ -45,15 +44,11 @@ export function InstagramFloating() {
           transition={{ duration: 0.25 }}
           className="fixed bottom-[10.5rem] right-4 z-40 flex items-center gap-2 rounded-full bg-white p-1 text-ink shadow-lg ring-1 ring-black/10 transition-transform hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent md:hidden"
         >
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src={asset("/images/instagram-profile.jpg")}
-            alt=""
-            className="h-12 w-12 rounded-full object-cover ring-2 ring-accent"
-          />
+          <BrandAvatar network="instagram" size="h-12 w-12" />
           <span
             aria-hidden
-            className="absolute -right-0.5 -top-0.5 flex h-5 w-5 items-center justify-center rounded-full bg-accent text-white ring-2 ring-white"
+            className="absolute -right-0.5 -top-0.5 flex h-5 w-5 items-center justify-center rounded-full text-white ring-2 ring-white"
+            style={{ background: brand.instagram.button }}
           >
             <InstagramIcon className="text-[11px]" />
           </span>
@@ -72,11 +67,11 @@ export function InstagramFloating() {
           animate={{ opacity: 1, y: 0 }}
           exit={reduce ? { opacity: 0 } : { opacity: 0, y: 16 }}
           transition={{ duration: 0.25 }}
-          className="fixed bottom-24 right-6 z-40 hidden w-[19rem] flex-col items-end gap-2 md:flex"
+          className="fixed bottom-24 right-6 z-40 hidden w-[19rem] origin-bottom-right flex-col gap-3 md:flex [@media(max-height:960px)]:scale-[0.8] [@media(max-height:800px)]:!scale-[0.6]"
         >
-          <SocialCard network="linkedin" variant="pill" source="floating_card" />
-          <SocialCard network="tiktok" variant="pill" source="floating_card" />
           <InstagramCard variant="card" source="floating_card" />
+          <SocialCard network="tiktok" variant="card" source="floating_card" />
+          <SocialCard network="linkedin" variant="card" source="floating_card" />
           <button
             type="button"
             aria-label="Fermer"
