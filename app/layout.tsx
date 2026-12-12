@@ -5,6 +5,7 @@ import { asset } from "./lib/asset";
 import { baseUrl } from "./lib/seo";
 import { Analytics } from "./components/Analytics";
 import { ScrollProgress } from "./components/ScrollProgress";
+import { InstagramFloating } from "./components/InstagramFloating";
 
 const title = `${site.name} — ${site.trade}${
   site.city && !site.city.startsWith("<") ? ` à ${site.city}` : ""
@@ -71,6 +72,7 @@ export default function RootLayout({
       <body>
         <ScrollProgress />
         {children}
+        <InstagramFloating />
         <Analytics />
       </body>
     </html>
