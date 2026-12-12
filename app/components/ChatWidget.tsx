@@ -33,7 +33,7 @@ const intents: Intent[] = [
     id: "zone",
     chip: "📍 Zone",
     reply: () => ({
-      text: `Nous intervenons à ${site.city} et dans un rayon d'environ ${site.radiusKm} km : Saint-Doulchard, Saint-Germain-du-Puy, Mehun-sur-Yèvre, Saint-Florent-sur-Cher, Trouy… Dites-moi votre commune, je vous confirme !`,
+      text: `Nous intervenons à ${site.city} et dans un rayon d'environ ${site.radiusKm} km : Saint-Doulchard, Saint-Germain-du-Puy, Mehun-sur-Yèvre, Saint-Florent-sur-Cher, Saint-Martin-d'Auxigny, Vierzon, Trouy… Dites-moi votre commune, je vous confirme !`,
       actions: [
         { kind: "scroll", label: "Voir la zone", target: "zone" },
         { kind: "devis" },
