@@ -357,7 +357,7 @@ export function Estimateur() {
             >
               Recevoir mon devis officiel gratuit
             </button>
-            <a href={`tel:${site.phone}`} className="text-sm font-semibold text-accent underline">
+            <a href={`tel:${site.phone}`} onClick={() => trackEvent("cta_call", { source: "estimateur" })} className="text-sm font-semibold text-accent underline">
               ou appelez-moi : {site.phoneDisplay}
             </a>
           </div>
