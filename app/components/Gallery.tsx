@@ -7,16 +7,21 @@ import { gallery, galleryCategories, type GalleryCategory } from "../lib/site";
 import { asset } from "../lib/asset";
 import { RollerIcon } from "./icons";
 
-type Filter = "Tout" | GalleryCategory;
+type Filter = "Récentes" | "Tout" | GalleryCategory;
+
+// Les dernières photos ajoutées dans content/realisations.json (en fin de liste).
+const RECENT_COUNT = 12;
 
 export function Gallery() {
-  const [filter, setFilter] = useState<Filter>("Tout");
+  const [filter, setFilter] = useState<Filter>("Récentes");
 
   const items = useMemo(
     () =>
-      filter === "Tout"
-        ? gallery
-        : gallery.filter((g) => g.category === filter),
+      filter === "Récentes"
+        ? gallery.slice(-RECENT_COUNT).reverse()
+        : filter === "Tout"
+          ? gallery
+          : gallery.filter((g) => g.category === filter),
     [filter],
   );
 
@@ -38,7 +43,7 @@ export function Gallery() {
   // Until real photos are added, show category placeholders so the section
   // still demonstrates the layout.
   const placeholders = galleryCategories
-    .filter((c) => filter === "Tout" || c === filter)
+    .filter((c) => filter === "Récentes" || filter === "Tout" || c === filter)
     .flatMap((c) => [c, c]);
 
   return (
@@ -55,7 +60,7 @@ export function Gallery() {
           </div>
 
           <div className="flex flex-wrap gap-2">
-            {(["Tout", ...galleryCategories] as Filter[]).map((c) => (
+            {(["Récentes", "Tout", ...galleryCategories] as Filter[]).map((c) => (
               <button
                 key={c}
                 type="button"
