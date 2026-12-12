@@ -1,7 +1,7 @@
 ---
 title: "Projet déco complet à Bourges : du conseil couleur au chantier de peinture"
 description: "Conseil déco, planche visuelle et chantier de peinture avec une seule équipe : comment se déroule un projet déco complet à Bourges, étapes, couleurs et devis gratuit."
-date: 2026-12-12
+date: 2026-12-09
 category: projet-deco-complet
 city: Bourges
 image: /images/realisations/escalier-chene-terracotta-vert.jpg

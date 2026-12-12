@@ -1,7 +1,7 @@
 ---
 title: "Bandes à placo à Bourges : étapes, intérêt et prix à partir de 10 €/m²"
 description: "Pose de bandes sur plaques de plâtre à Bourges : à quoi servent-elles, étapes de la finition, lien avec le ratissage et la peinture, tarif à partir de 10 €/m²."
-date: 2026-12-11
+date: 2026-11-30
 category: bandes-a-placo
 city: Bourges
 image: /images/realisations/IMG_2404.jpeg

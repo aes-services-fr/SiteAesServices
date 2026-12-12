@@ -1,7 +1,7 @@
 ---
 title: "Mise en peinture à Bourges : étapes, prix au m² et conseils"
 description: "Murs et plafonds à Bourges : préparation, sous-couche, deux couches de finition, prix à partir de 25 €/m² et conseils d'un peintre en bâtiment."
-date: 2026-12-10
+date: 2026-11-23
 category: mise-en-peinture
 city: Bourges
 image: /images/realisations/r54.jpg
