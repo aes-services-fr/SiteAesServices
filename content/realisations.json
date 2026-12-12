@@ -368,5 +368,155 @@
     "src": "/images/realisations/volets-trouy-18.jpg",
     "category": "Extérieur",
     "alt": "Volets en bois repeints en bleu-gris sur une façade beige, peinture extérieure à Trouy (18)"
+  },
+  {
+    "src": "/images/realisations/chambre-rose-preparation-sol.jpg",
+    "category": "Chambre",
+    "alt": "Chambre aux murs roses en préparation, murs rebouchés avant mise en peinture, peintre à Bourges (18)"
+  },
+  {
+    "src": "/images/realisations/chambre-rose-bouchage-murs.jpg",
+    "category": "Chambre",
+    "alt": "Chambre aux murs rebouchés et enduits, sol protégé, avant mise en peinture, Bourges (18)"
+  },
+  {
+    "src": "/images/realisations/chambre-rose-pose-lames-clipsables.jpg",
+    "category": "Chambre",
+    "alt": "Pose de lames clipsables dans une chambre aux murs roses avec placards blancs, Bourges (18)"
+  },
+  {
+    "src": "/images/realisations/pose-lames-chambre-papier-peint.jpg",
+    "category": "Chambre",
+    "alt": "Pose de lames de sol clipsables dans une pièce avec boiseries et papier peint rayé, Bourges (18)"
+  },
+  {
+    "src": "/images/realisations/pose-lames-couloir.jpg",
+    "category": "Couloir",
+    "alt": "Pose de lames de sol clipsables dans un couloir, Bourges (18)"
+  },
+  {
+    "src": "/images/realisations/peinture-plinthes-porte-verte.jpg",
+    "category": "Cage d'escalier",
+    "alt": "Peinture des plinthes et des boiseries à côté d'une porte vert olive, Bourges (18)"
+  },
+  {
+    "src": "/images/realisations/combles-velux-moquette-etagere.jpg",
+    "category": "Combles",
+    "alt": "Pièce sous combles avec fenêtre de toit, étagère en bois et moquette, avant mise en couleur, Bourges (18)"
+  },
+  {
+    "src": "/images/realisations/combles-velux-mur-vert-olive.jpg",
+    "category": "Combles",
+    "alt": "Pièce sous combles aux murs vert olive avec fenêtre de toit et étagère en bois, Bourges (18)"
+  },
+  {
+    "src": "/images/realisations/combles-poutres-bache-protection.jpg",
+    "category": "Combles",
+    "alt": "Pièce sous combles aux poutres apparentes, sol protégé par une bâche, avant peinture, Bourges (18)"
+  },
+  {
+    "src": "/images/realisations/combles-mur-vert-banquette.jpg",
+    "category": "Combles",
+    "alt": "Pièce sous combles avec mur vert olive, poutre apparente et banquette à carreaux, Bourges (18)"
+  },
+  {
+    "src": "/images/realisations/escalier-papier-peint-protection.jpg",
+    "category": "Cage d'escalier",
+    "alt": "Cage d'escalier avec papier peint à chevrons, marches et rampe protégées avant travaux, Bourges (18)"
+  },
+  {
+    "src": "/images/realisations/escalier-porte-protection-chantier.jpg",
+    "category": "Cage d'escalier",
+    "alt": "Entrée de pièce avec porte moulurée, papier peint et escalier protégé avant travaux, Bourges (18)"
+  },
+  {
+    "src": "/images/realisations/escalier-papier-peint-depose.jpg",
+    "category": "Cage d'escalier",
+    "alt": "Bas d'escalier avec papier peint à chevrons et protections de chantier, Bourges (18)"
+  },
+  {
+    "src": "/images/realisations/cuisine-mur-peche-peinture.jpg",
+    "category": "Cuisine",
+    "alt": "Peinture d'une cuisine ouverte au mur pêche, sol protégé par une bâche, Bourges (18)"
+  },
+  {
+    "src": "/images/realisations/couloir-mur-bleu-canard-portes.jpg",
+    "category": "Couloir",
+    "alt": "Couloir blanc avec mur du fond bleu canard et sol en carrelage, peinture intérieure à Bourges (18)"
+  },
+  {
+    "src": "/images/realisations/couloir-long-mur-bleu-fond.jpg",
+    "category": "Couloir",
+    "alt": "Long couloir aux murs et plafond blancs avec mur du fond bleu canard, Bourges (18)"
+  },
+  {
+    "src": "/images/realisations/placo-bandes-plafond-murs.jpg",
+    "category": "Salon",
+    "alt": "Plaques de plâtre avec bandes et reprises, murs et plafond avant ponçage, Bourges (18)"
+  },
+  {
+    "src": "/images/realisations/peinture-murs-placo-rouleau.jpg",
+    "category": "Salon",
+    "alt": "Mise en peinture au rouleau d'un mur en plaques de plâtre, Bourges (18)"
+  },
+  {
+    "src": "/images/realisations/peinture-placo-pieces-rouleau.jpg",
+    "category": "Salon",
+    "alt": "Peinture de murs et de plafond en plaques de plâtre bandées, Bourges (18)"
+  },
+  {
+    "src": "/images/realisations/peinture-mur-rouleau-bache.jpg",
+    "category": "Salon",
+    "alt": "Peinture d'un mur au rouleau, sol protégé par une bâche, Bourges (18)"
+  },
+  {
+    "src": "/images/realisations/peinture-plafond-grande-piece.jpg",
+    "category": "Salon",
+    "alt": "Mise en peinture d'un plafond avec rouleau sur perche dans une grande pièce, Bourges (18)"
+  },
+  {
+    "src": "/images/realisations/ratissage-plafond-combles-pente.jpg",
+    "category": "Salon",
+    "alt": "Ratissage d'un plafond mansardé dans une pièce rénovée, Bourges (18)"
+  },
+  {
+    "src": "/images/realisations/peinture-murs-pieces-neuves.jpg",
+    "category": "Salon",
+    "alt": "Mise en peinture de murs en plaques de plâtre dans un logement rénové, Bourges (18)"
+  },
+  {
+    "src": "/images/realisations/peinture-piece-baie-vitree.jpg",
+    "category": "Salon",
+    "alt": "Peinture d'une pièce lumineuse avec baie vitrée, sol brut, Bourges (18)"
+  },
+  {
+    "src": "/images/realisations/poncage-girafe-plafond.jpg",
+    "category": "Salon",
+    "alt": "Ponçage des murs et plafonds à la ponceuse girafe avec aspiration, Bourges (18)"
+  },
+  {
+    "src": "/images/realisations/ratissage-encadrement-porte.jpg",
+    "category": "Salon",
+    "alt": "Ratissage d'un encadrement de porte en plaques de plâtre, Bourges (18)"
+  },
+  {
+    "src": "/images/realisations/ratissage-taloche-enduit.jpg",
+    "category": "Salon",
+    "alt": "Application d'enduit à la lisseuse sur un mur, Bourges (18)"
+  },
+  {
+    "src": "/images/realisations/couloir-peinture-protection.jpg",
+    "category": "Couloir",
+    "alt": "Couloir en cours de peinture, sol protégé par une bâche, mur du fond bleu canard, Bourges (18)"
+  },
+  {
+    "src": "/images/realisations/couloir-mur-bleu-carrelage.jpg",
+    "category": "Couloir",
+    "alt": "Couloir blanc avec mur du fond bleu canard et carrelage ancien, peinture intérieure à Bourges (18)"
+  },
+  {
+    "src": "/images/realisations/couloir-mur-bleu-portes.jpg",
+    "category": "Couloir",
+    "alt": "Couloir aux portes et murs blancs avec mur d'accent bleu canard au fond, Bourges (18)"
   }
 ]
