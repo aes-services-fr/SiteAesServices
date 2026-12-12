@@ -113,6 +113,8 @@ export const site = {
     reviewCount: googleRating.reviewCount,
     cid: "16457289082035960368", // CID Google Business Profile
     reviewUrl: "https://www.google.com/maps?cid=16457289082035960368",
+    // Lien court qui ouvre directement la fenêtre « Rédiger un avis ».
+    writeReviewUrl: "https://g.page/r/CTD6qsQ5CWTkEBE/review",
     mapEmbedQuery: "AES Services peintre La Chapelle-Saint-Ursin Bourges",
   },
 

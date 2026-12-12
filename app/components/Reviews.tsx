@@ -61,16 +61,28 @@ export function Reviews() {
           </>
         )}
 
-        {site.google.reviewUrl && (
-          <a
-            href={site.google.reviewUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mt-10 inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-semibold text-bg ring-1 ring-white/30 transition-colors hover:bg-white/10"
-          >
-            Lire les avis sur Google
-          </a>
-        )}
+        <div className="mt-10 flex flex-wrap items-center gap-3">
+          {site.google.writeReviewUrl && (
+            <a
+              href={site.google.writeReviewUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 rounded-full bg-cta px-6 py-3 text-sm font-semibold text-ink transition-colors hover:bg-[color-mix(in_srgb,var(--color-cta)_88%,black)]"
+            >
+              Laisser un avis sur Google
+            </a>
+          )}
+          {site.google.reviewUrl && (
+            <a
+              href={site.google.reviewUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-semibold text-bg ring-1 ring-white/30 transition-colors hover:bg-white/10"
+            >
+              Lire les avis sur Google
+            </a>
+          )}
+        </div>
       </div>
     </section>
   );
