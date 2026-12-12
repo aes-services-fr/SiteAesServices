@@ -45,8 +45,6 @@ Quand un ratissage est nécessaire, l'ordre compte : rebouchage, primaire d'accr
 
 > **Placo neuf : pas de primaire.** Sur des plaques de plâtre neuves, avec leurs bandes, le support est neuf et sain : on ratisse directement, sans primaire d'accrochage. Le primaire concerne les murs existants, en rénovation.
 
-![Salon-séjour entièrement ratissé puis repeint en blanc, avec deux canapés noirs](/images/realisations/5EAED12A-9A3B-45D1-9E1B-D748260ACEE8_1_102_o.jpeg)
-
 ## Combien coûte un ratissage à Marmagne ?
 
 Chez AES SERVICES, le ratissage et le ponçage démarrent **à partir de 25 €/m²**. Le tarif exact dépend :

@@ -4,8 +4,8 @@ description: "Murs et plafonds à Bourges : préparation, sous-couche, deux couc
 date: 2026-11-16
 category: mise-en-peinture
 city: Bourges
-image: /images/realisations/r54.jpg
-imageAlt: "Salon cosy repeint en blanc avec parquet, peintre en bâtiment à Bourges (18)"
+image: /images/realisations/couloir-mur-bleu-carrelage.jpg
+imageAlt: "Couloir aux murs et au plafond blancs avec mur du fond peint en bleu canard, peinture intérieure près de Bourges (18)"
 ---
 
 Vous avez un salon, une chambre ou tout un logement à repeindre à Bourges ? Entre le choix des couleurs, la préparation des murs et le prix, il est facile de se perdre. Voici comment se déroule une mise en peinture bien faite par un peintre en bâtiment, ce qui fait varier le tarif et comment éviter les mauvaises surprises.
@@ -25,6 +25,8 @@ C'est pourquoi un chantier sérieux ne commence jamais par le rouleau. Il commen
 5. **Deux couches de finition.** La première couche pose la teinte, la seconde donne la couleur définitive et la résistance.
 6. **Finitions et nettoyage.** Retrait des protections, retouches éventuelles et remise en état de la pièce.
 
+![Couloir en cours de peinture : sol protégé par une bâche, murs et plafond blancs, mur du fond bleu](/images/realisations/couloir-peinture-protection.jpg)
+
 C'est ce déroulé, impression, révision d'enduit et deux couches de finition, qui donne des murs et des plafonds nets et durables.
 
 ## Quelle finition choisir : mat, velours, satiné ou brillant ?
@@ -34,7 +36,7 @@ C'est ce déroulé, impression, révision d'enduit et deux couches de finition, 
 - **Satiné :** plus facile à nettoyer, il convient aux pièces où l'on touche les murs ou où l'humidité se fait sentir : cuisine, salle d'eau, couloir, cage d'escalier.
 - **Brillant ou laqué :** il met en valeur les boiseries et les portes, mais révèle le moindre défaut du support. Il demande donc une préparation irréprochable.
 
-![Grande pièce de vie repeinte en blanc avec poêle à granulés, à Bourges](/images/realisations/r14.jpg)
+![Couloir repeint en blanc avec un mur d'accent bleu canard au fond, portes et encadrements nets](/images/realisations/couloir-mur-bleu-portes.jpg)
 
 ## Combien coûte une mise en peinture à Bourges ?
 
