@@ -1,7 +1,7 @@
 ---
 title: "Pose de parquet à La Chapelle-Saint-Ursin : étapes, prix et conseils"
 description: "Parquet stratifié ou lames clipsables à La Chapelle-Saint-Ursin : préparation du sol, pose, finitions et tarif à partir de 40 €/m², par un peintre en bâtiment."
-date: 2026-12-12
+date: 2026-12-02
 category: pose-de-sol
 city: La Chapelle-Saint-Ursin
 image: /images/realisations/r51.jpg

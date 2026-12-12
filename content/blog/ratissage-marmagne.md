@@ -1,7 +1,7 @@
 ---
 title: "Ratissage de murs à Marmagne : quand le faire et à quel prix ?"
 description: "Papier peint à retirer, murs fissurés, enduit irrégulier : à quoi sert le ratissage, ses étapes et son prix à partir de 25 €/m², à Marmagne et près de Bourges."
-date: 2026-12-10
+date: 2026-11-25
 category: ratissage-poncage
 city: Marmagne
 image: /images/chantier-ratissage.jpg

@@ -1,7 +1,7 @@
 ---
 title: "Refaire une chambre à La Chapelle-Saint-Ursin : ratissage, peinture et pose de sol"
 description: "Ratissage des murs, mise en peinture et pose de sol dans une chambre à La Chapelle-Saint-Ursin : ordre des travaux, durée, prix à partir de 25 €/m² et 40 €/m², un seul artisan."
-date: 2026-12-12
+date: 2026-12-07
 category: mise-en-peinture
 city: La Chapelle-Saint-Ursin
 image: /images/realisations/r37.jpg
