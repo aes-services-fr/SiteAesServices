@@ -7,11 +7,11 @@ import { InstagramIcon } from "./icons";
 
 // Mise en avant du profil Instagram dans la bannière : grande carte sur grand
 // écran, petite pastille sur mobile/tablette.
-export function InstagramCard({ variant }: { variant: "card" | "pill" }) {
+export function InstagramCard({ variant, source }: { variant: "card" | "pill"; source?: string }) {
   const url = site.social.instagram;
   if (!url) return null;
   const handle = "@" + (url.split("/").filter(Boolean).pop() ?? "");
-  const onClick = () => trackEvent("instagram_click", { source: `hero_${variant}` });
+  const onClick = () => trackEvent("instagram_click", { source: source ?? `hero_${variant}` });
 
   if (variant === "pill") {
     return (
