@@ -1,23 +1,23 @@
-import { MailIcon, RollerIcon, CheckIcon } from "./icons";
+import { PhoneIcon, MapPinIcon, RollerIcon } from "./icons";
 
 const STEPS = [
   {
     n: "1",
-    icon: MailIcon,
-    title: "Devis gratuit",
-    text: "On échange sur votre projet, on visite si besoin, et vous recevez un devis clair et détaillé, sans engagement.",
+    icon: PhoneIcon,
+    title: "Prise de contact",
+    text: "Vous m'appelez, m'envoyez un SMS ou un mail pour me parler de votre projet. Je vous réponds rapidement.",
   },
   {
     n: "2",
-    icon: RollerIcon,
-    title: "Préparation",
-    text: "Protection des sols et du mobilier, rebouchage, ponçage et sous-couche : la base d'une finition durable.",
+    icon: MapPinIcon,
+    title: "Déplacement et devis",
+    text: "Je me déplace chez vous sous 3 à 5 jours maximum pour un rendez-vous, puis je vous envoie un devis clair et détaillé sous 24 heures, sans engagement.",
   },
   {
     n: "3",
-    icon: CheckIcon,
+    icon: RollerIcon,
     title: "Réalisation",
-    text: "Application soignée, respect des délais et nettoyage du chantier. Vous validez le résultat avant notre départ.",
+    text: "Protection, préparation des supports, application soignée et nettoyage du chantier. Vous validez le résultat avant mon départ.",
   },
 ];
 
