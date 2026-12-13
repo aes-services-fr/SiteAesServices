@@ -52,7 +52,7 @@ export function Header({ home = true }: { home?: boolean } = {}) {
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src={asset("/images/logo.png")}
-            alt={`${site.name}, peintre en bâtiment à ${site.city}`}
+            alt={`${site.name}, travaux de peinture à ${site.city}`}
             className={`w-auto transition-all duration-300 ${scrolled ? "h-8" : "h-9"}`}
           />
         </a>

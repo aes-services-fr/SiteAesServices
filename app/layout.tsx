@@ -10,7 +10,7 @@ import { InstagramFloating } from "./components/InstagramFloating";
 const title = `${site.name} — ${site.trade}${
   site.city && !site.city.startsWith("<") ? ` à ${site.city}` : ""
 }`;
-const description = `${site.trade} : peinture intérieure et extérieure, pose de sol, décoration. Devis gratuit, artisan local de confiance. ${
+const description = `${site.trade} : peinture intérieure et extérieure, pose de sol, décoration. Devis gratuit, entreprise locale de confiance. ${
   site.city && !site.city.startsWith("<") ? `Intervention à ${site.city} et dans le Cher.` : ""
 }`;
 
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   applicationName: site.name,
   authors: [{ name: site.name }],
   keywords: [
-    "peintre en bâtiment",
+    "travaux de peinture",
     "peinture intérieure",
     "peinture extérieure",
     "pose de sol Bourges",

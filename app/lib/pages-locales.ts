@@ -58,7 +58,7 @@ export const localPages: LocalPage[] = [
     price: "À partir de 25 €/m²",
     heroPhoto: {
       src: "/images/chantier-ratissage.jpg",
-      alt: "Sébastien Joaquim ratisse un mur à la lisseuse, peintre en bâtiment à Bourges",
+      alt: "Sébastien Joaquim ratisse un mur à la lisseuse, travaux de peinture à Bourges",
       caption: "Ratissage d'un mur à Bourges",
     },
     photos: ["IMG_2068", "IMG_7587", "IMG_7775", "52438BFC", "A2439E8A", "18729B2F"],
@@ -84,7 +84,7 @@ export const localPages: LocalPage[] = [
     serviceId: "mise-en-peinture",
     title: "Peinture intérieure à Bourges",
     description:
-      "Peintre en bâtiment à Bourges : peinture de murs et plafonds, impression et deux couches de finition. À partir de 25 €/m². Devis gratuit sous 24h.",
+      "Travaux de peinture à Bourges : peinture de murs et plafonds, impression et deux couches de finition. À partir de 25 €/m². Devis gratuit sous 24h.",
     h1: "Peinture intérieure à Bourges et dans le Cher",
     intro: [
       "Une belle peinture intérieure se joue d'abord dans la préparation : impression, révision de l'enduit, deux couches de finition. C'est ce qui rend des murs et des plafonds nets et durables.",
@@ -303,11 +303,11 @@ export const localPages: LocalPage[] = [
     h1: "Pose de sol à Bourges : parquet stratifié et lames PVC clipsables",
     intro: [
       "Après la peinture, le sol donne le ton final d'une pièce. AES SERVICES pose parquet stratifié et lames PVC clipsables, pour un résultat net et durable.",
-      "Le gros avantage : un seul artisan pour les murs et le sol. Vous gagnez du temps et vous évitez de coordonner plusieurs intervenants. Nous intervenons à Bourges et dans un rayon de 30 km.",
+      "Le gros avantage : un seul intervenant pour les murs et le sol. Vous gagnez du temps et vous évitez de coordonner plusieurs intervenants. Nous intervenons à Bourges et dans un rayon de 30 km.",
     ],
     forWho: [
       "Rénover le sol d'une chambre, d'un salon, d'un couloir ou d'une entrée",
-      "Enchaîner peinture et pose de sol avec le même artisan",
+      "Enchaîner peinture et pose de sol avec le même intervenant",
       "Remplacer un ancien revêtement par un parquet stratifié ou des lames PVC clipsables",
       "Hésiter sur le type de sol à choisir et avoir un conseil avant de décider",
     ],
@@ -340,7 +340,7 @@ export const localPages: LocalPage[] = [
       },
       {
         q: "Puis-je combiner peinture et pose de sol ?",
-        a: "Oui, c'est même conseillé : un seul artisan pour toute la rénovation d'une pièce, avec un devis unique.",
+        a: "Oui, c'est même conseillé : un seul intervenant pour toute la rénovation d'une pièce, avec un devis unique.",
       },
       {
         q: "Combien coûte une pose de sol ?",

@@ -19,7 +19,7 @@ export async function generateMetadata({
   const { categorie } = await params;
   const cat = getCategory(categorie);
   if (!cat) return {};
-  const description = `Articles et conseils sur la prestation « ${cat.label} » par ${site.name}, peintre en bâtiment à ${site.city} et dans le Cher.`;
+  const description = `Articles et conseils sur la prestation « ${cat.label} » par ${site.name}, travaux de peinture à ${site.city} et dans le Cher.`;
   return {
     title: `${cat.label} : conseils et exemples à ${site.city}`,
     description,

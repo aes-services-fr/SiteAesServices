@@ -5,7 +5,7 @@ date: 2026-11-18
 category: ratissage-poncage
 city: Marmagne
 image: /images/chantier-ratissage.jpg
-imageAlt: "Ratissage d'un mur à la lisseuse par un peintre en bâtiment du Cher"
+imageAlt: "Ratissage d'un mur à la lisseuse dans le Cher"
 ---
 
 Vous habitez Marmagne et vos murs ont mal vieilli : papier peint à enlever, fissures, enduit irrégulier ? Avant de repeindre, il faut souvent passer par une étape que l'on voit peu une fois le chantier terminé, mais qui décide de tout : le ratissage.

@@ -1,14 +1,14 @@
 ---
 title: "Refaire une chambre à La Chapelle-Saint-Ursin : ratissage, peinture et pose de sol"
-description: "Ratissage des murs, mise en peinture et pose de sol dans une chambre à La Chapelle-Saint-Ursin : ordre des travaux, durée, prix à partir de 25 €/m² et 40 €/m², un seul artisan."
+description: "Ratissage des murs, mise en peinture et pose de sol dans une chambre à La Chapelle-Saint-Ursin : ordre des travaux, durée, prix à partir de 25 €/m² et 40 €/m², un seul intervenant."
 date: 2026-11-30
 category: mise-en-peinture
 city: La Chapelle-Saint-Ursin
 image: /images/realisations/r37.jpg
-imageAlt: "Chambre rénovée aux murs rose poudré avec parquet clair, peintre en bâtiment à Bourges (18)"
+imageAlt: "Chambre rénovée aux murs rose poudré avec parquet clair, travaux de peinture à Bourges (18)"
 ---
 
-Une chambre à refaire à La Chapelle-Saint-Ursin, c'est rarement un seul travail : des murs à lisser, une peinture à renouveler, un sol fatigué à changer. Les confier à un seul artisan permet d'enchaîner les étapes dans le bon ordre et d'avoir un seul interlocuteur du début à la fin. Voici comment se déroule la rénovation complète d'une chambre : ratissage, mise en peinture et pose de sol.
+Une chambre à refaire à La Chapelle-Saint-Ursin, c'est rarement un seul travail : des murs à lisser, une peinture à renouveler, un sol fatigué à changer. Les confier à un seul intervenant permet d'enchaîner les étapes dans le bon ordre et d'avoir un seul interlocuteur du début à la fin. Voici comment se déroule la rénovation complète d'une chambre : ratissage, mise en peinture et pose de sol.
 
 La Chapelle-Saint-Ursin est toute proche de Bourges et fait partie de notre zone d'intervention : nous nous déplaçons gratuitement pour voir la pièce, prendre les mesures et établir le devis.
 
