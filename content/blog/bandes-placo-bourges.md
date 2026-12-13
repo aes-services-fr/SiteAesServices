@@ -45,9 +45,9 @@ Sur des plaques neuves, le ratissage se fait directement, sans primaire d'accroc
 
 ![Couloir de maison aux murs lisses après bandes et ratissage, avant peinture](/images/realisations/IMG_2068.jpeg)
 
-## Bandes à placo, ratissage et peinture : un seul artisan
+## Bandes à placo, ratissage et peinture : un seul intervenant
 
-Ces travaux s'enchaînent : bandes, ponçage, sous-couche, puis [mise en peinture](/blog/mise-en-peinture-bourges/). Les confier à un seul artisan évite les temps morts, les reprises entre deux corps de métier et les discussions sur « à qui la faute » quand un défaut apparaît. Chez AES SERVICES, nous réalisons toutes ces étapes, jusqu'à la peinture.
+Ces travaux s'enchaînent : bandes, ponçage, sous-couche, puis [mise en peinture](/blog/mise-en-peinture-bourges/). Les confier à un seul intervenant évite les temps morts, les reprises entre deux corps de métier et les discussions sur « à qui la faute » quand un défaut apparaît. Chez AES SERVICES, nous réalisons toutes ces étapes, jusqu'à la peinture.
 
 ## Combien coûte la pose de bandes à placo à Bourges ?
 

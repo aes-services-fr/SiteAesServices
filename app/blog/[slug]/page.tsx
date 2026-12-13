@@ -134,7 +134,7 @@ export default async function BlogPostPage({
             <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-bg/85">
               <span>{formatDate(post.date)}</span>
               <span>{post.readingMinutes} min de lecture</span>
-              <span>Par {site.artisanName}, peintre en bâtiment</span>
+              <span>Par {site.artisanName}, AES SERVICES</span>
               <GoogleRating variant="dark" />
             </div>
           </div>

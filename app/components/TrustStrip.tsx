@@ -24,7 +24,7 @@ export function TrustStrip() {
           {site.city} + <CountUp value={radius} suffix=" km" />
         </span>
       ),
-      sub: "Artisan local et disponible",
+      sub: "Entreprise locale et disponible",
     },
   ];
 

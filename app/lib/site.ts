@@ -61,7 +61,7 @@ export const site = {
   // --- Identité --------------------------------------------------------------
   name: "AES SERVICES",
   legalName: "Sébastien Joaquim", // entrepreneur individuel exploitant sous AES SERVICES
-  trade: "Peintre en bâtiment",
+  trade: "Travaux de peinture",
   legal: {
     siren: "948 744 875",
     siret: "948 744 875 00030",
@@ -273,7 +273,7 @@ export const chantierVideos: ChantierVideo[] = [
     src: "/videos/poncage.mp4",
     poster: "/videos/poncage.jpg",
     label: "Ponçage",
-    alt: "Ponçage d'un mur enduit avant mise en peinture, peintre en bâtiment à Bourges",
+    alt: "Ponçage d'un mur enduit avant mise en peinture, travaux de peinture à Bourges",
   },
   {
     src: "/videos/jointage.mp4",
@@ -291,7 +291,7 @@ export const chantierVideos: ChantierVideo[] = [
     src: "/videos/ratissage-piece.mp4",
     poster: "/videos/ratissage-piece.jpg",
     label: "Ratissage d'une pièce",
-    alt: "Ratissage complet d'un mur à l'enduit dans une pièce, peintre en bâtiment à Bourges",
+    alt: "Ratissage complet d'un mur à l'enduit dans une pièce, travaux de peinture à Bourges",
   },
   {
     src: "/videos/enduit-reprises.mp4",
@@ -303,7 +303,7 @@ export const chantierVideos: ChantierVideo[] = [
     src: "/videos/peinture-combles.mp4",
     poster: "/videos/peinture-combles.jpg",
     label: "Peinture des combles",
-    alt: "Peinture d'un mur et d'un rampant de combles en vert, peintre en bâtiment à Bourges",
+    alt: "Peinture d'un mur et d'un rampant de combles en vert, travaux de peinture à Bourges",
   },
   {
     src: "/videos/peinture-porte.mp4",

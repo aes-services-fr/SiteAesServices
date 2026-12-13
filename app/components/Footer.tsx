@@ -25,7 +25,7 @@ export function Footer() {
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src={asset("/images/logo-light.png")}
-            alt={`${site.name}, peintre en bâtiment`}
+            alt={`${site.name}, travaux de peinture`}
             className="h-10 w-auto"
           />
           <p className="mt-3 max-w-sm text-sm text-bg/70">

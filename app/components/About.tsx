@@ -21,7 +21,7 @@ export function About() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={asset("/images/portrait.jpg")}
-              alt={`${has(site.artisanName) ? site.artisanName + ", " : ""}peintre en bâtiment AES SERVICES à ${site.city}`}
+              alt={`${has(site.artisanName) ? site.artisanName + ", " : ""}travaux de peinture AES SERVICES à ${site.city}`}
               className="h-full w-full object-cover"
               loading="lazy"
             />
@@ -30,7 +30,7 @@ export function About() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={asset("/images/chantier-ratissage.jpg")}
-              alt={`${has(site.artisanName) ? site.artisanName + " " : ""}ratisse un mur à la lisseuse, peintre en bâtiment à ${site.city}`}
+              alt={`${has(site.artisanName) ? site.artisanName + " " : ""}ratisse un mur à la lisseuse, travaux de peinture à ${site.city}`}
               className="aspect-[3/2] w-full object-cover object-[50%_38%]"
               loading="lazy"
             />
@@ -51,7 +51,7 @@ export function About() {
           <p className="mt-4 text-ink-soft">
             {site.name} accompagne particuliers et professionnels du secteur de{" "}
             {site.city} pour tous leurs travaux de peinture et de décoration.
-            Artisan peintre autodidacte et passionné, fort de plus de{" "}
+            Autodidacte et passionné, fort de plus de{" "}
             {site.experienceYears} ans d&apos;expérience, je mets un point
             d&apos;honneur à livrer un travail net, durable et conforme à vos
             attentes, préparation soignée, finitions propres et délais tenus.

@@ -18,7 +18,7 @@ export function Hero() {
   const valueProps = [
     "Devis gratuit",
     "Assuré RC Pro",
-    "Artisan local de confiance",
+    "Entreprise locale de confiance",
   ];
 
   const container: Variants = {
@@ -48,7 +48,7 @@ export function Hero() {
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={asset("/images/hero-portrait-flou.jpg")}
-          alt="Sébastien, peintre en bâtiment AES SERVICES à Bourges"
+          alt="Sébastien, travaux de peinture AES SERVICES à Bourges"
           className="h-full w-full object-cover object-[50%_18%] [mask-image:linear-gradient(270deg,transparent,#000_45%)]"
           fetchPriority="high"
         />
@@ -90,7 +90,7 @@ export function Hero() {
           variants={item}
           className="max-w-3xl font-serif text-4xl font-bold leading-[1.05] sm:text-5xl lg:text-6xl xl:max-w-none"
         >
-          Peintre en bâtiment à {site.city}
+          Travaux de peinture à {site.city}
           <span className="text-accent-soft"> et dans le Cher</span>
         </motion.h1>
 

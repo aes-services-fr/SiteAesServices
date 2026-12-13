@@ -10,7 +10,7 @@ imageAlt: "Cage d'escalier en chêne avec mur terracotta et porte de placard ver
 
 Choisir une couleur est facile devant un nuancier, beaucoup moins une fois les murs peints. Beaucoup de projets de décoration s'enlisent au même endroit : on a une idée, mais pas de moyen de voir le résultat, puis il faut trouver quelqu'un pour tout réaliser. Le projet déco complet répond à ça : un conseil, une image du résultat avant de commencer, puis le chantier, avec la même équipe du début à la fin.
 
-Nous le proposons à Bourges et dans un rayon de 30 km, avec notre décoratrice pour l'ambiance et les couleurs, et un peintre en bâtiment pour la réalisation.
+Nous le proposons à Bourges et dans un rayon de 30 km, avec notre décoratrice pour l'ambiance et les couleurs, et nous-mêmes pour la réalisation.
 
 ## À qui s'adresse un projet déco complet ?
 
