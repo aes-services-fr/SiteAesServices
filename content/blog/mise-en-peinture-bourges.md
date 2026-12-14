@@ -85,7 +85,7 @@ Cela dépend de la surface, de l'état des murs et du nombre de pièces. La dur�
 
 ## Un peintre à Bourges et autour
 
-AES SERVICES est basé à La Chapelle-Saint-Ursin et intervient à Bourges et dans un rayon de 30 km : Saint-Doulchard, Saint-Germain-du-Puy, Trouy, Marmagne, Plaimpied-Givaudins, Saint-Florent-sur-Cher, Mehun-sur-Yèvre, Lévet, Saint-Just, Avord, Baugy, Dun-sur-Auron et les communes voisines du Cher. Votre commune n'est pas dans la liste ? Contactez-nous, nous étudions chaque demande.
+AES SERVICES est basé à La Chapelle-Saint-Ursin et intervient à Bourges et dans un rayon de 30 km : Saint-Doulchard, Saint-Germain-du-Puy, Trouy, Marmagne, Plaimpied-Givaudins, Saint-Florent-sur-Cher, Mehun-sur-Yèvre, Levet, Saint-Just, Avord, Baugy, Dun-sur-Auron et les communes voisines du Cher. Votre commune n'est pas dans la liste ? Contactez-nous, nous étudions chaque demande.
 
 ## Un projet de peinture à Bourges ?
 
