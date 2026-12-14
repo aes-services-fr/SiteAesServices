@@ -164,7 +164,7 @@ export const site = {
     "Mehun-sur-Yèvre",
     "Vierzon",
     "Saint-Martin-d'Auxigny",
-    "Lévet",
+    "Levet",
     "Saint-Just",
     "Avord",
     "Baugy",

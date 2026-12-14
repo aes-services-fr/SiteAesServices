@@ -25,7 +25,7 @@
 ## Communes desservies
 Bourges, La Chapelle-Saint-Ursin, Saint-Doulchard, Saint-Germain-du-Puy,
 Trouy, Marmagne, Plaimpied-Givaudins, Saint-Florent-sur-Cher,
-Mehun-sur-Yèvre, Lévet, Saint-Just, Avord, Baugy, Dun-sur-Auron.
+Mehun-sur-Yèvre, Levet, Saint-Just, Avord, Baugy, Dun-sur-Auron.
 
 ## Cible
 Particuliers principalement, ainsi que les professionnels (commerces,
