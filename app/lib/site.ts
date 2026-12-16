@@ -121,7 +121,7 @@ export const site = {
   // --- Widget d'avis Trustindex ---------------------------------------------
   // Identifiant du widget (voir trustindex.io > Widgets > Intégrer). Tant qu'il est
   // vide, la section Avis affiche les avis de content/avis.json.
-  trustindex: { widgetId: "" },
+  trustindex: { widgetId: "ea143d587f9e977bab369474f0a" },
 
   // --- Certifications / assurances -------------------------------------------
   certifications: ["Assurance RC Pro"] as string[], // assurances à afficher

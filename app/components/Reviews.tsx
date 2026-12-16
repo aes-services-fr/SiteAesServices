@@ -85,7 +85,7 @@ export function Reviews() {
           </>
         )}
 
-        <div className="mt-10 flex flex-wrap items-center gap-3">
+        <div className="mt-10 flex flex-wrap items-center justify-center gap-3">
           {site.google.writeReviewUrl && (
             <a
               href={site.google.writeReviewUrl}
