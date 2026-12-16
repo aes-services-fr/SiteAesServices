@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
-import { site, gallery, galleryCategories } from "../lib/site";
+import { site } from "../lib/site";
 import { Header } from "../components/Header";
 import { Footer } from "../components/Footer";
 import { BeforeAfter } from "../components/BeforeAfter";
 import { RealisationsExplorer } from "../components/RealisationsExplorer";
-import { GoogleRating } from "../components/GoogleRating";
+import { categories } from "../lib/realisations-categories";
 import { BookingButton } from "../components/BookingButton";
 import { Contact } from "../components/Contact";
 import { WhatsAppButton } from "../components/WhatsAppButton";
@@ -19,9 +19,7 @@ export const metadata: Metadata = {
 };
 
 export default function RealisationsPage() {
-  const pieces = galleryCategories.filter((c) => gallery.some((g) => g.category === c)).length;
-
-  return (
+    return (
     <>
       <Header home={false} />
       <main>
@@ -35,26 +33,27 @@ export default function RealisationsPage() {
             </h1>
             <span aria-hidden className="mx-auto mt-5 block h-1 w-20 rounded-full bg-cta" />
             <p className="mx-auto mt-6 max-w-2xl text-lg text-white/90 sm:text-xl">
-              Des murs préparés avec soin, des couleurs qui donnent du caractère,
-              des finitions nettes : découvrez nos chantiers à {site.address.city}, Bourges
-              et dans tout le Cher.
+              Salon, cuisine, chambre, couloir, cage d&apos;escalier, combles, façade et volets :
+              découvrez en images les chantiers de peinture que nous réalisons à {site.address.city},
+              Bourges et dans tout le Cher.
             </p>
-            <ul className="mt-9 flex flex-wrap items-center justify-center gap-3">
-              <li className="rounded-full bg-white/12 px-5 py-2 text-sm font-semibold ring-1 ring-white/25 backdrop-blur-sm">
-                {gallery.length} photos de chantiers
-              </li>
-              <li className="rounded-full bg-white/12 px-5 py-2 text-sm font-semibold ring-1 ring-white/25 backdrop-blur-sm">
-                {pieces} types de pièces
-              </li>
-              <li className="rounded-full bg-white/12 px-4 py-2 ring-1 ring-white/25 backdrop-blur-sm">
-                <GoogleRating variant="dark" />
-              </li>
-            </ul>
-            <div className="mt-9 flex justify-center">
-              <BookingButton source="realisations_hero" action="form" variant="primary" withArrow>
-                Demander un devis gratuit
-              </BookingButton>
-            </div>
+            <p className="mx-auto mt-4 max-w-2xl text-base text-white/75 sm:text-lg">
+              Choisissez une catégorie, faites défiler les photos et cliquez pour les agrandir.
+            </p>
+            <nav aria-label="Catégories de pièces" className="mt-10">
+              <ul className="flex flex-wrap items-center justify-center gap-3">
+                {categories.map((c) => (
+                  <li key={c.id}>
+                    <a
+                      href={`#${c.id}`}
+                      className="inline-block rounded-full bg-white/10 px-5 py-2.5 text-sm font-bold text-white ring-1 ring-cta/70 backdrop-blur-sm transition-all hover:bg-cta hover:text-ink"
+                    >
+                      {c.name}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </nav>
           </div>
         </section>
 
