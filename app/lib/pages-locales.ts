@@ -335,11 +335,16 @@ export const localPages: LocalPage[] = [
       },
     ],
     price: "Sur devis",
-    photos: [
-      "escalier-chene-terracotta-vert.jpg",
-      "chambre-porte-verte-parquet.jpg",
-      "2306BCA4-3220-4729-A996-EFA839B5A7D5",
-    ],
+    heroPhoto: {
+      src: "/videos/pose-sol-couloir.jpg",
+      alt: "Sébastien Joaquim pose un sol à genoux, maillet en main, à Bourges",
+      caption: "Pose de sol à Bourges",
+    },
+    heroPhoto2: {
+      src: "/videos/pose-sol.jpg",
+      alt: "Sébastien pose des lames de sol dans un couloir à Bourges",
+    },
+    photos: ["r46.jpg", "r51.jpg", "r54.jpg", "r49.jpg"],
     beforeAfter: [],
     reviewAuthors: [],
     faqs: [

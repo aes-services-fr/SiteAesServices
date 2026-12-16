@@ -6,7 +6,7 @@ export type Variant = {
   icon: string;
   title: string;
   text: string;
-  match: { categories?: string[]; alt?: RegExp };
+  match: { categories?: string[]; alt?: RegExp; src?: RegExp };
 };
 
 // Variantes affichées sur chaque page prestation (pastilles cliquables avec photos).
@@ -40,9 +40,8 @@ export const variantsByService: Record<string, Variant[]> = {
   ],
   "pose-de-sol": [
     { icon: "🪵", title: "Parquet stratifié", text: "Pose de parquet stratifié, pose seule.", match: { alt: /parquet/i } },
-    { icon: "🧩", title: "Lames PVC clipsables", text: "Lames PVC clipsables, pose seule.", match: { alt: /lames|clip|pvc/i } },
-    { icon: "🚪", title: "Couloirs", text: "Pose dans les couloirs et pièces de passage.", match: { categories: ["Couloir"] } },
-    { icon: "🛏️", title: "Chambres", text: "Pose de sol dans les chambres.", match: { categories: ["Chambre"] } },
+    { icon: "🧩", title: "Lames PVC clipsables", text: "Lames PVC clipsables, pose seule.", match: { src: /escalier-chene-terracotta-vert|chambre-porte-verte-parquet|2306BCA4/ } },
+    { icon: "🛏️", title: "Chambres", text: "Pose de sol dans les chambres.", match: { src: /IMG_7587/ } },
   ],
   "peinture-exterieure": [
     { icon: "🏡", title: "Façades", text: "Nettoyage, anti-mousse puis peinture extérieure durable.", match: { alt: /façade/i } },
@@ -54,6 +53,6 @@ export const variantsByService: Record<string, Variant[]> = {
 export function variantPhotos(v: Variant, limit = 4): Photo[] {
   return [...gallery]
     .reverse()
-    .filter((g) => (v.match.categories?.includes(g.category) ?? false) || (v.match.alt?.test(g.alt) ?? false))
+    .filter((g) => (v.match.categories?.includes(g.category) ?? false) || (v.match.alt?.test(g.alt) ?? false) || (v.match.src?.test(g.src) ?? false))
     .slice(0, limit);
 }
