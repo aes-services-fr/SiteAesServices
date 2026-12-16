@@ -309,7 +309,7 @@ export const localPages: LocalPage[] = [
     title: "Pose de sol à Bourges : parquet stratifié et lames PVC",
     description:
       "Pose de parquet stratifié et de lames PVC clipsables à Bourges et 30 km autour, en complément de vos travaux de peinture. Devis gratuit sous 24h.",
-    h1: "Pose de sol à Bourges : parquet stratifié et lames PVC clipsables",
+    h1: "Pose de sol à Bourges",
     intro: [
       "Après la peinture, le sol donne le ton final d'une pièce. AES SERVICES pose parquet stratifié et lames PVC clipsables, pour un résultat net et durable.",
       "Le gros avantage : un seul intervenant pour les murs et le sol. Vous gagnez du temps et vous évitez de coordonner plusieurs intervenants. Nous intervenons à Bourges et dans un rayon de 30 km.",
