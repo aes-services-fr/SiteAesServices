@@ -21,6 +21,7 @@ import { BeforeAfterSlider } from "../components/BeforeAfterSlider";
 import { photosForPage } from "../lib/service-photos";
 import { variantsByService, variantPhotos } from "../lib/service-variants";
 import { ServiceVariants } from "../components/ServiceVariants";
+import { Partenaires } from "../components/Partenaires";
 
 // Pages statiques : seules les adresses listées existent, le reste renvoie 404.
 export const dynamicParams = false;
@@ -376,6 +377,9 @@ export default async function LocalPageRoute({
             </div>
           </section>
         )}
+
+        {/* Fournisseurs partenaires */}
+        {page.serviceId === "mise-en-peinture" && <Partenaires />}
 
         {/* FAQ */}
         <section className="bg-sage-soft py-16 sm:py-20">
