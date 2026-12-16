@@ -6,6 +6,25 @@ import { asset } from "../../lib/asset";
 // listes (- ou 1.), citations (>), images (![alt](/chemin)), gras, italique et
 // liens. Aucun HTML brut n'est interprété : le texte reste sûr.
 
+export function slugify(t: string): string {
+  return t
+    .replace(/\*+/g, "")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+}
+
+// Sommaire : titres de niveau 2 de l'article.
+export function extractHeadings(source: string): { id: string; text: string }[] {
+  return source
+    .split("\n")
+    .map((l) => l.match(/^##\s+(.*)$/))
+    .filter((m): m is RegExpMatchArray => !!m)
+    .map((m) => ({ id: slugify(m[1]), text: m[1].replace(/\*+/g, "").trim() }));
+}
+
 function inline(text: string, keyBase: string): ReactNode[] {
   const out: ReactNode[] = [];
   const re = /(\*\*[^*]+\*\*|\*[^*\s][^*]*\*|\[[^\]]+\]\([^)\s]+\))/g;
@@ -67,11 +86,15 @@ export function Markdown({ source }: { source: string }) {
       const text = h[2].trim();
       blocks.push(
         h[1].length === 2 ? (
-          <h2 key={k++} className="mt-12 font-serif text-2xl font-bold leading-snug text-ink sm:text-3xl">
+          <h2
+            key={k++}
+            id={slugify(text)}
+            className="mt-14 scroll-mt-24 border-l-[6px] border-cta pl-4 font-serif text-2xl font-bold leading-snug text-accent sm:text-3xl"
+          >
             {inline(text, `h${k}`)}
           </h2>
         ) : (
-          <h3 key={k++} className="mt-8 font-serif text-xl font-bold leading-snug text-ink">
+          <h3 key={k++} className="mt-9 font-serif text-xl font-bold leading-snug text-ink sm:text-2xl">
             {inline(text, `h${k}`)}
           </h3>
         ),
@@ -86,7 +109,7 @@ export function Markdown({ source }: { source: string }) {
       blocks.push(
         <figure
           key={k++}
-          className="mx-auto my-8 w-fit max-w-full overflow-hidden rounded-2xl border border-line bg-white"
+          className="mx-auto my-10 w-fit max-w-full overflow-hidden rounded-3xl bg-white shadow-xl shadow-accent/15 ring-1 ring-accent/10"
         >
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
@@ -95,7 +118,7 @@ export function Markdown({ source }: { source: string }) {
             loading="lazy"
             className="max-h-[32rem] w-auto max-w-full"
           />
-          {img[1] && <figcaption className="px-4 py-2 text-xs text-ink-soft">{img[1]}</figcaption>}
+          {img[1] && <figcaption className="bg-sage-soft px-5 py-3 text-sm text-ink-soft">{img[1]}</figcaption>}
         </figure>,
       );
       i++;
@@ -117,9 +140,9 @@ export function Markdown({ source }: { source: string }) {
       blocks.push(
         <Tag
           key={k++}
-          className={`my-5 space-y-2 pl-6 text-base leading-relaxed text-ink-soft ${
+          className={`my-6 space-y-3 rounded-3xl bg-sage-soft/60 py-5 pl-10 pr-6 text-[1.0625rem] leading-8 text-ink ${
             ordered ? "list-decimal" : "list-disc"
-          } marker:text-accent`}
+          } marker:font-bold marker:text-accent`}
         >
           {items.map((t, j) => (
             <li key={j} className="pl-1">
@@ -141,7 +164,7 @@ export function Markdown({ source }: { source: string }) {
       blocks.push(
         <aside
           key={k++}
-          className="my-8 rounded-2xl border-l-4 border-accent bg-bg-soft px-5 py-4 text-base leading-relaxed text-ink"
+          className="my-10 rounded-3xl border-l-8 border-cta bg-gradient-to-br from-sage-soft to-white px-6 py-5 text-lg font-medium leading-8 text-ink shadow-md shadow-accent/10"
         >
           {inline(quote.join(" "), `q${k}`)}
         </aside>,
@@ -163,7 +186,7 @@ export function Markdown({ source }: { source: string }) {
       i++;
     }
     blocks.push(
-      <p key={k++} className="my-5 text-base leading-[1.75] text-ink-soft">
+      <p key={k++} className="my-6 text-[1.0625rem] leading-8 text-ink/85 sm:text-lg sm:leading-9">
         {inline(para.join(" "), `p${k}`)}
       </p>,
     );
