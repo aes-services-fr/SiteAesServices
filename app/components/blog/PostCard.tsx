@@ -7,6 +7,11 @@ export function PostCard({ post }: { post: BlogPost }) {
   const cat = getCategory(post.category);
   return (
     <article className="group relative isolate aspect-[4/5] overflow-hidden rounded-[2rem] bg-accent shadow-xl shadow-accent/20 ring-1 ring-accent/10 transition-all duration-500 hover:-translate-y-2 hover:shadow-2xl hover:shadow-accent/30">
+      <Link
+        href={`/blog/${post.slug}/`}
+        aria-label={`Lire l'article : ${post.title}`}
+        className="absolute inset-0 z-20"
+      />
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         src={asset(post.image)}
@@ -33,9 +38,7 @@ export function PostCard({ post }: { post: BlogPost }) {
           {formatDate(post.date)} · {post.readingMinutes} min de lecture
         </p>
         <h2 className="mt-2 font-serif text-xl font-bold leading-snug text-white sm:text-2xl">
-          <Link href={`/blog/${post.slug}/`} className="after:absolute after:inset-0">
-            {post.title}
-          </Link>
+{post.title}
         </h2>
         <p className="mt-3 line-clamp-2 text-sm leading-relaxed text-white/85 opacity-0 transition-opacity duration-300 group-hover:opacity-100 max-md:opacity-100">
           {post.description}
@@ -53,6 +56,11 @@ export function FeaturedPost({ post }: { post: BlogPost }) {
   const cat = getCategory(post.category);
   return (
     <article className="group relative grid overflow-hidden rounded-[2rem] bg-gradient-to-br from-accent via-[#406a37] to-[#2f4d29] shadow-2xl shadow-accent/25 ring-1 ring-accent/20 md:grid-cols-5">
+      <Link
+        href={`/blog/${post.slug}/`}
+        aria-label={`Lire l'article : ${post.title}`}
+        className="absolute inset-0 z-20"
+      />
       <div className="relative min-h-[260px] overflow-hidden md:col-span-3">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
@@ -64,16 +72,14 @@ export function FeaturedPost({ post }: { post: BlogPost }) {
           ★ À la une
         </span>
       </div>
-      <div className="relative flex flex-col justify-center p-7 text-white sm:p-10 md:col-span-2">
+      <div className="flex flex-col justify-center p-7 text-white sm:p-10 md:col-span-2">
         <div aria-hidden className="pointer-events-none absolute -right-10 -top-10 h-40 w-40 rounded-full bg-white/5" />
         <div className="flex flex-wrap items-center gap-2 text-xs">
           {cat && <span className="rounded-full bg-white/15 px-3 py-1 font-bold ring-1 ring-white/25">{cat.label}</span>}
           {post.city && <span className="text-white/80">📍 {post.city}</span>}
         </div>
         <h2 className="mt-4 font-serif text-2xl font-bold leading-snug sm:text-3xl">
-          <Link href={`/blog/${post.slug}/`} className="after:absolute after:inset-0">
-            {post.title}
-          </Link>
+{post.title}
         </h2>
         <p className="mt-4 text-base leading-relaxed text-white/85">{post.description}</p>
         <p className="mt-4 text-xs text-white/70">

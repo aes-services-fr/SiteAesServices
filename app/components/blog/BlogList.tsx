@@ -40,14 +40,14 @@ export function BlogList({
     <>
       <Header home={false} />
       <main>
-        <PageHero title={h1} accent={accentWord} intro={intro} />
+        <PageHero compact title={h1} accent={accentWord} intro={intro} />
 
-        <section className="bg-bg-soft py-16"><div className="mx-auto max-w-6xl px-4 sm:px-6">
+        <section className="bg-bg-soft py-10 sm:py-12"><div className="mx-auto max-w-6xl px-4 sm:px-6">
           <BlogFilter categories={items} total={all.length} active={active} />
 
           {posts.length > 0 ? (
             <>
-              <div className="mt-10">
+              <div className="mt-6">
                 <FeaturedPost post={posts[0]} />
               </div>
               {posts.length > 1 && (
