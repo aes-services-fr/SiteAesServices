@@ -30,12 +30,12 @@ export function Hero() {
     <section id="top" className="relative isolate overflow-hidden bg-[#a8503a] text-bg">
       {/* Signature photo */}
       {/* Escalier : plein écran sur mobile/tablette, panneau de droite sur grand écran */}
-      <div className="absolute inset-x-0 top-0 -z-20">
+      <div className="absolute inset-x-0 top-0 -z-20 md:bottom-0">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={asset("/images/hero-mur-terracotta.jpg")}
           alt="Peintre AES SERVICES de dos devant un mur terracotta portant le logo AES SERVICES"
-          className="block h-auto w-full [mask-image:linear-gradient(180deg,#000_82%,transparent)]"
+          className="block h-auto w-full [mask-image:linear-gradient(180deg,#000_82%,transparent)] md:h-full md:object-cover md:object-top md:[mask-image:none]"
           fetchPriority="high"
         />
       </div>
@@ -47,7 +47,11 @@ export function Hero() {
       {/* Scrim: mobile/tablette = lisibilité du texte sur la photo ; grand écran = voile au centre sous le texte */}
       <div
         aria-hidden
-        className="absolute inset-0 -z-10"
+        className="absolute inset-0 -z-10 hidden bg-ink/50 md:block"
+      />
+      <div
+        aria-hidden
+        className="absolute inset-0 -z-10 md:hidden"
         style={{
           background:
             "linear-gradient(180deg, transparent 0%, transparent 34%, color-mix(in srgb, var(--color-ink) 62%, transparent) 58%, color-mix(in srgb, var(--color-ink) 82%, transparent) 100%)",
@@ -58,7 +62,7 @@ export function Hero() {
         variants={container}
         initial={reduce ? false : "hidden"}
         animate={reduce ? false : "show"}
-        className="mx-auto flex max-w-4xl flex-col items-center gap-7 px-4 pb-16 pt-[calc(38vw+1rem)] text-center [text-shadow:0_1px_14px_rgba(0,0,0,0.5)] sm:px-6 sm:pb-20"
+        className="mx-auto flex max-w-4xl flex-col items-center gap-7 px-4 pb-16 pt-[calc(38vw+1rem)] md:pb-32 md:pt-32 lg:pb-40 lg:pt-40 text-center [text-shadow:0_1px_14px_rgba(0,0,0,0.5)] sm:px-6"
       >
         {site.google.hasReviews && (
           <motion.div
