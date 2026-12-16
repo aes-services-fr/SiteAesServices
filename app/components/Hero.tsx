@@ -30,26 +30,28 @@ export function Hero() {
     <section id="top" className="relative isolate overflow-hidden bg-[#993a22] text-bg">
       {/* Bannière panoramique : photo entière (logo sur le mur + peintre de dos), centrée,
           qui se fond en bas dans la couleur du mur ; le texte est placé dessous. */}
-      <div className="relative">
+      <div className="relative md:absolute md:inset-0">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={asset("/images/hero-bandeau.jpg")}
           alt="Peintre AES SERVICES de dos devant un mur terracotta portant le logo AES SERVICES"
-          className="mx-auto block h-auto min-h-[150px] w-full max-w-[1920px] object-cover object-center"
+          className="mx-auto block h-auto w-full md:h-full md:object-cover md:object-center"
           fetchPriority="high"
         />
         <div
           aria-hidden
-          className="absolute inset-x-0 bottom-0 h-1/3"
+          className="absolute inset-x-0 bottom-0 h-1/3 md:hidden"
           style={{ background: "linear-gradient(180deg, transparent, #993a22)" }}
         />
       </div>
+
+      <div aria-hidden className="absolute inset-0 hidden bg-[#7a2a16]/60 md:block" />
 
       <motion.div
         variants={container}
         initial={reduce ? false : "hidden"}
         animate={reduce ? false : "show"}
-        className="mx-auto flex max-w-4xl flex-col items-center gap-7 px-4 pb-14 pt-4 md:pb-20 md:pt-6 text-center [text-shadow:0_1px_14px_rgba(0,0,0,0.5)] sm:px-6"
+        className="mx-auto flex max-w-4xl flex-col items-center gap-5 px-4 pb-12 pt-4 md:relative md:gap-4 md:pb-10 md:pt-10 lg:pb-12 lg:pt-12 text-center [text-shadow:0_1px_14px_rgba(0,0,0,0.5)] sm:px-6"
       >
         {site.google.hasReviews && (
           <motion.div
