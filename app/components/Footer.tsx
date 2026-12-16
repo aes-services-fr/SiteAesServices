@@ -29,9 +29,8 @@ export function Footer() {
             className="h-10 w-auto"
           />
           <p className="mt-3 max-w-sm text-sm text-ink-soft">
-            {site.trade} à {site.city}. Peinture intérieure et extérieure,
-            pose de sol et décoration. Devis gratuit dans un rayon de{" "}
-            {site.radiusKm} km.
+            Peinture intérieure et ratissage, pose de bandes à placo, pose de sol et projet déco
+            complet. Un travail propre, des délais tenus et un devis gratuit sans engagement.
           </p>
 
           <div className="mt-5 flex flex-col gap-2 text-sm">
