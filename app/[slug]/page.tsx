@@ -19,6 +19,8 @@ import { PhotoGallery } from "../components/PhotoGallery";
 import { Faq } from "../components/Faq";
 import { BeforeAfterSlider } from "../components/BeforeAfterSlider";
 import { photosForPage } from "../lib/service-photos";
+import { variantsByService, variantPhotos } from "../lib/service-variants";
+import { ServiceVariants } from "../components/ServiceVariants";
 
 // Pages statiques : seules les adresses listées existent, le reste renvoie 404.
 export const dynamicParams = false;
@@ -61,6 +63,12 @@ export default async function LocalPageRoute({
 
   const service = services.find((s) => s.id === page.serviceId);
   const photos = photosForPage(page, 12);
+  const variants = (variantsByService[page.serviceId] ?? []).map((v) => ({
+    icon: v.icon,
+    title: v.title,
+    text: v.text,
+    photos: variantPhotos(v).map((p) => ({ src: p.src, alt: p.alt })),
+  }));
   const cover = page.heroPhoto ?? photos[0];
   const second = photos[1];
   const transformations = page.beforeAfter
@@ -219,6 +227,24 @@ export default async function LocalPageRoute({
             </ul>
           </div>
         </section>
+
+        {/* Variantes : pastilles cliquables avec photos */}
+        {variants.length > 0 && (
+          <section className="bg-sage-soft py-16 sm:py-20">
+            <div className="mx-auto max-w-5xl px-4 sm:px-6">
+              <h2 className="text-center font-serif text-3xl font-bold text-ink sm:text-4xl">
+                Choisissez <span className="text-accent">votre cas</span>
+              </h2>
+              <span aria-hidden className="mx-auto mt-4 block h-1 w-16 rounded-full bg-cta" />
+              <p className="mx-auto mt-4 max-w-xl text-center text-ink-soft">
+                Touchez une pastille pour voir le détail et des photos de chantiers.
+              </p>
+              <div className="mt-8">
+                <ServiceVariants variants={variants} source={`local_${page.slug}`} />
+              </div>
+            </div>
+          </section>
+        )}
 
         {/* Projet déco complet : conseil, planche visuelle, chantier + photos (remplace le déroulé) */}
         {page.serviceId === "decoration-couleur" && <Decoration />}
