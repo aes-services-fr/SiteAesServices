@@ -2,45 +2,86 @@ import Link from "next/link";
 import { asset } from "../../lib/asset";
 import { formatDate, getCategory, type BlogPost } from "../../lib/blog";
 
+// Carte « magazine » : photo plein cadre, titre sur dégradé vert, pastilles orange.
 export function PostCard({ post }: { post: BlogPost }) {
   const cat = getCategory(post.category);
   return (
-    <article className="group flex h-full flex-col overflow-hidden rounded-3xl bg-white shadow-lg shadow-accent/10 ring-1 ring-accent/10 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
-      <Link href={`/blog/${post.slug}/`} className="block overflow-hidden" tabIndex={-1} aria-hidden>
+    <article className="group relative isolate aspect-[4/5] overflow-hidden rounded-[2rem] bg-accent shadow-xl shadow-accent/20 ring-1 ring-accent/10 transition-all duration-500 hover:-translate-y-2 hover:shadow-2xl hover:shadow-accent/30">
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src={asset(post.image)}
+        alt={post.imageAlt}
+        loading="lazy"
+        className="absolute inset-0 -z-20 h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
+      />
+      <div
+        aria-hidden
+        className="absolute inset-0 -z-10 bg-gradient-to-t from-[#1b3417] via-[#1b3417]/70 via-45% to-transparent"
+      />
+      <div className="flex items-start justify-between gap-2 p-5">
+        {cat && (
+          <span className="rounded-full bg-cta px-3 py-1 text-xs font-bold text-ink shadow-md">{cat.label}</span>
+        )}
+        {post.city && (
+          <span className="rounded-full bg-white/90 px-3 py-1 text-xs font-semibold text-ink backdrop-blur">
+            📍 {post.city}
+          </span>
+        )}
+      </div>
+      <div className="absolute inset-x-0 bottom-0 p-5 sm:p-6">
+        <p className="text-xs font-medium text-white/80">
+          {formatDate(post.date)} · {post.readingMinutes} min de lecture
+        </p>
+        <h2 className="mt-2 font-serif text-xl font-bold leading-snug text-white sm:text-2xl">
+          <Link href={`/blog/${post.slug}/`} className="after:absolute after:inset-0">
+            {post.title}
+          </Link>
+        </h2>
+        <p className="mt-3 line-clamp-2 text-sm leading-relaxed text-white/85 opacity-0 transition-opacity duration-300 group-hover:opacity-100 max-md:opacity-100">
+          {post.description}
+        </p>
+        <span className="mt-4 inline-flex h-10 w-10 items-center justify-center rounded-full bg-cta text-lg font-bold text-ink transition-transform duration-300 group-hover:translate-x-1 group-hover:scale-110">
+          →
+        </span>
+      </div>
+    </article>
+  );
+}
+
+// Article à la une : grande carte horizontale, photo à gauche, texte sur fond vert.
+export function FeaturedPost({ post }: { post: BlogPost }) {
+  const cat = getCategory(post.category);
+  return (
+    <article className="group relative grid overflow-hidden rounded-[2rem] bg-gradient-to-br from-accent via-[#406a37] to-[#2f4d29] shadow-2xl shadow-accent/25 ring-1 ring-accent/20 md:grid-cols-5">
+      <div className="relative min-h-[260px] overflow-hidden md:col-span-3">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={asset(post.image)}
           alt={post.imageAlt}
-          loading="lazy"
-          className="aspect-[16/10] w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+          className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
         />
-      </Link>
-      <div className="flex flex-1 flex-col p-5">
+        <span className="absolute left-5 top-5 rounded-full bg-cta px-4 py-1.5 text-xs font-extrabold uppercase tracking-wide text-ink shadow-lg">
+          ★ À la une
+        </span>
+      </div>
+      <div className="relative flex flex-col justify-center p-7 text-white sm:p-10 md:col-span-2">
+        <div aria-hidden className="pointer-events-none absolute -right-10 -top-10 h-40 w-40 rounded-full bg-white/5" />
         <div className="flex flex-wrap items-center gap-2 text-xs">
-          {cat && (
-            <span className="rounded-full bg-sage-soft px-2.5 py-1 font-semibold text-accent">
-              {cat.label}
-            </span>
-          )}
-          {post.city && <span className="text-ink-soft">{post.city}</span>}
+          {cat && <span className="rounded-full bg-white/15 px-3 py-1 font-bold ring-1 ring-white/25">{cat.label}</span>}
+          {post.city && <span className="text-white/80">📍 {post.city}</span>}
         </div>
-        <h2 className="mt-3 font-serif text-xl font-bold leading-snug text-ink">
-          <Link href={`/blog/${post.slug}/`} className="hover:text-accent">
+        <h2 className="mt-4 font-serif text-2xl font-bold leading-snug sm:text-3xl">
+          <Link href={`/blog/${post.slug}/`} className="after:absolute after:inset-0">
             {post.title}
           </Link>
         </h2>
-        <p className="mt-2 flex-1 text-sm leading-relaxed text-ink-soft">{post.description}</p>
-        <div className="mt-4 flex items-center justify-between text-xs text-ink-soft">
-          <span>
-            {formatDate(post.date)} · {post.readingMinutes} min de lecture
-          </span>
-          <Link
-            href={`/blog/${post.slug}/`}
-            className="font-semibold text-accent underline-offset-4 hover:underline"
-          >
-            Lire l&apos;article →
-          </Link>
-        </div>
+        <p className="mt-4 text-base leading-relaxed text-white/85">{post.description}</p>
+        <p className="mt-4 text-xs text-white/70">
+          {formatDate(post.date)} · {post.readingMinutes} min de lecture
+        </p>
+        <span className="mt-6 inline-flex w-fit items-center gap-2 rounded-full bg-cta px-6 py-3 text-sm font-bold text-ink transition-transform group-hover:scale-105">
+          Lire l&apos;article →
+        </span>
       </div>
     </article>
   );
