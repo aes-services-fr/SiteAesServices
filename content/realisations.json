@@ -26,8 +26,8 @@
   },
   {
     "src": "/images/realisations/chambre-porte-verte-parquet.jpg",
-    "category": "Chambre",
-    "alt": "Chambre claire avec grande fenêtre, radiateur ancien et porte peinte en vert olive, peinture décorative"
+    "category": "Cage d'escalier",
+    "alt": "Palier d'étage avec fenêtre, radiateur ancien et porte peinte en vert olive, peinture décorative"
   },
   {
     "src": "/images/realisations/escalier-porte-verte-placard.jpg",
@@ -51,18 +51,18 @@
   },
   {
     "src": "/images/realisations/combles-mur-vert-poutres.jpg",
-    "category": "Combles",
-    "alt": "Pièce sous combles avec mur vert olive, poutres apparentes en bois et banquette, peinture décorative"
+    "category": "Chambre",
+    "alt": "Chambre sous combles avec mur vert olive, poutres apparentes en bois et banquette, peinture décorative"
   },
   {
     "src": "/images/realisations/combles-mur-vert-fenetre.jpg",
-    "category": "Combles",
-    "alt": "Mur vert olive sous combles avec petite fenêtre et poutres apparentes"
+    "category": "Chambre",
+    "alt": "Chambre sous combles, mur vert olive avec petite fenêtre et poutres apparentes"
   },
   {
     "src": "/images/realisations/combles-velux-vert-fonce.jpg",
-    "category": "Combles",
-    "alt": "Étage sous combles avec pan de mur vert foncé autour d'une fenêtre de toit"
+    "category": "Cage d'escalier",
+    "alt": "Étage mansardé avec pan de mur vert foncé autour d'une fenêtre de toit, peinture décorative"
   },
   {
     "src": "/images/realisations/escalier-terracotta-rampe.jpg",
@@ -71,8 +71,8 @@
   },
   {
     "src": "/images/realisations/783B93C5-18AE-4886-BAF8-478F59542825_1_105_c-1.jpeg",
-    "category": "Salon",
-    "alt": "Homegym repeint tout en noir dans une dépendance (garage)"
+    "category": "Garage",
+    "alt": "Garage aménagé en salle de sport, peint tout en noir sous un plafond en lambris bois"
   },
   {
     "src": "/images/realisations/324F4D3B-CC87-4106-941C-FDB6E0B507BE.jpeg",
@@ -131,13 +131,13 @@
   },
   {
     "src": "/images/realisations/r49.jpg",
-    "category": "Salon",
-    "alt": "Grand séjour lumineux avec charpente apparente repeinte en blanc, peintre à Bourges (18)"
+    "category": "Locaux d'entreprise",
+    "alt": "Locaux d'entreprise lumineux aux murs blancs, plafond à dalles et parquet gris, peinture à Bourges (18)"
   },
   {
     "src": "/images/realisations/r50.jpg",
-    "category": "Salon",
-    "alt": "Pièce de vie mansardée repeinte en blanc, peinture intérieure à Bourges (18)"
+    "category": "Locaux d'entreprise",
+    "alt": "Locaux d'entreprise repeints en blanc avec grandes fenêtres, plafond à dalles et parquet gris, Bourges (18)"
   },
   {
     "src": "/images/realisations/r51.jpg",
@@ -146,8 +146,8 @@
   },
   {
     "src": "/images/realisations/r54.jpg",
-    "category": "Salon",
-    "alt": "Salon cosy repeint en blanc avec parquet, travaux de peinture à Bourges (18)"
+    "category": "Bureau",
+    "alt": "Bureau repeint en blanc avec parquet chêne foncé et meuble TV, travaux de peinture à Bourges (18)"
   },
   {
     "src": "/images/realisations/r44.jpg",
@@ -226,8 +226,8 @@
   },
   {
     "src": "/images/realisations/IMG_7775.jpeg",
-    "category": "Entrée",
-    "alt": "Dépose de papier peint pour la préparation au ratissage et à la mise en peinture pour cette entrée/couloir"
+    "category": "Salon",
+    "alt": "Salon séjour avec plafond enduit en cours de préparation avant ratissage et mise en peinture"
   },
   {
     "src": "/images/realisations/IMG_2285.jpeg",
@@ -276,8 +276,8 @@
   },
   {
     "src": "/images/realisations/F3BD1D2C-8C41-4B3F-B97A-DED236335F85_1_102_o.jpeg",
-    "category": "Chambre",
-    "alt": "Ponçage et mise en peinture de cette porte "
+    "category": "Porte",
+    "alt": "Porte poncée et repeinte en gris, mise en peinture à Bourges (18)"
   },
   {
     "src": "/images/realisations/volets-trouy-01.jpg",
