@@ -18,7 +18,7 @@ export function Footer() {
   const year = "2026"; // build-time constant (export statique)
 
   return (
-    <footer className="bg-ink text-bg">
+    <footer className="bg-gradient-to-br from-[#406a37] via-[#365a2e] to-[#2a4524] text-bg">
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-3">
         {/* Brand */}
         <div className="md:col-span-2">
@@ -28,7 +28,7 @@ export function Footer() {
             alt={`${site.name}, travaux de peinture`}
             className="h-10 w-auto"
           />
-          <p className="mt-3 max-w-sm text-sm text-bg/70">
+          <p className="mt-3 max-w-sm text-sm text-bg/80">
             {site.trade} à {site.city}. Peinture intérieure et extérieure,
             pose de sol et décoration. Devis gratuit dans un rayon de{" "}
             {site.radiusKm} km.
@@ -36,13 +36,13 @@ export function Footer() {
 
           <div className="mt-5 flex flex-col gap-2 text-sm">
             <TrackedPhoneLink source="footer" className="flex items-center gap-2 text-bg/90 hover:text-bg">
-              <PhoneIcon className="text-base text-accent-soft" /> {site.phoneDisplay}
+              <PhoneIcon className="text-base text-cta" /> {site.phoneDisplay}
             </TrackedPhoneLink>
             <a href={`mailto:${site.email}`} className="flex items-center gap-2 text-bg/90 hover:text-bg">
-              <MailIcon className="text-base text-accent-soft" /> {site.email}
+              <MailIcon className="text-base text-cta" /> {site.email}
             </a>
-            <span className="flex items-center gap-2 text-bg/70">
-              <MapPinIcon className="text-base text-accent-soft" />
+            <span className="flex items-center gap-2 text-bg/80">
+              <MapPinIcon className="text-base text-cta" />
               {site.address.city} ({site.address.postalCode.slice(0, 2)})
             </span>
           </div>
@@ -70,40 +70,40 @@ export function Footer() {
 
         {/* Areas */}
         <div>
-          <h3 className="font-serif text-sm font-bold uppercase tracking-wide text-sage">
+          <h3 className="font-serif text-sm font-bold uppercase tracking-wide text-cta">
             Secteur
           </h3>
-          <p className="mt-4 text-sm text-bg/70">
+          <p className="mt-4 text-sm text-bg/80">
             {site.areas.slice(0, 10).join(", ")} et alentours.
           </p>
 
-          <h3 className="mt-6 font-serif text-sm font-bold uppercase tracking-wide text-sage">
+          <h3 className="mt-6 font-serif text-sm font-bold uppercase tracking-wide text-cta">
             Prestations
           </h3>
           <ul className="mt-4 space-y-1.5 text-sm">
             {localPages.map((lp) => (
               <li key={lp.slug}>
-                <Link href={`/${lp.slug}/`} className="text-bg/70 hover:text-bg">
+                <Link href={`/${lp.slug}/`} className="text-bg/80 hover:text-bg">
                   {lp.title}
                 </Link>
               </li>
             ))}
           </ul>
 
-          <h3 className="mt-6 font-serif text-sm font-bold uppercase tracking-wide text-sage">
+          <h3 className="mt-6 font-serif text-sm font-bold uppercase tracking-wide text-cta">
             Blog
           </h3>
           <ul className="mt-4 space-y-1.5 text-sm">
             <li>
-              <Link href="/blog/" className="text-bg/70 hover:text-bg">
-                Conseils et exemples de chantiers
+              <Link href="/blog/" className="text-bg/80 hover:text-bg">
+                Conseils et actualités de chantiers
               </Link>
             </li>
           </ul>
         </div>
       </div>
 
-      <div className="border-t border-white/10">
+      <div className="border-t border-white/15">
         <div className="mx-auto flex max-w-6xl flex-col gap-2 px-4 py-5 text-xs text-bg/60 sm:flex-row sm:items-center sm:justify-between sm:px-6">
           <span>
             © {year} {site.name}. Tous droits réservés.

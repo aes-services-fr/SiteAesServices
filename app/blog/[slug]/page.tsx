@@ -119,19 +119,8 @@ export default async function BlogPostPage({
             className="absolute inset-0 -z-20 h-full w-full object-cover"
           />
           <div aria-hidden className="absolute inset-0 -z-10 bg-gradient-to-t from-[#1b3417] via-[#2f4d29]/80 to-[#2f4d29]/55" />
-          <div className="mx-auto max-w-4xl px-4 pb-14 pt-14 text-center sm:px-6 sm:pb-20 sm:pt-20">
-            <nav aria-label="Fil d'Ariane" className="flex flex-wrap items-center justify-center gap-2 text-sm text-white/80">
-              <Link href="/" className="hover:text-white">Accueil</Link>
-              <span aria-hidden>/</span>
-              <Link href="/blog/" className="hover:text-white">Blog</Link>
-              {cat && (
-                <>
-                  <span aria-hidden>/</span>
-                  <Link href={`/blog/categorie/${cat.id}/`} className="hover:text-white">{cat.label}</Link>
-                </>
-              )}
-            </nav>
-            <div className="mt-6 flex flex-wrap items-center justify-center gap-2 text-xs font-bold">
+          <div className="mx-auto max-w-4xl px-4 pb-14 pt-12 text-center sm:px-6 sm:pb-20 sm:pt-16">
+            <div className="flex flex-wrap items-center justify-center gap-2 text-xs font-bold">
               {cat && <span className="rounded-full bg-cta px-4 py-1.5 text-ink shadow-md">{cat.label}</span>}
               {post.city && <span className="rounded-full bg-white/90 px-4 py-1.5 text-ink">📍 {post.city}</span>}
             </div>
