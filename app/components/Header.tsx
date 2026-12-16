@@ -10,10 +10,10 @@ import { MenuIcon, CloseIcon, PhoneIcon } from "./icons";
 const NAV = [
   { href: "#prestations", label: "Prestations" },
   { href: "#avis", label: "Avis" },
-  { href: "#realisations", label: "Réalisations" },
+  { href: "/realisations/", label: "Réalisations" },
   { href: "/estimation-devis/", label: "Estimer mon devis" },
   { href: "/blog/", label: "Blog" },
-  { href: "#faq", label: "FAQ" },
+  { href: "/faq/", label: "FAQ" },
   { href: "#contact", label: "Contact" },
 ];
 
