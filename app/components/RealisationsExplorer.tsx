@@ -2,23 +2,9 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { gallery, galleryCategories } from "../lib/site";
+import { categories, type Cat } from "../lib/realisations-categories";
 import { asset } from "../lib/asset";
 import { pageSlugByService } from "../lib/pages-locales";
-
-type Cat = { name: string; id: string; count: number; cover: string; items: typeof gallery };
-
-const slug = (s: string) =>
-  s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
-
-// Catégories non vides, les plus fournies d'abord ; photos les plus récentes en premier.
-const categories: Cat[] = galleryCategories
-  .map((c) => {
-    const items = gallery.filter((g) => g.category === c).reverse();
-    return { name: c, id: `piece-${slug(c)}`, count: items.length, cover: items[0]?.src, items };
-  })
-  .filter((c) => c.count > 0)
-  .sort((a, b) => b.count - a.count);
 
 function pageFor(category: string): string {
   const id = category === "Extérieur" ? "peinture-exterieure" : "mise-en-peinture";
@@ -101,59 +87,16 @@ export function RealisationsExplorer() {
     };
   }, [open, close, step]);
 
-  const goTo = (id: string) => document.getElementById(id)?.scrollIntoView({ behavior: "smooth", block: "start" });
   const current = open ? categories[open.cat].items[open.i] : null;
 
   return (
     <>
-      {/* Explorer par pièce : tuiles qui mènent à chaque section */}
-      <section className="bg-bg py-24">
-        <div className="mx-auto max-w-6xl px-4 sm:px-6">
-          <div className="mb-12 text-center">
-            <h2 className="font-serif text-3xl font-bold text-ink sm:text-5xl">
-              Explorez par <span className="text-accent">type de pièce</span>
-            </h2>
-            <span aria-hidden className="mx-auto mt-4 block h-1 w-16 rounded-full bg-cta" />
-            <p className="mx-auto mt-5 max-w-xl text-lg text-ink-soft">
-              Choisissez une pièce pour voir les chantiers qui lui correspondent.
-            </p>
-          </div>
-          <ul className="grid grid-cols-2 gap-3 sm:gap-5 md:grid-cols-3">
-            {categories.map((c) => (
-              <li key={c.name}>
-                <button
-                  type="button"
-                  onClick={() => goTo(c.id)}
-                  className="group relative block aspect-[4/3] w-full overflow-hidden rounded-3xl text-left shadow-lg shadow-accent/15 ring-1 ring-accent/10"
-                >
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
-                    src={asset(c.cover)}
-                    alt=""
-                    loading="lazy"
-                    decoding="async"
-                    className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
-                  />
-                  <span aria-hidden className="absolute inset-0 bg-gradient-to-t from-[#1f3a1b]/85 via-[#1f3a1b]/20 to-transparent" />
-                  <span className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-2 p-4 sm:p-5">
-                    <span className="font-serif text-xl font-bold text-white sm:text-2xl">{c.name}</span>
-                    <span className="rounded-full bg-cta px-3 py-1 text-xs font-bold text-ink">
-                      {c.count} photo{c.count > 1 ? "s" : ""}
-                    </span>
-                  </span>
-                </button>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
-
       {/* Une section par pièce : bande de photos défilante */}
       {categories.map((c, idx) => (
         <section
           key={c.id}
           id={c.id}
-          className={`scroll-mt-20 py-16 sm:py-20 ${idx % 2 === 0 ? "bg-sage-soft" : "bg-bg-soft"}`}
+          className={`scroll-mt-20 py-16 sm:py-20 ${idx % 2 === 0 ? "bg-bg" : "bg-sage-soft"}`}
         >
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
             <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
