@@ -4,13 +4,23 @@ import { useCallback, useEffect, useMemo, useState } from "react";
 import useEmblaCarousel from "embla-carousel-react";
 import Autoplay from "embla-carousel-autoplay";
 import { gallery, galleryCategories, type GalleryCategory } from "../lib/site";
+import Link from "next/link";
 import { asset } from "../lib/asset";
+import { pageSlugByService } from "../lib/pages-locales";
 import { RollerIcon } from "./icons";
 
 type Filter = "Récentes" | "Tout" | GalleryCategory;
 
 // Les dernières photos ajoutées dans content/realisations.json (en fin de liste).
 const RECENT_COUNT = 12;
+
+// Page de prestation ouverte au clic sur une photo : Extérieur → peinture extérieure,
+// le reste → mise en peinture (pièces intérieures).
+function pageFor(category: string): string {
+  const id = category === "Extérieur" ? "peinture-exterieure" : "mise-en-peinture";
+  const slug = pageSlugByService[id];
+  return slug ? `/${slug}/` : "#prestations";
+}
 
 export function Gallery() {
   const [filter, setFilter] = useState<Filter>("Récentes");
@@ -65,10 +75,10 @@ export function Gallery() {
                 key={c}
                 type="button"
                 onClick={() => setFilter(c)}
-                className={`rounded-full px-4 py-1.5 text-sm font-medium transition-colors ${
+                className={`rounded-full px-4 py-1.5 text-sm font-semibold transition-all ${
                   filter === c
-                    ? "bg-ink text-bg"
-                    : "bg-white text-ink-soft ring-1 ring-line hover:text-ink"
+                    ? "bg-accent text-white shadow-md shadow-accent/30"
+                    : "bg-sage-soft text-ink ring-1 ring-accent/20 hover:bg-accent-soft"
                 }`}
               >
                 {c}
@@ -85,17 +95,20 @@ export function Gallery() {
                     key={`${img.src}-${i}`}
                     className="group relative aspect-[4/3] min-w-0 flex-[0_0_85%] overflow-hidden rounded-2xl sm:flex-[0_0_45%] lg:flex-[0_0_31%]"
                   >
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img
-                      src={asset(img.src)}
-                      alt={img.alt}
-                      loading="lazy"
-                      decoding="async"
-                      className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
-                    />
-                    <figcaption className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-ink/70 to-transparent p-3 text-xs font-medium text-bg">
-                      {img.category}
-                    </figcaption>
+                    <Link href={pageFor(img.category)} className="block h-full w-full" draggable={false}>
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img
+                        src={asset(img.src)}
+                        alt={img.alt}
+                        loading="lazy"
+                        decoding="async"
+                        draggable={false}
+                        className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                      />
+                      <span className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-ink/70 to-transparent p-3 text-xs font-medium text-bg">
+                        {img.category}
+                      </span>
+                    </Link>
                   </figure>
                 ))
               : placeholders.map((c, i) => (

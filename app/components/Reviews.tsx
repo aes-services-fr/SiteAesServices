@@ -1,5 +1,6 @@
 import { site, reviews } from "../lib/site";
 import { GoogleRating } from "./GoogleRating";
+import { TrustindexWidget } from "./TrustindexWidget";
 import { StarIcon } from "./icons";
 import type { Review } from "../lib/site";
 
@@ -60,7 +61,9 @@ export function Reviews() {
             : "Découvrez les retours de nos clients."}
         </p>
 
-        {reviews.length > 0 && (
+        {site.trustindex.widgetId ? (
+          <TrustindexWidget widgetId={site.trustindex.widgetId} />
+        ) : reviews.length > 0 && (
           <>
             <div className="mt-10 grid gap-5 text-left sm:grid-cols-2 lg:grid-cols-3">
               {reviews.slice(0, VISIBLE).map((r, i) => (

@@ -1,12 +1,8 @@
 import { site } from "../lib/site";
 import { MapPinIcon } from "./icons";
+import { ServiceAreaMap } from "./ServiceAreaMap";
 
 export function ServiceArea() {
-  // Centre the map on the main intervention city (not the artisan's home).
-  const mapQuery = encodeURIComponent(`${site.city}, France`);
-  // Keyless Google Maps embed (works without an API key).
-  const mapSrc = `https://www.google.com/maps?q=${mapQuery}&z=11&output=embed`;
-
   return (
     <section id="zone" className="bg-bg-soft py-20">
       <div className="mx-auto grid max-w-6xl gap-10 px-4 sm:px-6 lg:grid-cols-2">
@@ -15,11 +11,11 @@ export function ServiceArea() {
             Zone d&apos;intervention
           </p>
           <h2 className="mt-2 font-serif text-3xl font-bold text-ink sm:text-4xl">
-            {site.city} et {site.radiusKm} km alentour
+            {site.address.city} et {site.radiusKm} km alentour
           </h2>
           <p className="mt-3 text-ink-soft">
-            Basés à {site.address.city}, nous intervenons dans tout le secteur de{" "}
-            {site.city} et le département du Cher. Voici quelques-unes des
+            Basés à {site.address.city}, nous intervenons dans un rayon de {site.radiusKm} km
+            autour, dont Bourges, et dans tout le département du Cher. Voici quelques-unes des
             communes desservies :
           </p>
 
@@ -45,12 +41,9 @@ export function ServiceArea() {
         </div>
 
         <div className="overflow-hidden rounded-3xl border border-line shadow-sm">
-          <iframe
-            title={`Carte, zone d'intervention de ${site.name} autour de ${site.city}`}
-            src={mapSrc}
-            loading="lazy"
-            referrerPolicy="no-referrer-when-downgrade"
-            className="h-full min-h-[340px] w-full"
+          <ServiceAreaMap
+            label={`${site.address.city} · ${site.radiusKm} km autour`}
+            title={`Carte, zone d'intervention de ${site.name} : ${site.radiusKm} km autour de ${site.address.city}`}
           />
         </div>
       </div>
