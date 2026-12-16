@@ -66,7 +66,14 @@ export function Hero() {
           variants={item}
           className="font-serif text-4xl font-bold leading-[1.05] sm:text-5xl lg:text-6xl"
         >
-          Votre expert peinture
+          Votre{" "}
+          <span className="relative inline-block text-cta [text-shadow:0_2px_16px_rgba(0,0,0,0.35)]">
+            expert
+            <svg aria-hidden viewBox="0 0 200 12" preserveAspectRatio="none" className="absolute -bottom-1 left-0 h-2.5 w-full text-cta">
+              <path d="M2 8 Q50 1 100 6 T198 5" fill="none" stroke="currentColor" strokeWidth="4" strokeLinecap="round" />
+            </svg>
+          </span>{" "}
+          peinture
           <br />
           à {site.city}
           <span className="text-accent-soft"> et {site.radiusKm} km autour</span>
