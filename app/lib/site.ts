@@ -313,8 +313,8 @@ export const chantierVideos: ChantierVideo[] = [
   {
     src: "/videos/peinture-porte.mp4",
     poster: "/videos/peinture-porte.jpg",
-    label: "Peinture d'une porte",
-    alt: "Peinture d'une porte et de son encadrement en vert olive, peintre à Bourges",
+    label: "Finitions au pinceau",
+    alt: "Finitions au pinceau : délimitation de la peinture du mur le long d'une porte vert olive, peintre à Bourges",
   },
   {
     src: "/videos/pose-sol.mp4",
