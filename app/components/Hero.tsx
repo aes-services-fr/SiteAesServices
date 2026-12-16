@@ -33,7 +33,7 @@ export function Hero() {
       <div className="absolute inset-0 -z-20">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src={asset("/images/hero-escalier.jpg")}
+          src={asset("/images/hero-escalier-large.jpg")}
           alt="Cage d'escalier repeinte par AES SERVICES à Bourges : mur terracotta, porte vert olive, sol neuf"
           className="h-full w-full object-cover object-center"
           fetchPriority="high"
@@ -50,7 +50,7 @@ export function Hero() {
         className="absolute inset-0 -z-10"
         style={{
           background:
-            "linear-gradient(180deg, color-mix(in srgb, var(--color-ink) 52%, transparent) 0%, color-mix(in srgb, var(--color-ink) 58%, transparent) 60%, color-mix(in srgb, var(--color-ink) 80%, transparent) 100%)",
+            "linear-gradient(180deg, color-mix(in srgb, var(--color-ink) 40%, transparent) 0%, color-mix(in srgb, var(--color-ink) 50%, transparent) 60%, color-mix(in srgb, var(--color-ink) 70%, transparent) 100%)",
         }}
       />
 
@@ -73,8 +73,10 @@ export function Hero() {
           variants={item}
           className="font-serif text-4xl font-bold leading-[1.05] sm:text-5xl lg:text-6xl"
         >
-          Votre expert peinture à {site.city}
-          <span className="text-accent-soft"> et dans le Cher</span>
+          Votre expert peinture
+          <br />
+          à {site.city}
+          <span className="text-accent-soft"> et {site.radiusKm} km autour</span>
         </motion.h1>
 
         <motion.p variants={item} className="max-w-2xl text-lg text-bg/90">

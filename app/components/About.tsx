@@ -1,9 +1,9 @@
 import { site, has } from "../lib/site";
 import { asset } from "../lib/asset";
 import { BookingButton } from "./BookingButton";
-import { CheckIcon } from "./icons";
+import { CheckIcon, StarIcon } from "./icons";
 
-// "Le peintre" / about section. Portrait slot at /public/images/portrait.jpg.
+// Section « À propos » : portrait de face, texte centré, mise en avant sobre.
 export function About() {
   const points = [
     "Travail propre et finitions soignées",
@@ -13,11 +13,15 @@ export function About() {
   ];
 
   return (
-    <section id="a-propos" className="bg-bg-soft py-20">
-      <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-2">
-        {/* Portrait + photo de chantier */}
-        <div className="mx-auto w-full max-w-sm space-y-4 lg:max-w-md">
-          <div className="relative aspect-[4/5] w-full overflow-hidden rounded-3xl bg-bg-soft">
+    <section id="a-propos" className="bg-white py-24">
+      <div className="mx-auto grid max-w-6xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
+        {/* Portrait de face */}
+        <div className="relative mx-auto w-full max-w-sm lg:max-w-md">
+          <span
+            aria-hidden
+            className="absolute -inset-3 -z-10 translate-x-3 translate-y-3 rounded-[2rem] bg-gradient-to-br from-sage to-accent-soft"
+          />
+          <div className="relative aspect-[4/5] w-full overflow-hidden rounded-[2rem] shadow-2xl ring-4 ring-white">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={asset("/images/portrait.jpg")}
@@ -26,60 +30,47 @@ export function About() {
               loading="lazy"
             />
           </div>
-          <figure className="overflow-hidden rounded-2xl">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src={asset("/images/chantier-ratissage.jpg")}
-              alt={`${has(site.artisanName) ? site.artisanName + " " : ""}ratisse un mur à la lisseuse, travaux de peinture à ${site.city}`}
-              className="aspect-[3/2] w-full object-cover object-[50%_38%]"
-              loading="lazy"
-            />
-            <figcaption className="bg-white px-4 py-2 text-xs text-ink-soft">
-              Ratissage d&apos;un mur à {site.city}
-            </figcaption>
-          </figure>
+          {site.google.hasReviews && (
+            <div className="absolute -bottom-5 left-1/2 flex -translate-x-1/2 items-center gap-2 whitespace-nowrap rounded-full bg-white px-5 py-2.5 shadow-lg ring-1 ring-accent/20">
+              <span className="flex text-[#f5a623]">
+                {Array.from({ length: 5 }).map((_, i) => (
+                  <StarIcon key={i} className="text-base" />
+                ))}
+              </span>
+              <span className="text-sm font-bold text-ink">
+                {site.google.rating}/5 · {site.google.reviewCount} avis Google
+              </span>
+            </div>
+          )}
         </div>
 
-        <div>
-          <p className="text-sm font-semibold uppercase tracking-wide text-accent">
-            À propos
-          </p>
-          <h2 className="mt-2 font-serif text-3xl font-bold text-ink sm:text-4xl">
-            {has(site.artisanName) ? site.artisanName : site.name}, votre peintre à{" "}
-            {site.city}
+        <div className="text-center">
+          <h2 className="font-serif text-3xl font-bold leading-tight text-ink sm:text-5xl">
+            {has(site.artisanName) ? site.artisanName : site.name}, votre peintre à {site.city}
           </h2>
-          <p className="mt-4 text-ink-soft">
+          <span aria-hidden className="mx-auto mt-5 block h-1 w-16 rounded-full bg-cta" />
+          <p className="mx-auto mt-6 max-w-xl text-lg leading-relaxed text-ink-soft">
             {site.name} accompagne particuliers et professionnels du secteur de{" "}
             {site.city} pour tous leurs travaux de peinture et de décoration.
-            Autodidacte et passionné, fort de plus de{" "}
-            {site.experienceYears} ans d&apos;expérience, je mets un point
-            d&apos;honneur à livrer un travail net, durable et conforme à vos
-            attentes, préparation soignée, finitions propres et délais tenus.
+            Autodidacte et passionné, fort de plus de {site.experienceYears} ans
+            d&apos;expérience, je mets un point d&apos;honneur à livrer un travail net,
+            durable et conforme à vos attentes : préparation soignée, finitions
+            propres et délais tenus.
           </p>
 
-          <ul className="mt-6 grid gap-3 sm:grid-cols-2">
+          <ul className="mx-auto mt-8 grid max-w-xl gap-3 text-left sm:grid-cols-2">
             {points.map((p) => (
-              <li key={p} className="flex items-start gap-2 text-sm text-ink">
-                <CheckIcon className="mt-0.5 text-base text-accent" />
+              <li
+                key={p}
+                className="flex items-start gap-2.5 rounded-xl bg-sage-soft/60 px-4 py-3 text-sm font-medium text-ink"
+              >
+                <CheckIcon className="mt-0.5 shrink-0 text-base text-accent" />
                 {p}
               </li>
             ))}
           </ul>
 
-          {site.certifications.length > 0 && (
-            <div className="mt-6 flex flex-wrap gap-2">
-              {site.certifications.map((c) => (
-                <span
-                  key={c}
-                  className="rounded-full bg-white px-3 py-1 text-xs font-semibold text-ink ring-1 ring-line"
-                >
-                  {c}
-                </span>
-              ))}
-            </div>
-          )}
-
-          <div className="mt-8">
+          <div className="mt-9">
             <BookingButton source="about" action="form" variant="primary" withArrow>
               Discuter de mon projet
             </BookingButton>

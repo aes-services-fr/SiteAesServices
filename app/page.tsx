@@ -1,15 +1,11 @@
 import { Header } from "./components/Header";
 import { Hero } from "./components/Hero";
-import { TrustStrip } from "./components/TrustStrip";
 import { Services } from "./components/Services";
-import { Gallery } from "./components/Gallery";
 import { BeforeAfter } from "./components/BeforeAfter";
 import { About } from "./components/About";
 import { ChantierVideos } from "./components/ChantierVideos";
 import { Reviews } from "./components/Reviews";
 import { ServiceArea } from "./components/ServiceArea";
-import { Faq } from "./components/Faq";
-import { FirstVisit } from "./components/FirstVisit";
 import { Contact } from "./components/Contact";
 import { Footer } from "./components/Footer";
 import { WhatsAppButton } from "./components/WhatsAppButton";
@@ -25,16 +21,12 @@ export default function Home() {
       <Header />
       <main>
         <Hero />
-        <TrustStrip />
         <Reveal><Services /></Reveal>
         <Reveal><Reviews /></Reveal>
         <Reveal><BeforeAfter /></Reveal>
-        <Reveal><Gallery /></Reveal>
         <Reveal><ServiceArea /></Reveal>
-        <Reveal><ChantierVideos /></Reveal>
         <Reveal><About /></Reveal>
-        <Reveal><Faq /></Reveal>
-        <Reveal><FirstVisit /></Reveal>
+        <div className="bg-bg-soft"><Reveal><ChantierVideos /></Reveal></div>
         <Reveal><Contact /></Reveal>
       </main>
       <Footer />

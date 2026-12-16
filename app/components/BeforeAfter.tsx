@@ -21,16 +21,13 @@ export function BeforeAfter() {
 
   return (
     <section id="avant-apres" className="mx-auto max-w-6xl px-4 py-20 sm:px-6">
-      <div className="mb-8 max-w-2xl">
-        <p className="text-sm font-semibold uppercase tracking-wide text-accent">
-          Avant / Après
-        </p>
-        <h2 className="mt-2 font-serif text-3xl font-bold text-ink sm:text-4xl">
-          La transformation, en images
+      <div className="mb-10 text-center">
+        <h2 className="font-serif text-3xl font-bold text-ink sm:text-5xl">
+          La transformation, <span className="text-accent">en images</span>
         </h2>
-        <p className="mt-3 text-ink-soft">
-          Faites glisser le trait pour comparer l&apos;avant et l&apos;après de
-          nos chantiers.
+        <span aria-hidden className="mx-auto mt-4 block h-1 w-16 rounded-full bg-cta" />
+        <p className="mx-auto mt-4 inline-flex items-center gap-2 rounded-full bg-sage-soft px-5 py-2 text-sm font-semibold text-ink ring-1 ring-accent/20">
+          <span aria-hidden>↔</span> Faites glisser le trait pour comparer
         </p>
       </div>
 
@@ -41,13 +38,15 @@ export function BeforeAfter() {
               key={pair.title}
               className="min-w-0 flex-[0_0_92%] sm:flex-[0_0_80%] lg:flex-[0_0_62%]"
             >
+              <div className="rounded-[2rem] bg-gradient-to-br from-sage via-accent-soft to-sage p-2 shadow-xl shadow-accent/15 ring-1 ring-accent/20 sm:p-3">
               <BeforeAfterSlider
                 before={pair.before}
                 after={pair.after}
                 beforeAlt={pair.beforeAlt}
                 afterAlt={pair.afterAlt}
               />
-              <figcaption className="mt-3 text-center text-sm font-semibold text-ink">
+              </div>
+              <figcaption className="mt-4 text-center font-serif text-base font-bold text-ink">
                 {pair.title}
               </figcaption>
             </figure>
