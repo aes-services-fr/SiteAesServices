@@ -47,15 +47,15 @@ export function Reviews() {
   if (!site.google.hasReviews && reviews.length === 0) return null;
 
   return (
-    <section id="avis" className="bg-ink py-20 text-bg">
+    <section id="avis" className="bg-sage-soft py-20 text-ink">
       <div className="mx-auto max-w-6xl px-4 text-center sm:px-6">
         <div className="flex justify-center">
-          <GoogleRating variant="dark" />
+          <GoogleRating variant="light" />
         </div>
         <h2 className="mt-4 font-serif text-3xl font-bold sm:text-4xl">
           Ils nous ont fait confiance
         </h2>
-        <p className="mx-auto mt-3 max-w-xl text-bg/75">
+        <p className="mx-auto mt-3 max-w-xl text-ink-soft">
           {site.google.hasReviews
             ? `${site.google.reviewCount} clients nous ont laissé un avis sur Google, avec une note moyenne de ${site.google.rating}/5.`
             : "Découvrez les retours de nos clients."}
@@ -72,7 +72,7 @@ export function Reviews() {
             </div>
             {reviews.length > VISIBLE && (
               <details className="group mt-5">
-                <summary className="mx-auto inline-flex cursor-pointer list-none items-center gap-2 rounded-full px-6 py-3 text-sm font-semibold text-bg ring-1 ring-white/30 transition-colors hover:bg-white/10 group-open:hidden">
+                <summary className="mx-auto inline-flex cursor-pointer list-none items-center gap-2 rounded-full px-6 py-3 text-sm font-semibold text-ink ring-1 ring-accent/40 transition-colors hover:bg-white/60 group-open:hidden bg-white/50">
                   Voir plus d&apos;avis ({reviews.length - VISIBLE})
                 </summary>
                 <div className="grid gap-5 text-left sm:grid-cols-2 lg:grid-cols-3">
@@ -101,7 +101,7 @@ export function Reviews() {
               href={site.google.reviewUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-semibold text-bg ring-1 ring-white/30 transition-colors hover:bg-white/10"
+              className="inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-semibold text-ink ring-1 ring-accent/40 transition-colors hover:bg-white/60"
             >
               Lire les avis sur Google
             </a>
