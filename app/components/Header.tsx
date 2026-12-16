@@ -43,23 +43,15 @@ export function Header({ home = true }: { home?: boolean } = {}) {
     <>
     {/* Liseré supérieur : adresse, horaires, téléphone (défile avec la page) */}
     <div className="bg-gradient-to-r from-[#2f4d29] via-accent to-[#2f4d29] text-white">
-      <div className="mx-auto flex max-w-6xl items-center justify-center gap-x-6 gap-y-1 px-4 py-1.5 text-[11px] font-medium sm:justify-between sm:px-6 sm:text-xs">
-        <span className="hidden items-center gap-1.5 sm:inline-flex">
+      <div className="mx-auto flex max-w-6xl items-center justify-start gap-x-6 gap-y-1 px-4 py-1.5 text-[11px] font-medium sm:px-6 sm:text-xs">
+        <span className="inline-flex items-center gap-1.5">
           <MapPinIcon className="text-sm text-cta" />
-          {site.address.street}, {site.address.postalCode} {site.address.city}
+          {site.address.postalCode} {site.address.city}
         </span>
         <span className="inline-flex items-center gap-1.5">
           <ClockIcon className="text-sm text-cta" />
           {site.hours.display}
         </span>
-        <a
-          href={`tel:${site.phone}`}
-          onClick={() => trackEvent("cta_call", { source: "topbar" })}
-          className="hidden items-center gap-1.5 font-semibold hover:text-cta sm:inline-flex"
-        >
-          <PhoneIcon className="text-sm text-cta" />
-          {site.phoneDisplay}
-        </a>
       </div>
     </div>
     <header className="sticky top-0 z-50 bg-white">

@@ -170,7 +170,7 @@ export const localPages: LocalPage[] = [
       },
     ],
     price: "À partir de 10 €/m²",
-    photos: ["69D76BD7", "2FFE2C3A", "IMG_2404", "2306BCA4", "IMG_2285", "IMG_2068"],
+    photos: ["2FFE2C3A", "IMG_2404", "2306BCA4", "IMG_2285", "IMG_2068"],
     beforeAfter: [],
     reviewAuthors: ["Caroline", "Lilou", "Laure"],
     faqs: [
@@ -335,15 +335,6 @@ export const localPages: LocalPage[] = [
       },
     ],
     price: "Sur devis",
-    heroPhoto: {
-      src: "/videos/pose-sol-couloir.jpg",
-      alt: "Sébastien Joaquim pose un sol à genoux, maillet en main, à Bourges",
-      caption: "Pose de sol à Bourges",
-    },
-    heroPhoto2: {
-      src: "/videos/pose-sol.jpg",
-      alt: "Sébastien pose des lames de sol dans un couloir à Bourges",
-    },
     photos: ["r46.jpg", "r51.jpg", "r54.jpg", "r49.jpg"],
     beforeAfter: [],
     reviewAuthors: [],
