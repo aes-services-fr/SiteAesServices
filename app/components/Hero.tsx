@@ -33,7 +33,7 @@ export function Hero() {
       <div className="absolute inset-0 -z-20">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src={asset("/images/hero-porte-escalier.jpg")}
+          src={asset("/images/hero-mur-briques.jpg")}
           alt="Cage d'escalier repeinte par AES SERVICES à Bourges : mur terracotta, porte vert olive, sol neuf"
           className="h-full w-full object-cover object-[50%_45%]"
           fetchPriority="high"
@@ -50,7 +50,7 @@ export function Hero() {
         className="absolute inset-0 -z-10"
         style={{
           background:
-            "linear-gradient(180deg, color-mix(in srgb, var(--color-ink) 40%, transparent) 0%, color-mix(in srgb, var(--color-ink) 50%, transparent) 60%, color-mix(in srgb, var(--color-ink) 70%, transparent) 100%)",
+            "linear-gradient(180deg, color-mix(in srgb, var(--color-ink) 58%, transparent) 0%, color-mix(in srgb, var(--color-ink) 64%, transparent) 60%, color-mix(in srgb, var(--color-ink) 78%, transparent) 100%)",
         }}
       />
 
