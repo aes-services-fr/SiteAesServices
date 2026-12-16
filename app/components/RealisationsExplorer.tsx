@@ -1,54 +1,92 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { gallery, galleryCategories, type GalleryCategory } from "../lib/site";
+import { gallery, galleryCategories } from "../lib/site";
 import { asset } from "../lib/asset";
 import { pageSlugByService } from "../lib/pages-locales";
 
-type Filter = "Tout" | GalleryCategory;
-const PAGE_SIZE = 18;
+type Cat = { name: string; id: string; count: number; cover: string; items: typeof gallery };
 
-// Catégories avec nombre de photos et photo de couverture (la plus récente).
-const categories = galleryCategories
+const slug = (s: string) =>
+  s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+
+// Catégories non vides, les plus fournies d'abord ; photos les plus récentes en premier.
+const categories: Cat[] = galleryCategories
   .map((c) => {
-    const items = gallery.filter((g) => g.category === c);
-    return { name: c, count: items.length, cover: items[items.length - 1]?.src };
+    const items = gallery.filter((g) => g.category === c).reverse();
+    return { name: c, id: `piece-${slug(c)}`, count: items.length, cover: items[0]?.src, items };
   })
   .filter((c) => c.count > 0)
   .sort((a, b) => b.count - a.count);
 
 function pageFor(category: string): string {
   const id = category === "Extérieur" ? "peinture-exterieure" : "mise-en-peinture";
-  const slug = pageSlugByService[id];
-  return slug ? `/${slug}/` : "/";
+  const s = pageSlugByService[id];
+  return s ? `/${s}/` : "/";
+}
+
+function Strip({ cat, onOpen }: { cat: Cat; onOpen: (i: number) => void }) {
+  const ref = useRef<HTMLUListElement>(null);
+  const scroll = (d: number) => {
+    const el = ref.current;
+    if (el) el.scrollBy({ left: d * el.clientWidth * 0.8, behavior: "smooth" });
+  };
+  const arrow =
+    "absolute top-1/2 z-10 flex h-12 w-12 -translate-y-1/2 items-center justify-center rounded-full bg-accent text-2xl text-white shadow-lg shadow-accent/30 transition-transform hover:scale-110";
+  return (
+    <div className="relative">
+      <button type="button" aria-label="Photos précédentes" onClick={() => scroll(-1)} className={`${arrow} -left-3 sm:-left-5`}>
+        ‹
+      </button>
+      <ul
+        ref={ref}
+        className="flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-smooth pb-4 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+      >
+        {cat.items.map((img, i) => (
+          <li key={img.src} className="w-[62%] shrink-0 snap-start sm:w-[34%] lg:w-[24%]">
+            <button
+              type="button"
+              onClick={() => onOpen(i)}
+              aria-label={`Agrandir : ${img.alt}`}
+              className="group relative block aspect-[3/4] w-full overflow-hidden rounded-3xl shadow-lg shadow-accent/15 ring-1 ring-accent/10"
+            >
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={asset(img.src)}
+                alt={img.alt}
+                loading="lazy"
+                decoding="async"
+                className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+              />
+              <span aria-hidden className="absolute inset-0 bg-accent/0 transition-colors group-hover:bg-accent/15" />
+            </button>
+          </li>
+        ))}
+      </ul>
+      <button type="button" aria-label="Photos suivantes" onClick={() => scroll(1)} className={`${arrow} -right-3 sm:-right-5`}>
+        ›
+      </button>
+    </div>
+  );
 }
 
 export function RealisationsExplorer() {
-  const [filter, setFilter] = useState<Filter>("Tout");
-  const [visible, setVisible] = useState(PAGE_SIZE);
-  const [open, setOpen] = useState<number | null>(null);
-
-  // Les plus récentes d'abord.
-  const items = useMemo(() => {
-    const all = [...gallery].reverse();
-    return filter === "Tout" ? all : all.filter((g) => g.category === filter);
-  }, [filter]);
-
-  const choose = useCallback((f: Filter, scroll = false) => {
-    setFilter(f);
-    setVisible(PAGE_SIZE);
-    if (scroll) document.getElementById("galerie")?.scrollIntoView({ behavior: "smooth", block: "start" });
-  }, []);
+  const [open, setOpen] = useState<{ cat: number; i: number } | null>(null);
 
   const close = useCallback(() => setOpen(null), []);
   const step = useCallback(
-    (d: number) => setOpen((i) => (i === null ? i : (i + d + items.length) % items.length)),
-    [items.length],
+    (d: number) =>
+      setOpen((o) => {
+        if (!o) return o;
+        const n = categories[o.cat].items.length;
+        return { cat: o.cat, i: (o.i + d + n) % n };
+      }),
+    [],
   );
 
   useEffect(() => {
-    if (open === null) return;
+    if (!open) return;
     const onKey = (e: KeyboardEvent) => {
       if (e.key === "Escape") close();
       if (e.key === "ArrowLeft") step(-1);
@@ -63,11 +101,12 @@ export function RealisationsExplorer() {
     };
   }, [open, close, step]);
 
-  const current = open !== null ? items[open] : null;
+  const goTo = (id: string) => document.getElementById(id)?.scrollIntoView({ behavior: "smooth", block: "start" });
+  const current = open ? categories[open.cat].items[open.i] : null;
 
   return (
     <>
-      {/* Explorer par pièce */}
+      {/* Explorer par pièce : tuiles qui mènent à chaque section */}
       <section className="bg-bg py-24">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <div className="mb-12 text-center">
@@ -84,12 +123,12 @@ export function RealisationsExplorer() {
               <li key={c.name}>
                 <button
                   type="button"
-                  onClick={() => choose(c.name, true)}
+                  onClick={() => goTo(c.id)}
                   className="group relative block aspect-[4/3] w-full overflow-hidden rounded-3xl text-left shadow-lg shadow-accent/15 ring-1 ring-accent/10"
                 >
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
-                    src={asset(c.cover!)}
+                    src={asset(c.cover)}
                     alt=""
                     loading="lazy"
                     decoding="async"
@@ -109,76 +148,38 @@ export function RealisationsExplorer() {
         </div>
       </section>
 
-      {/* Galerie */}
-      <section id="galerie" className="scroll-mt-20 bg-bg-soft py-24">
-        <div className="mx-auto max-w-6xl px-4 sm:px-6">
-          <div className="mb-10 text-center">
-            <h2 className="font-serif text-3xl font-bold text-ink sm:text-5xl">
-              Tous nos <span className="text-accent">chantiers</span>
-            </h2>
-            <span aria-hidden className="mx-auto mt-4 block h-1 w-16 rounded-full bg-cta" />
-          </div>
-
-          <div className="mb-10 flex flex-wrap justify-center gap-2">
-            {(["Tout", ...categories.map((c) => c.name)] as Filter[]).map((c) => (
-              <button
-                key={c}
-                type="button"
-                onClick={() => choose(c)}
-                aria-pressed={filter === c}
-                className={`rounded-full px-5 py-2 text-sm font-semibold transition-all ${
-                  filter === c
-                    ? "bg-accent text-white shadow-md shadow-accent/30"
-                    : "bg-white text-ink ring-1 ring-accent/25 hover:bg-sage-soft"
-                }`}
+      {/* Une section par pièce : bande de photos défilante */}
+      {categories.map((c, idx) => (
+        <section
+          key={c.id}
+          id={c.id}
+          className={`scroll-mt-20 py-16 sm:py-20 ${idx % 2 === 0 ? "bg-sage-soft" : "bg-bg-soft"}`}
+        >
+          <div className="mx-auto max-w-6xl px-4 sm:px-6">
+            <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
+              <div>
+                <span className="inline-block rounded-full bg-cta px-3 py-1 text-xs font-bold uppercase tracking-wide text-ink">
+                  {c.count} photo{c.count > 1 ? "s" : ""}
+                </span>
+                <h2 className="mt-3 font-serif text-3xl font-bold text-ink sm:text-4xl">
+                  {c.name} : <span className="text-accent">nos chantiers</span>
+                </h2>
+                <span aria-hidden className="mt-3 block h-1 w-14 rounded-full bg-cta" />
+              </div>
+              <Link
+                href={pageFor(c.name)}
+                className="rounded-full bg-accent px-5 py-2.5 text-sm font-bold text-white shadow-md shadow-accent/30 transition-transform hover:scale-105"
               >
-                {c}
-              </button>
-            ))}
-          </div>
-
-          <ul className="columns-2 gap-3 sm:gap-4 lg:columns-3">
-            {items.slice(0, visible).map((img, i) => (
-              <li key={img.src} className="mb-3 break-inside-avoid sm:mb-4">
-                <button
-                  type="button"
-                  onClick={() => setOpen(i)}
-                  className="group relative block w-full overflow-hidden rounded-2xl shadow-md ring-1 ring-accent/10"
-                  aria-label={`Agrandir : ${img.alt}`}
-                >
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
-                    src={asset(img.src)}
-                    alt={img.alt}
-                    loading="lazy"
-                    decoding="async"
-                    className="block h-auto w-full transition-transform duration-500 group-hover:scale-105"
-                  />
-                  <span className="absolute left-3 top-3 rounded-full bg-white/95 px-3 py-1 text-xs font-bold text-ink shadow">
-                    {img.category}
-                  </span>
-                  <span aria-hidden className="absolute inset-0 bg-accent/0 transition-colors group-hover:bg-accent/15" />
-                </button>
-              </li>
-            ))}
-          </ul>
-
-          {visible < items.length && (
-            <div className="mt-10 text-center">
-              <button
-                type="button"
-                onClick={() => setVisible((v) => v + PAGE_SIZE)}
-                className="rounded-full bg-cta px-8 py-3.5 text-sm font-bold text-ink shadow-md transition-transform hover:scale-105"
-              >
-                Voir plus de réalisations
-              </button>
+                Voir la prestation →
+              </Link>
             </div>
-          )}
-        </div>
-      </section>
+            <Strip cat={c} onOpen={(i) => setOpen({ cat: idx, i })} />
+          </div>
+        </section>
+      ))}
 
       {/* Lightbox */}
-      {current && (
+      {current && open && (
         <div
           role="dialog"
           aria-modal="true"
@@ -194,26 +195,22 @@ export function RealisationsExplorer() {
           >
             ×
           </button>
-          {items.length > 1 && (
-            <>
-              <button
-                type="button"
-                aria-label="Photo précédente"
-                onClick={(e) => { e.stopPropagation(); step(-1); }}
-                className="absolute left-3 top-1/2 flex h-12 w-12 -translate-y-1/2 items-center justify-center rounded-full bg-accent text-2xl text-white shadow-lg"
-              >
-                ‹
-              </button>
-              <button
-                type="button"
-                aria-label="Photo suivante"
-                onClick={(e) => { e.stopPropagation(); step(1); }}
-                className="absolute right-3 top-1/2 flex h-12 w-12 -translate-y-1/2 items-center justify-center rounded-full bg-accent text-2xl text-white shadow-lg"
-              >
-                ›
-              </button>
-            </>
-          )}
+          <button
+            type="button"
+            aria-label="Photo précédente"
+            onClick={(e) => { e.stopPropagation(); step(-1); }}
+            className="absolute left-3 top-1/2 flex h-12 w-12 -translate-y-1/2 items-center justify-center rounded-full bg-accent text-2xl text-white shadow-lg"
+          >
+            ‹
+          </button>
+          <button
+            type="button"
+            aria-label="Photo suivante"
+            onClick={(e) => { e.stopPropagation(); step(1); }}
+            className="absolute right-3 top-1/2 flex h-12 w-12 -translate-y-1/2 items-center justify-center rounded-full bg-accent text-2xl text-white shadow-lg"
+          >
+            ›
+          </button>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src={asset(current.src)}
@@ -223,10 +220,7 @@ export function RealisationsExplorer() {
           />
           <div className="mt-4 flex flex-wrap items-center justify-center gap-3" onClick={(e) => e.stopPropagation()}>
             <span className="rounded-full bg-white px-4 py-1.5 text-sm font-bold text-ink">{current.category}</span>
-            <Link
-              href={pageFor(current.category)}
-              className="rounded-full bg-cta px-5 py-2 text-sm font-bold text-ink"
-            >
+            <Link href={pageFor(current.category)} className="rounded-full bg-cta px-5 py-2 text-sm font-bold text-ink">
               Découvrir la prestation
             </Link>
           </div>

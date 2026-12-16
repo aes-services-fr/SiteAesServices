@@ -60,6 +60,33 @@ export default function RealisationsPage() {
 
         <RealisationsExplorer />
         <BeforeAfter />
+
+        <section className="bg-gradient-to-br from-accent via-[#406a37] to-[#2f4d29] py-20 text-center text-white">
+          <div className="mx-auto max-w-3xl px-4 sm:px-6">
+            <h2 className="font-serif text-3xl font-bold sm:text-5xl">
+              Un projet <span className="text-cta">en tête ?</span>
+            </h2>
+            <span aria-hidden className="mx-auto mt-4 block h-1 w-16 rounded-full bg-cta" />
+            <p className="mx-auto mt-5 max-w-xl text-lg text-white/90">
+              Recevez votre devis gratuit, sans engagement, pour votre prochain chantier de peinture.
+            </p>
+            <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
+              <BookingButton source="realisations_cta" action="form" variant="primary" withArrow>
+                Demander mon devis gratuit
+              </BookingButton>
+              <BookingButton
+                source="realisations_cta"
+                action="phone"
+                variant="ghost"
+                withIcon
+                className="!text-white !ring-white/40 hover:!bg-white/10"
+              >
+                Appeler le {site.phoneDisplay}
+              </BookingButton>
+            </div>
+          </div>
+        </section>
+
         <Contact />
       </main>
       <Footer />
