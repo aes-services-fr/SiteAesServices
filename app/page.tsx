@@ -2,7 +2,6 @@ import { Header } from "./components/Header";
 import { Hero } from "./components/Hero";
 import { TrustStrip } from "./components/TrustStrip";
 import { Services } from "./components/Services";
-import { Decoration } from "./components/Decoration";
 import { Gallery } from "./components/Gallery";
 import { BeforeAfter } from "./components/BeforeAfter";
 import { Method } from "./components/Method";
@@ -30,13 +29,12 @@ export default function Home() {
         <TrustStrip />
         <Reveal><Services /></Reveal>
         <Reveal><Reviews /></Reveal>
-        <Reveal><Method /></Reveal>
-        <Reveal><Decoration /></Reveal>
-        <Reveal><Gallery /></Reveal>
         <Reveal><BeforeAfter /></Reveal>
-        <Reveal><About /></Reveal>
-        <Reveal><ChantierVideos /></Reveal>
+        <Reveal><Method /></Reveal>
+        <Reveal><Gallery /></Reveal>
         <Reveal><ServiceArea /></Reveal>
+        <Reveal><ChantierVideos /></Reveal>
+        <Reveal><About /></Reveal>
         <Reveal><Faq /></Reveal>
         <Reveal><FirstVisit /></Reveal>
         <Reveal><Contact /></Reveal>

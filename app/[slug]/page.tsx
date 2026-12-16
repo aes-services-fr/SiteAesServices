@@ -12,6 +12,7 @@ import { BookingButton } from "../components/BookingButton";
 import { WhatsAppButton } from "../components/WhatsAppButton";
 import { MobileStickyCta } from "../components/MobileStickyCta";
 import { GoogleRating } from "../components/GoogleRating";
+import { Decoration } from "../components/Decoration";
 import { CheckIcon, StarIcon } from "../components/icons";
 
 // Pages statiques : seules les adresses listées existent, le reste renvoie 404.
@@ -194,7 +195,11 @@ export default async function LocalPageRoute({
           </div>
         </section>
 
+        {/* Projet déco complet : conseil, planche visuelle, chantier + photos (remplace le déroulé) */}
+        {page.serviceId === "decoration-couleur" && <Decoration />}
+
         {/* Déroulé */}
+        {page.serviceId !== "decoration-couleur" && (
         <section className="bg-bg-soft py-16">
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
             <h2 className="font-serif text-2xl font-bold text-ink sm:text-3xl">
@@ -213,6 +218,7 @@ export default async function LocalPageRoute({
             </ol>
           </div>
         </section>
+        )}
 
         {/* Chantiers réels */}
         {photos.length > 0 && (
