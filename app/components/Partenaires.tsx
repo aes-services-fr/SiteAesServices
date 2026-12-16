@@ -1,7 +1,10 @@
+import { asset } from "../lib/asset";
+
 // Fournisseurs partenaires : pastilles avec logo (ou nom de marque en attendant le fichier logo).
 type Partenaire = {
   nom: string;
-  logo?: string; // ex. "/images/partenaires/zolpan.png" : s'affiche à la place du nom stylisé
+  logo?: string; // s'affiche à la place du nom stylisé
+  sombre?: boolean; // logo clair : fond foncé derrière
   repere: string;
   texte: string;
   points: string[];
@@ -10,6 +13,7 @@ type Partenaire = {
 const partenaires: Partenaire[] = [
   {
     nom: "Zolpan",
+    logo: "/images/partenaires/zolpan.svg",
     repere: "Marque française · depuis 1959",
     texte:
       "Fabricant et distributeur français de peintures professionnelles, filiale du groupe Cromology. Une gamme complète pour l'intérieur comme pour les façades, reconnue pour sa qualité et son savoir-faire couleurs.",
@@ -17,6 +21,8 @@ const partenaires: Partenaire[] = [
   },
   {
     nom: "Unikalo",
+    logo: "/images/partenaires/unikalo.png",
+    sombre: true,
     repere: "Indépendant · depuis 1936",
     texte:
       "Entreprise familiale née en Gironde, spécialisée dans la peinture bâtiment et engagée pour des produits plus respectueux de l'environnement, avec un large choix de teintes et son réseau de magasins Nuances Unikalo.",
@@ -42,10 +48,10 @@ export function Partenaires() {
               className="flex flex-col rounded-[2rem] bg-gradient-to-br from-sage-soft to-white p-7 shadow-lg shadow-accent/10 ring-1 ring-accent/15"
             >
               <div className="flex items-center gap-4">
-                <span className="flex h-20 min-w-[9rem] items-center justify-center rounded-2xl bg-white px-5 shadow-md ring-2 ring-cta">
+                <span className={`flex h-20 min-w-[11rem] items-center justify-center rounded-2xl px-6 shadow-md ring-2 ring-cta ${p.sombre ? "bg-[#2b2d2a]" : "bg-white"}`}>
                   {p.logo ? (
                     // eslint-disable-next-line @next/next/no-img-element
-                    <img src={p.logo} alt={p.nom} className="max-h-12 w-auto" />
+                    <img src={asset(p.logo)} alt={p.nom} className="max-h-10 w-auto max-w-[9.5rem]" />
                   ) : (
                     <span className="font-serif text-2xl font-bold uppercase tracking-wide text-accent">{p.nom}</span>
                   )}
