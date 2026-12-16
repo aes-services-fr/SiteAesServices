@@ -161,6 +161,7 @@ export const site = {
     "Bourges",
     "La Chapelle-Saint-Ursin",
     "Saint-Doulchard",
+    "Asnières-lès-Bourges",
     "Saint-Germain-du-Puy",
     "Trouy",
     "Marmagne",
@@ -262,6 +263,7 @@ export type ChantierVideo = {
   src: string; // mp4 optimisé web, sans audio (lecture muette en boucle)
   poster: string; // image d'aperçu affichée avant lecture
   label: string; // libellé court affiché sur la vidéo
+  city: string; // commune du chantier, affichée sous le libellé
   alt: string;
 };
 
@@ -270,60 +272,70 @@ export type ChantierVideo = {
 export const chantierVideos: ChantierVideo[] = [
   {
     src: "/videos/ratissage.mp4",
+    city: "La Chapelle-Saint-Ursin",
     poster: "/videos/ratissage.jpg",
     label: "Ratissage",
     alt: "Sébastien réalise une passe de ratissage à l'enduit sur un mur, peintre à Bourges",
   },
   {
     src: "/videos/poncage.mp4",
+    city: "Bourges",
     poster: "/videos/poncage.jpg",
     label: "Ponçage",
     alt: "Ponçage d'un mur enduit avant mise en peinture, travaux de peinture à Bourges",
   },
   {
     src: "/videos/jointage.mp4",
+    city: "Marmagne",
     poster: "/videos/jointage.jpg",
     label: "Bandes & jointage",
     alt: "Pose de bandes et jointage sur cloison placo, peintre à Bourges",
   },
   {
     src: "/videos/mise-en-couleur.mp4",
+    city: "Saint-Doulchard",
     poster: "/videos/mise-en-couleur.jpg",
     label: "Mise en couleur",
     alt: "Mise en peinture et application de couleur sur un mur, peintre à Bourges",
   },
   {
     src: "/videos/ratissage-piece.mp4",
+    city: "Mehun-sur-Yèvre",
     poster: "/videos/ratissage-piece.jpg",
     label: "Ratissage d'une pièce",
     alt: "Ratissage complet d'un mur à l'enduit dans une pièce, travaux de peinture à Bourges",
   },
   {
     src: "/videos/enduit-reprises.mp4",
+    city: "Asnières-lès-Bourges",
     poster: "/videos/enduit-reprises.jpg",
     label: "Enduit & reprises",
     alt: "Préparation de l'enduit et reprises sur les murs avant peinture, peintre à Bourges",
   },
   {
     src: "/videos/peinture-combles.mp4",
+    city: "Bourges",
     poster: "/videos/peinture-combles.jpg",
     label: "Peinture des combles",
     alt: "Peinture d'un mur et d'un rampant de combles en vert, travaux de peinture à Bourges",
   },
   {
     src: "/videos/peinture-porte.mp4",
+    city: "La Chapelle-Saint-Ursin",
     poster: "/videos/peinture-porte.jpg",
     label: "Finition au laser",
     alt: "Finitions au pinceau : délimitation de la peinture du mur le long d'une porte vert olive, peintre à Bourges",
   },
   {
     src: "/videos/pose-sol.mp4",
+    city: "Saint-Doulchard",
     poster: "/videos/pose-sol.jpg",
     label: "Pose de sol",
     alt: "Pose d'un sol dans une pièce après les travaux de peinture, Bourges",
   },
   {
     src: "/videos/pose-sol-couloir.mp4",
+    city: "Marmagne",
     poster: "/videos/pose-sol-couloir.jpg",
     label: "Pose de sol (couloir)",
     alt: "Pose d'un sol dans un couloir, chantier de rénovation à Bourges",
