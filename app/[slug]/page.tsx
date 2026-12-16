@@ -19,6 +19,8 @@ import { PhotoGallery } from "../components/PhotoGallery";
 import { Faq } from "../components/Faq";
 import { BeforeAfterSlider } from "../components/BeforeAfterSlider";
 import { photosForPage } from "../lib/service-photos";
+import { variantsByService, variantPhotos } from "../lib/service-variants";
+import { ServiceVariants } from "../components/ServiceVariants";
 
 // Pages statiques : seules les adresses listées existent, le reste renvoie 404.
 export const dynamicParams = false;
@@ -61,6 +63,12 @@ export default async function LocalPageRoute({
 
   const service = services.find((s) => s.id === page.serviceId);
   const photos = photosForPage(page, 12);
+  const variants = (variantsByService[page.serviceId] ?? []).map((v) => ({
+    icon: v.icon,
+    title: v.title,
+    text: v.text,
+    photos: variantPhotos(v).map((p) => ({ src: p.src, alt: p.alt })),
+  }));
   const cover = page.heroPhoto ?? photos[0];
   const second = photos[1];
   const transformations = page.beforeAfter
@@ -171,8 +179,33 @@ export default async function LocalPageRoute({
           </div>
         </section>
 
+        {/* Avantages */}
+        <section className="bg-bg pt-10 sm:pt-14">
+          <ul className="mx-auto grid max-w-6xl gap-4 px-4 sm:grid-cols-2 sm:px-6 lg:grid-cols-4">
+            {[
+              { emoji: "👤", title: "Un seul intervenant", text: "Le même peintre du devis à la finition." },
+              { emoji: "🧹", title: "Chantier propre", text: "Sols et mobilier protégés, nettoyage en fin de chantier." },
+              { emoji: "⚡", title: "Devis sous 24 h", text: "Clair, détaillé, gratuit et sans engagement." },
+              { emoji: "🛡️", title: "Assuré RC Pro", text: "Vous êtes couvert pendant toute l'intervention." },
+            ].map((a) => (
+              <li
+                key={a.title}
+                className="flex items-start gap-4 rounded-3xl bg-white p-5 shadow-lg shadow-accent/10 ring-1 ring-accent/10"
+              >
+                <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-sage-soft text-2xl">
+                  {a.emoji}
+                </span>
+                <span>
+                  <span className="block font-serif text-base font-bold text-accent">{a.title}</span>
+                  <span className="mt-1 block text-sm leading-snug text-ink-soft">{a.text}</span>
+                </span>
+              </li>
+            ))}
+          </ul>
+        </section>
+
         {/* Présentation */}
-        <section className="bg-bg py-16 sm:py-20">
+        <section className="bg-bg pb-16 pt-12 sm:pb-20 sm:pt-16">
           <div className="mx-auto grid max-w-6xl gap-10 px-4 sm:px-6 lg:grid-cols-[1.4fr_1fr]">
             <div>
               <h2 className="font-serif text-3xl font-bold text-ink sm:text-4xl">
@@ -219,6 +252,24 @@ export default async function LocalPageRoute({
             </ul>
           </div>
         </section>
+
+        {/* Variantes : pastilles cliquables avec photos */}
+        {variants.length > 0 && (
+          <section className="bg-sage-soft py-16 sm:py-20">
+            <div className="mx-auto max-w-5xl px-4 sm:px-6">
+              <h2 className="text-center font-serif text-3xl font-bold text-ink sm:text-4xl">
+                Choisissez <span className="text-accent">votre cas</span>
+              </h2>
+              <span aria-hidden className="mx-auto mt-4 block h-1 w-16 rounded-full bg-cta" />
+              <p className="mx-auto mt-4 max-w-xl text-center text-ink-soft">
+                Touchez une pastille pour voir le détail et des photos de chantiers.
+              </p>
+              <div className="mt-8">
+                <ServiceVariants variants={variants} source={`local_${page.slug}`} />
+              </div>
+            </div>
+          </section>
+        )}
 
         {/* Projet déco complet : conseil, planche visuelle, chantier + photos (remplace le déroulé) */}
         {page.serviceId === "decoration-couleur" && <Decoration />}
