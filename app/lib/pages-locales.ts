@@ -62,7 +62,7 @@ export const localPages: LocalPage[] = [
       caption: "Ratissage d'un mur à Bourges",
     },
     photos: ["IMG_2068", "IMG_7587", "IMG_7775", "52438BFC", "A2439E8A", "18729B2F"],
-    beforeAfter: ["041D4FBB", "818087FC", "5EAED12A"],
+    beforeAfter: ["041D4FBB", "818087FC", "5EAED12A", "AF7DE31D"],
     reviewAuthors: ["Laure", "Lilou", "Frédérique"],
     faqs: [
       {
@@ -106,13 +106,17 @@ export const localPages: LocalPage[] = [
         text: "Sous-couche adaptée au support pour une accroche et une teinte régulières.",
       },
       {
+        title: "Révision d'enduit",
+        text: "Légère retouche après l'impression, pour soigner la qualité finale jusque dans les détails.",
+      },
+      {
         title: "Deux couches de finition",
         text: "Application soignée dans la teinte et la finition de votre choix, puis nettoyage du chantier.",
       },
     ],
     price: "À partir de 25 €/m²",
     photos: ["escalier-chene-terracotta-vert", "escalier-porte-verte-placard", "r14.jpg", "r27.jpg", "r50.jpg", "r51.jpg", "r54.jpg", "r40.jpg"],
-    beforeAfter: ["r37.jpg", "r40.jpg", "r29.jpg"],
+    beforeAfter: ["r37.jpg", "r40.jpg", "r29.jpg", "r41.jpg"],
     reviewAuthors: ["Emma", "Alice", "Caroline"],
     faqs: [
       {
