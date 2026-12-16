@@ -70,7 +70,7 @@ export default async function LocalPageRoute({
     photos: variantPhotos(v).map((p) => ({ src: p.src, alt: p.alt })),
   }));
   const cover = page.heroPhoto ?? photos[0];
-  const second = photos[1];
+  const second = page.heroPhoto2 ?? photos[1];
   const transformations = page.beforeAfter
     .map((k) => beforeAfter.find((b) => b.after.includes(k)))
     .filter((b): b is NonNullable<typeof b> => Boolean(b));
@@ -305,7 +305,7 @@ export default async function LocalPageRoute({
                 Nos <span className="text-accent">chantiers</span>
               </h2>
               <span aria-hidden className="mx-auto mt-4 block h-1 w-16 rounded-full bg-cta" />
-              <p className="mx-auto mt-4 max-w-xl text-center text-ink-soft">Cliquez sur une photo pour l&apos;agrandir.</p>
+              <p className="mx-auto mt-4 max-w-xl text-center text-ink-soft">Faites glisser les photos sur le côté, cliquez pour agrandir.</p>
               <div className="mt-10">
                 <PhotoGallery photos={photos.map((p) => ({ src: p.src, alt: p.alt }))} />
               </div>
