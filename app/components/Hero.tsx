@@ -33,9 +33,9 @@ export function Hero() {
       <div className="absolute inset-0 -z-20">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src={asset("/images/hero-escalier-large.jpg")}
+          src={asset("/images/hero-porte-escalier.jpg")}
           alt="Cage d'escalier repeinte par AES SERVICES à Bourges : mur terracotta, porte vert olive, sol neuf"
-          className="h-full w-full object-cover object-center"
+          className="h-full w-full object-cover object-[50%_45%]"
           fetchPriority="high"
         />
       </div>

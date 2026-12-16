@@ -57,7 +57,7 @@ export function BeforeAfterSlider({
       aria-valuemin={0}
       aria-valuemax={100}
       tabIndex={0}
-      className="relative aspect-[4/3] w-full cursor-ew-resize touch-none select-none overflow-hidden rounded-2xl shadow-md ring-1 ring-black/5"
+      className="relative aspect-[4/3] w-full cursor-ew-resize touch-none select-none overflow-hidden rounded-[0.9rem]"
       onPointerDown={(e) => {
         dragging.current = true;
         e.currentTarget.setPointerCapture(e.pointerId);
@@ -105,9 +105,9 @@ export function BeforeAfterSlider({
         className="pointer-events-none absolute inset-y-0"
         style={{ left: `${pos}%` }}
       >
-        <div className="absolute inset-y-0 -ml-[1.5px] w-[3px] bg-white shadow-[0_0_6px_rgba(0,0,0,0.4)]" />
-        <div className="absolute top-1/2 -ml-5 -mt-5 flex h-10 w-10 items-center justify-center rounded-full bg-white text-ink shadow-lg ring-1 ring-line">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+        <div className="absolute inset-y-0 -ml-[1.5px] w-[3px] bg-cta shadow-[0_0_6px_rgba(0,0,0,0.35)]" />
+        <div className="absolute top-1/2 -ml-5 -mt-5 flex h-10 w-10 items-center justify-center rounded-full bg-cta text-ink shadow-lg ring-2 ring-white">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round">
             <path d="M9 7l-5 5 5 5M15 7l5 5-5 5" />
           </svg>
         </div>

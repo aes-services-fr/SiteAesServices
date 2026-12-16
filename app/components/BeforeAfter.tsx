@@ -38,7 +38,7 @@ export function BeforeAfter() {
               key={pair.title}
               className="min-w-0 flex-[0_0_92%] sm:flex-[0_0_80%] lg:flex-[0_0_62%]"
             >
-              <div className="rounded-[2rem] bg-gradient-to-br from-sage via-accent-soft to-sage p-2 shadow-xl shadow-accent/15 ring-1 ring-accent/20 sm:p-3">
+              <div className="rounded-[1.1rem] bg-cta p-[3px] shadow-xl shadow-black/10">
               <BeforeAfterSlider
                 before={pair.before}
                 after={pair.after}

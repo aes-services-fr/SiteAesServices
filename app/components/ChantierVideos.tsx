@@ -49,7 +49,7 @@ function VideoRow({ clips }: { clips: Clip[] }) {
           {clips.map((v, i) => (
             <figure
               key={v.src}
-              className="group relative aspect-[9/16] min-w-0 flex-[0_0_62%] overflow-hidden rounded-2xl bg-ink shadow-sm sm:flex-[0_0_32%] lg:flex-[0_0_23%]"
+              className="group relative aspect-[9/16] min-w-0 flex-[0_0_62%] overflow-hidden rounded-2xl border-[3px] border-cta bg-ink shadow-xl shadow-accent/20 sm:flex-[0_0_32%] lg:flex-[0_0_23%]"
             >
               <video
                 ref={(el) => {
@@ -67,20 +67,20 @@ function VideoRow({ clips }: { clips: Clip[] }) {
               </video>
               <div
                 aria-hidden
-                className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-ink/75 to-transparent p-4"
+                className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-ink/90 via-ink/50 to-transparent px-4 pb-4 pt-14 text-center"
               >
-                <span className="text-sm font-semibold text-bg">{v.label}</span>
+                <span className="inline-block rounded-full bg-cta px-4 py-1.5 font-serif text-base font-bold text-ink shadow-md">{v.label}</span>
               </div>
             </figure>
           ))}
         </div>
       </div>
-      <div className="mt-3 flex justify-end gap-2">
+      <div className="mt-5 flex justify-center gap-3">
         <button
           type="button"
           onClick={scrollPrev}
           aria-label="Vidéo précédente"
-          className="flex h-9 w-9 items-center justify-center rounded-full bg-white text-ink ring-1 ring-line hover:bg-bg"
+          className="flex h-12 w-12 items-center justify-center rounded-full bg-accent text-xl font-bold text-white shadow-md ring-2 ring-sage transition-transform hover:scale-105"
         >
           ‹
         </button>
@@ -88,7 +88,7 @@ function VideoRow({ clips }: { clips: Clip[] }) {
           type="button"
           onClick={scrollNext}
           aria-label="Vidéo suivante"
-          className="flex h-9 w-9 items-center justify-center rounded-full bg-white text-ink ring-1 ring-line hover:bg-bg"
+          className="flex h-12 w-12 items-center justify-center rounded-full bg-accent text-xl font-bold text-white shadow-md ring-2 ring-sage transition-transform hover:scale-105"
         >
           ›
         </button>
@@ -103,18 +103,12 @@ export function ChantierVideos() {
   const rows = [chantierVideos.slice(0, half), chantierVideos.slice(half)];
 
   return (
-    <section id="en-chantier" className="mx-auto max-w-6xl px-4 py-20 sm:px-6">
-      <div className="mb-8 max-w-2xl">
-        <p className="text-sm font-semibold uppercase tracking-wide text-accent">
-          En chantier
-        </p>
-        <h2 className="mt-2 font-serif text-3xl font-bold text-ink sm:text-4xl">
-          AES SERVICES à l&apos;œuvre
+    <section id="en-chantier" className="mx-auto max-w-6xl px-4 py-24 sm:px-6">
+      <div className="mb-12 text-center">
+        <h2 className="font-serif text-3xl font-bold text-ink sm:text-5xl">
+          AES SERVICES <span className="text-accent">à l&apos;œuvre</span>
         </h2>
-        <p className="mt-3 text-ink-soft">
-          Quelques instants pris sur nos chantiers : ratissage, enduit, ponçage,
-          jointage, peinture et pose de sol. Le savoir-faire, en mouvement.
-        </p>
+        <span aria-hidden className="mx-auto mt-4 block h-1 w-16 rounded-full bg-cta" />
       </div>
 
       <div className="space-y-6">
@@ -122,7 +116,7 @@ export function ChantierVideos() {
           <VideoRow key={i} clips={clips} />
         ))}
       </div>
-      <p className="mt-4 text-xs text-ink-soft">Glissez pour voir les autres vidéos.</p>
+      
     </section>
   );
 }
