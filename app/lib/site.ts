@@ -313,7 +313,7 @@ export const chantierVideos: ChantierVideo[] = [
   {
     src: "/videos/peinture-porte.mp4",
     poster: "/videos/peinture-porte.jpg",
-    label: "Finitions au pinceau",
+    label: "Finition au laser",
     alt: "Finitions au pinceau : délimitation de la peinture du mur le long d'une porte vert olive, peintre à Bourges",
   },
   {
