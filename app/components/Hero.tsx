@@ -27,42 +27,29 @@ export function Hero() {
   };
 
   return (
-    <section id="top" className="relative isolate overflow-hidden bg-[#a8503a] text-bg">
-      {/* Signature photo */}
-      {/* Escalier : plein écran sur mobile/tablette, panneau de droite sur grand écran */}
-      <div className="absolute inset-x-0 top-0 -z-20 md:bottom-0">
+    <section id="top" className="relative isolate overflow-hidden bg-[#993a22] text-bg">
+      {/* Bannière panoramique : photo entière (logo sur le mur + peintre de dos), centrée,
+          qui se fond en bas dans la couleur du mur ; le texte est placé dessous. */}
+      <div className="relative">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src={asset("/images/hero-mur-terracotta.jpg")}
+          src={asset("/images/hero-bandeau.jpg")}
           alt="Peintre AES SERVICES de dos devant un mur terracotta portant le logo AES SERVICES"
-          className="block h-auto w-full [mask-image:linear-gradient(180deg,#000_82%,transparent)] md:h-full md:object-cover md:object-top md:[mask-image:none]"
+          className="mx-auto block h-auto min-h-[150px] w-full max-w-[1920px] object-cover object-center"
           fetchPriority="high"
         />
+        <div
+          aria-hidden
+          className="absolute inset-x-0 bottom-0 h-1/3"
+          style={{ background: "linear-gradient(180deg, transparent, #993a22)" }}
+        />
       </div>
-      {/* Portrait de Sébastien (retiré de la bannière à sa demande, 16/12/2026).
-          Pour le remettre : panneau de gauche, grand écran uniquement :
-          <div className="absolute inset-y-0 left-0 -z-[15] hidden w-[40%] xl:block"><img src="/images/hero-portrait-flou.jpg"
-          className="h-full w-full object-cover object-[50%_18%] [mask-image:linear-gradient(270deg,transparent,#000_45%)]" /></div>
-          (+ photo d'escalier en xl:w-[48%] avec mask-image 90deg, voile central, texte aligné à gauche avec xl:pl-[29%] xl:pr-[27%]). */}
-      {/* Scrim: mobile/tablette = lisibilité du texte sur la photo ; grand écran = voile au centre sous le texte */}
-      <div
-        aria-hidden
-        className="absolute inset-0 -z-10 hidden bg-ink/50 md:block"
-      />
-      <div
-        aria-hidden
-        className="absolute inset-0 -z-10 md:hidden"
-        style={{
-          background:
-            "linear-gradient(180deg, transparent 0%, transparent 34%, color-mix(in srgb, var(--color-ink) 62%, transparent) 58%, color-mix(in srgb, var(--color-ink) 82%, transparent) 100%)",
-        }}
-      />
 
       <motion.div
         variants={container}
         initial={reduce ? false : "hidden"}
         animate={reduce ? false : "show"}
-        className="mx-auto flex max-w-4xl flex-col items-center gap-7 px-4 pb-16 pt-[calc(38vw+1rem)] md:pb-32 md:pt-32 lg:pb-40 lg:pt-40 text-center [text-shadow:0_1px_14px_rgba(0,0,0,0.5)] sm:px-6"
+        className="mx-auto flex max-w-4xl flex-col items-center gap-7 px-4 pb-14 pt-4 md:pb-20 md:pt-6 text-center [text-shadow:0_1px_14px_rgba(0,0,0,0.5)] sm:px-6"
       >
         {site.google.hasReviews && (
           <motion.div
