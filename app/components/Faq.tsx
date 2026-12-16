@@ -11,21 +11,27 @@ const norm = (s: string) =>
 
 // Accordéon avec recherche. Toutes les réponses restent dans le DOM (SEO, JSON-LD FAQPage) ;
 // l'ouverture/fermeture est une simple transition CSS.
-export function Faq() {
+export function Faq({
+  items: source = faqs,
+  embedded = false,
+}: {
+  items?: { q: string; a: string }[];
+  embedded?: boolean;
+} = {}) {
   const [open, setOpen] = useState<number | null>(0);
   const [query, setQuery] = useState("");
 
   const items = useMemo(() => {
     const q = norm(query.trim());
-    return faqs.map((f, i) => ({ ...f, i, hidden: q !== "" && !norm(f.q + " " + f.a).includes(q) }));
-  }, [query]);
+    return source.map((f, i) => ({ ...f, i, hidden: q !== "" && !norm(f.q + " " + f.a).includes(q) }));
+  }, [query, source]);
   const shown = items.filter((x) => !x.hidden).length;
 
   return (
-    <section id="faq" className="bg-bg-soft py-20">
+    <section id={embedded ? undefined : "faq"} className={embedded ? "py-2" : "bg-bg-soft py-20"}>
       <div className="mx-auto max-w-3xl px-4 sm:px-6">
         {/* Recherche */}
-        <div className="relative -mt-14 mb-10 rounded-full bg-white p-2 shadow-xl shadow-accent/20 ring-1 ring-accent/15">
+        <div className={`relative mb-10 rounded-full ${embedded ? "hidden" : "-mt-14"} bg-white p-2 shadow-xl shadow-accent/20 ring-1 ring-accent/15`}>
           <label htmlFor="faq-search" className="sr-only">
             Rechercher dans les questions
           </label>
@@ -94,6 +100,7 @@ export function Faq() {
         </div>
 
         {/* Autre question */}
+        {!embedded && (
         <div className="mt-12 rounded-3xl bg-gradient-to-br from-accent via-[#406a37] to-[#2f4d29] p-8 text-center text-white shadow-2xl shadow-accent/25">
           <p className="font-serif text-2xl font-bold sm:text-3xl">
             Une autre <span className="text-cta">question ?</span>
@@ -116,6 +123,7 @@ export function Faq() {
             </a>
           </div>
         </div>
+        )}
       </div>
     </section>
   );
