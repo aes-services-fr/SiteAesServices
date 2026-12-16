@@ -114,13 +114,13 @@ export function Hero() {
           variants={item}
           href="#a-propos"
           aria-label={`Découvrir ${site.artisanName || "votre peintre"}, à propos`}
-          className="mt-1 inline-flex items-center gap-2 rounded-full bg-white/10 py-1 pl-1 pr-3 text-xs font-medium text-bg/90 ring-1 ring-white/25 backdrop-blur-sm transition-colors hover:bg-white/20"
+          className="mt-1 inline-flex items-center gap-2 rounded-full bg-white/10 py-1 pl-1 pr-3 text-xs font-medium text-bg/90 ring-2 ring-cta backdrop-blur-sm transition-colors hover:bg-white/20"
         >
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src={asset("/images/portrait.jpg")}
             alt=""
-            className="h-7 w-7 rounded-full object-cover object-[50%_25%] ring-1 ring-white/60"
+            className="h-7 w-7 rounded-full object-cover object-[50%_25%] ring-2 ring-cta"
           />
           Sébastien, votre peintre
         </motion.a>
