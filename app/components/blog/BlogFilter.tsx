@@ -20,11 +20,19 @@ export function BlogFilter({
   const router = useRouter();
   const href = (id?: string) => (id ? `/blog/categorie/${id}/` : "/blog/");
 
+  const icons: Record<string, string> = {
+    "mise-en-peinture": "🎨",
+    "ratissage-poncage": "🧱",
+    "bandes-a-placo": "📐",
+    "projet-deco-complet": "✨",
+    "pose-de-sol": "🪵",
+    "facade-et-volets": "🏡",
+  };
   const chip = (isActive: boolean) =>
-    `inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-sm font-semibold transition-colors ${
+    `inline-flex items-center gap-2 rounded-full px-5 py-3 text-sm font-bold transition-all duration-300 ${
       isActive
-        ? "bg-accent text-white shadow-md shadow-accent/30"
-        : "bg-white text-ink ring-1 ring-accent/25 hover:bg-sage-soft"
+        ? "-translate-y-0.5 scale-105 bg-gradient-to-r from-accent to-[#5d8a4f] text-white shadow-xl shadow-accent/35 ring-2 ring-cta"
+        : "bg-white text-ink shadow-md shadow-accent/10 ring-1 ring-accent/20 hover:-translate-y-1 hover:bg-sage-soft hover:shadow-lg"
     }`;
 
   return (
@@ -51,8 +59,9 @@ export function BlogFilter({
       </div>
 
       {/* Grand écran : pastilles */}
-      <nav aria-label="Prestations" className="hidden flex-wrap justify-center gap-2 sm:flex">
+      <nav aria-label="Prestations" className="hidden flex-wrap justify-center gap-3 sm:flex">
         <Link href={href()} className={chip(!active)} aria-current={!active ? "page" : undefined}>
+          <span aria-hidden className="text-lg">📚</span>
           Toutes les prestations
         </Link>
         {categories.map((c) => (
@@ -62,8 +71,13 @@ export function BlogFilter({
             className={chip(active === c.id)}
             aria-current={active === c.id ? "page" : undefined}
           >
+            <span aria-hidden className="text-lg">{icons[c.id] ?? "🖌️"}</span>
             {c.label}
-            <span className={`text-xs ${active === c.id ? "text-bg/70" : "text-muted"}`}>
+            <span
+              className={`flex h-6 min-w-6 items-center justify-center rounded-full px-1.5 text-xs font-extrabold ${
+                active === c.id ? "bg-cta text-ink" : "bg-sage-soft text-accent"
+              }`}
+            >
               {c.count}
             </span>
           </Link>

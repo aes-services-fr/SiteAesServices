@@ -10,7 +10,7 @@ import { BookingButton } from "../BookingButton";
 import { WhatsAppButton } from "../WhatsAppButton";
 import { MobileStickyCta } from "../MobileStickyCta";
 import { BlogFilter } from "./BlogFilter";
-import { PostCard } from "./PostCard";
+import { PostCard, FeaturedPost } from "./PostCard";
 
 // Page de liste du blog : « tous les articles » ou une prestation en particulier.
 export function BlogList({
@@ -46,11 +46,20 @@ export function BlogList({
           <BlogFilter categories={items} total={all.length} active={active} />
 
           {posts.length > 0 ? (
-            <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-              {posts.map((p) => (
-                <PostCard key={p.slug} post={p} />
-              ))}
-            </div>
+            <>
+              <div className="mt-10">
+                <FeaturedPost post={posts[0]} />
+              </div>
+              {posts.length > 1 && (
+                <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3 lg:gap-8">
+                  {posts.slice(1).map((p, i) => (
+                    <div key={p.slug} className={i % 3 === 1 ? "lg:translate-y-8" : ""}>
+                      <PostCard post={p} />
+                    </div>
+                  ))}
+                </div>
+              )}
+            </>
           ) : (
             <div className="mt-8 rounded-2xl border border-line bg-white p-8 text-center">
               <p className="font-serif text-xl font-bold text-ink">
