@@ -172,7 +172,7 @@ export default async function LocalPageRoute({
                   </>
                 )}
                 <span className="absolute right-4 top-4 rounded-full bg-cta px-4 py-2 text-xs font-extrabold text-ink shadow-lg">
-                  📍 {site.address.city} et {site.radiusKm} km
+                  📍 Bourges et {site.radiusKm} km
                 </span>
               </div>
             )}
@@ -427,15 +427,18 @@ export default async function LocalPageRoute({
                   <li key={o.slug}>
                     <Link
                       href={`/${o.slug}/`}
-                      className="group relative block aspect-[4/3] overflow-hidden rounded-3xl bg-accent shadow-lg shadow-accent/15 ring-1 ring-accent/10"
+                      className="group relative block aspect-[4/3] overflow-hidden rounded-[2rem] bg-accent shadow-xl shadow-accent/20 ring-4 ring-white transition-all duration-300 hover:-translate-y-1 hover:ring-cta"
                     >
                       {c && (
                         // eslint-disable-next-line @next/next/no-img-element
                         <img src={asset(c.src)} alt="" loading="lazy" className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" />
                       )}
-                      <span aria-hidden className="absolute inset-0 bg-gradient-to-t from-[#1b3417]/90 via-[#1b3417]/30 to-transparent" />
-                      <span className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-3 p-5">
-                        <span className="font-serif text-xl font-bold text-white">{o.title}</span>
+                      <span aria-hidden className="absolute inset-0 bg-gradient-to-t from-[#1b3417]/80 via-transparent to-[#1b3417]/20" />
+                      <span className="absolute left-4 top-4 rounded-full bg-cta px-3.5 py-1.5 text-[11px] font-extrabold uppercase tracking-wide text-ink shadow-md">
+                        {o.price}
+                      </span>
+                      <span className="absolute inset-x-3 bottom-3 flex items-center justify-between gap-3 rounded-2xl bg-white/95 py-2.5 pl-4 pr-2.5 shadow-lg backdrop-blur-sm">
+                        <span className="font-serif text-base font-bold leading-tight text-accent sm:text-lg">{o.title}</span>
                         <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-cta font-bold text-ink transition-transform group-hover:translate-x-1">→</span>
                       </span>
                     </Link>

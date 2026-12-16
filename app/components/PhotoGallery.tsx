@@ -41,17 +41,22 @@ export function PhotoGallery({ photos }: { photos: Photo[] }) {
               type="button"
               onClick={() => setOpen(i)}
               aria-label={`Agrandir : ${p.alt}`}
-              className="group relative block w-full overflow-hidden rounded-3xl shadow-lg shadow-accent/15 ring-1 ring-accent/10"
+              className="group relative block w-full rounded-[1.7rem] bg-white p-1.5 shadow-lg shadow-accent/15 ring-1 ring-accent/15 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:ring-cta"
             >
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src={asset(p.src)}
-                alt={p.alt}
-                loading="lazy"
-                decoding="async"
-                className="block h-auto w-full transition-transform duration-700 group-hover:scale-105"
-              />
-              <span aria-hidden className="absolute inset-0 bg-accent/0 transition-colors group-hover:bg-accent/15" />
+              <span className="relative block overflow-hidden rounded-[1.3rem]">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={asset(p.src)}
+                  alt={p.alt}
+                  loading="lazy"
+                  decoding="async"
+                  className="block h-auto w-full transition-transform duration-700 group-hover:scale-105"
+                />
+                <span aria-hidden className="absolute inset-0 bg-gradient-to-t from-[#1b3417]/35 via-transparent to-transparent" />
+                <span aria-hidden className="absolute bottom-3 right-3 flex h-10 w-10 items-center justify-center rounded-full bg-cta text-ink shadow-lg ring-2 ring-white transition-transform duration-300 group-hover:scale-110">
+                  <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round"><circle cx="10.5" cy="10.5" r="6" /><path d="M15 15l5 5M10.5 8v5M8 10.5h5" /></svg>
+                </span>
+              </span>
             </button>
           </li>
         ))}
