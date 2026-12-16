@@ -70,6 +70,7 @@ function VideoRow({ clips }: { clips: Clip[] }) {
                 className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-ink/90 via-ink/50 to-transparent px-4 pb-4 pt-14 text-center"
               >
                 <span className="inline-block rounded-full bg-cta px-4 py-1.5 font-serif text-base font-bold text-ink shadow-md">{v.label}</span>
+                <span className="mt-1.5 block text-xs font-semibold text-white">📍 {v.city}</span>
               </div>
             </figure>
           ))}

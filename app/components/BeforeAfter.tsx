@@ -48,6 +48,7 @@ export function BeforeAfter() {
               </div>
               <figcaption className="mt-4 text-center font-serif text-base font-bold text-ink">
                 {pair.title}
+                <span className="mt-1 block font-sans text-sm font-semibold text-accent">📍 {pair.city}</span>
               </figcaption>
             </figure>
           ))}
