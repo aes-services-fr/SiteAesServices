@@ -42,9 +42,12 @@ export function Services() {
 
   return (
     <section id="prestations" className="mx-auto max-w-6xl px-4 py-20 sm:px-6">
-      <h2 className="mb-10 text-center font-serif text-3xl font-bold text-ink sm:text-4xl">
-        Découvrez nos prestations
-      </h2>
+      <div className="mb-12 text-center">
+        <h2 className="font-serif text-3xl font-bold text-ink sm:text-5xl">
+          Découvrez <span className="text-accent">nos prestations</span>
+        </h2>
+        <span aria-hidden className="mx-auto mt-4 block h-1 w-16 rounded-full bg-cta" />
+      </div>
 
       <ul className="flex flex-wrap justify-center gap-2.5 sm:gap-4">
         {services.filter((s) => s.id !== "peinture-exterieure").map((s, i) => {
@@ -97,8 +100,8 @@ export function Services() {
         })}
       </ul>
 
-      <div className="mt-10 flex flex-col items-start gap-3 rounded-2xl bg-ink p-6 text-bg sm:flex-row sm:items-center sm:justify-between sm:p-8">
-        <p className="font-serif text-xl font-semibold">
+      <div className="relative mt-12 flex flex-col items-center gap-4 overflow-hidden rounded-3xl bg-gradient-to-br from-accent via-[#406a37] to-[#2f4d29] p-6 text-center text-white shadow-xl shadow-accent/25 sm:flex-row sm:justify-between sm:p-8 sm:text-left">
+        <p className="font-serif text-xl font-bold sm:text-2xl">
           Un projet en tête ? Recevez votre devis gratuit.
         </p>
         <BookingButton source="services_top" action="form" variant="primary" withArrow>
