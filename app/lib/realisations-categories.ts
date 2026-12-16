@@ -11,5 +11,4 @@ export const categories: Cat[] = galleryCategories
     const items = gallery.filter((g) => g.category === c).reverse();
     return { name: c, id: `piece-${slug(c)}`, count: items.length, cover: items[0]?.src, items };
   })
-  .filter((c) => c.count > 0)
-  .sort((a, b) => b.count - a.count);
+  .filter((c) => c.count > 0);

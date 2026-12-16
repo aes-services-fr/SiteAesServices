@@ -21,15 +21,18 @@ export type Service = {
 
 // Gallery filters by room type.
 export type GalleryCategory =
-  | "Salon"
-  | "Cuisine"
-  | "Chambre"
-  | "Salle d'eau"
-  | "Entrée"
-  | "Cage d'escalier"
-  | "Combles"
   | "Couloir"
-  | "Extérieur";
+  | "Extérieur"
+  | "Salon"
+  | "Chambre"
+  | "Cage d'escalier"
+  | "Cuisine"
+  | "Entrée"
+  | "Locaux d'entreprise"
+  | "Garage"
+  | "Porte"
+  | "Bureau"
+  | "Salle d'eau";
 
 export type GalleryImage = {
   src: string;
@@ -231,16 +234,20 @@ export const services: Service[] = [
   },
 ];
 
+// Ordre d'affichage de la page Réalisations (Bureau et Salle d'eau en dernier).
 export const galleryCategories: GalleryCategory[] = [
-  "Salon",
-  "Cuisine",
-  "Chambre",
-  "Salle d'eau",
-  "Entrée",
-  "Cage d'escalier",
-  "Combles",
   "Couloir",
   "Extérieur",
+  "Salon",
+  "Chambre",
+  "Cage d'escalier",
+  "Cuisine",
+  "Entrée",
+  "Locaux d'entreprise",
+  "Garage",
+  "Porte",
+  "Bureau",
+  "Salle d'eau",
 ];
 
 // Curated gallery (client chantiers). Files under /public/images/realisations/.

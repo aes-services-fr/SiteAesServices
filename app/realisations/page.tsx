@@ -24,23 +24,23 @@ export default function RealisationsPage() {
       <Header home={false} />
       <main>
         {/* Bandeau titre */}
-        <section className="relative overflow-hidden bg-gradient-to-br from-accent via-[#406a37] to-[#2f4d29] py-24 text-center text-white sm:py-32">
+        <section className="relative overflow-hidden bg-gradient-to-br from-accent via-[#406a37] to-[#2f4d29] py-12 text-center text-white sm:py-14">
           <div aria-hidden className="pointer-events-none absolute -right-24 -top-24 h-96 w-96 rounded-full bg-white/5" />
           <div aria-hidden className="pointer-events-none absolute -bottom-32 -left-20 h-96 w-96 rounded-full bg-cta/10" />
           <div className="relative mx-auto max-w-3xl px-4 sm:px-6">
             <h1 className="font-serif text-4xl font-bold leading-tight sm:text-6xl">
               Nos <span className="text-cta">réalisations</span>
             </h1>
-            <span aria-hidden className="mx-auto mt-5 block h-1 w-20 rounded-full bg-cta" />
-            <p className="mx-auto mt-6 max-w-2xl text-lg text-white/90 sm:text-xl">
-              Salon, cuisine, chambre, couloir, cage d&apos;escalier, combles, façade et volets :
+            <span aria-hidden className="mx-auto mt-4 block h-1 w-20 rounded-full bg-cta" />
+            <p className="mx-auto mt-4 max-w-2xl text-lg text-white/90 sm:text-xl">
+              Salon, cuisine, chambre, couloir, cage d&apos;escalier, locaux professionnels, façade et volets :
               découvrez en images les chantiers de peinture que nous réalisons à {site.address.city},
               Bourges et dans tout le Cher.
             </p>
-            <p className="mx-auto mt-4 max-w-2xl text-base text-white/75 sm:text-lg">
+            <p className="mx-auto mt-2 max-w-2xl text-base text-white/75 sm:text-lg">
               Choisissez une catégorie, faites défiler les photos et cliquez pour les agrandir.
             </p>
-            <nav aria-label="Catégories de pièces" className="mt-10">
+            <nav aria-label="Catégories de pièces" className="mt-6">
               <ul className="flex flex-wrap items-center justify-center gap-3">
                 {categories.map((c) => (
                   <li key={c.id}>
