@@ -1,0 +1,33 @@
+import type { ReactNode } from "react";
+
+// Bandeau titre commun aux pages internes : dégradé vert du site, titre centré
+// avec un mot mis en valeur en orange, trait doré, texte d'introduction.
+export function PageHero({
+  title,
+  accent,
+  intro,
+  note,
+  children,
+}: {
+  title: string;
+  accent: string;
+  intro: string;
+  note?: string;
+  children?: ReactNode;
+}) {
+  return (
+    <section className="relative overflow-hidden bg-gradient-to-br from-accent via-[#406a37] to-[#2f4d29] py-20 text-center text-white sm:py-28">
+      <div aria-hidden className="pointer-events-none absolute -right-24 -top-24 h-96 w-96 rounded-full bg-white/5" />
+      <div aria-hidden className="pointer-events-none absolute -bottom-32 -left-20 h-96 w-96 rounded-full bg-cta/10" />
+      <div className="relative mx-auto max-w-3xl px-4 sm:px-6">
+        <h1 className="font-serif text-4xl font-bold leading-tight sm:text-6xl">
+          {title} <span className="text-cta">{accent}</span>
+        </h1>
+        <span aria-hidden className="mx-auto mt-5 block h-1 w-20 rounded-full bg-cta" />
+        <p className="mx-auto mt-6 max-w-2xl text-lg text-white/90 sm:text-xl">{intro}</p>
+        {note && <p className="mx-auto mt-3 max-w-2xl text-sm text-white/70">{note}</p>}
+        {children}
+      </div>
+    </section>
+  );
+}

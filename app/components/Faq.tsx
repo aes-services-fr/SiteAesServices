@@ -11,46 +11,49 @@ export function Faq() {
   const [open, setOpen] = useState<number | null>(0);
 
   return (
-    <section id="faq" className="mx-auto max-w-3xl px-4 py-20 sm:px-6">
-      <div className="mb-10 text-center">
-        <p className="text-sm font-semibold uppercase tracking-wide text-accent">
-          FAQ
-        </p>
-        <h2 className="mt-2 font-serif text-3xl font-bold text-ink sm:text-4xl">
-          Vos questions fréquentes
-        </h2>
-      </div>
-
-      <div className="divide-y divide-line rounded-2xl border border-line bg-white shadow-sm">
-        {faqs.map((f, i) => {
-          const isOpen = open === i;
-          return (
-            <div key={i} className="px-5">
-              <h3>
-                <button
-                  type="button"
-                  onClick={() => setOpen(isOpen ? null : i)}
-                  aria-expanded={isOpen}
-                  className="flex w-full items-center justify-between gap-4 py-5 text-left"
-                >
-                  <span className="font-semibold text-ink">{f.q}</span>
-                  <ChevronDownIcon
-                    className={`shrink-0 text-lg text-accent transition-transform ${
-                      isOpen ? "rotate-180" : ""
-                    }`}
-                  />
-                </button>
-              </h3>
-              <div className="faq-grid" data-open={isOpen}>
-                <div>
-                  <p className="pb-5 text-sm leading-relaxed text-ink-soft">
-                    {f.a}
-                  </p>
+    <section id="faq" className="bg-bg-soft py-20">
+      <div className="mx-auto max-w-3xl px-4 sm:px-6">
+        <div className="space-y-4">
+          {faqs.map((f, i) => {
+            const isOpen = open === i;
+            return (
+              <div
+                key={i}
+                className={`rounded-3xl bg-white px-5 shadow-lg shadow-accent/10 ring-1 transition-all sm:px-7 ${
+                  isOpen ? "ring-2 ring-accent" : "ring-accent/10"
+                }`}
+              >
+                <h3>
+                  <button
+                    type="button"
+                    onClick={() => setOpen(isOpen ? null : i)}
+                    aria-expanded={isOpen}
+                    className="flex w-full items-center gap-4 py-5 text-left"
+                  >
+                    <span
+                      className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-full font-serif text-lg font-bold transition-colors ${
+                        isOpen ? "bg-accent text-white" : "bg-sage-soft text-accent"
+                      }`}
+                    >
+                      {i + 1}
+                    </span>
+                    <span className="flex-1 text-base font-bold text-ink sm:text-lg">{f.q}</span>
+                    <ChevronDownIcon
+                      className={`shrink-0 text-xl text-accent transition-transform ${
+                        isOpen ? "rotate-180" : ""
+                      }`}
+                    />
+                  </button>
+                </h3>
+                <div className="faq-grid" data-open={isOpen}>
+                  <div>
+                    <p className="pb-6 pl-14 pr-2 text-base leading-relaxed text-ink-soft">{f.a}</p>
+                  </div>
                 </div>
               </div>
-            </div>
-          );
-        })}
+            );
+          })}
+        </div>
       </div>
     </section>
   );

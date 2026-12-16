@@ -50,7 +50,8 @@ export default async function BlogCategoryPage({
     <BlogList
       posts={postsByCategory(cat.id)}
       active={cat.id}
-      h1={`${cat.label} : nos articles`}
+      h1={`${cat.label} :`}
+      accent="nos articles"
       intro={`Conseils, prix et exemples de chantiers autour de la prestation « ${cat.label} », à ${site.city} et dans le Cher.`}
     />
   );

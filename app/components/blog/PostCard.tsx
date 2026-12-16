@@ -5,7 +5,7 @@ import { formatDate, getCategory, type BlogPost } from "../../lib/blog";
 export function PostCard({ post }: { post: BlogPost }) {
   const cat = getCategory(post.category);
   return (
-    <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-white shadow-sm transition-shadow hover:shadow-md">
+    <article className="group flex h-full flex-col overflow-hidden rounded-3xl bg-white shadow-lg shadow-accent/10 ring-1 ring-accent/10 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
       <Link href={`/blog/${post.slug}/`} className="block overflow-hidden" tabIndex={-1} aria-hidden>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
