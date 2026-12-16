@@ -1,15 +1,11 @@
 "use client";
 
 import { motion, useReducedMotion, type Variants } from "framer-motion";
-import Link from "next/link";
-import { site, services } from "../lib/site";
-import { pageSlugByService } from "../lib/pages-locales";
+import { site } from "../lib/site";
 import { asset } from "../lib/asset";
 import { BookingButton } from "./BookingButton";
 import { GoogleRating } from "./GoogleRating";
 import { CheckIcon } from "./icons";
-import { InstagramCard } from "./InstagramCard";
-import { SocialCard } from "./SocialCards";
 
 // Full-screen hero: signature photo (Ken Burns) behind a charcoal scrim, with
 // a staggered entrance for the content.
@@ -90,7 +86,7 @@ export function Hero() {
           variants={item}
           className="max-w-3xl font-serif text-4xl font-bold leading-[1.05] sm:text-5xl lg:text-6xl xl:max-w-none"
         >
-          Travaux de peinture à {site.city}
+          Votre expert peinture à {site.city}
           <span className="text-accent-soft"> et dans le Cher</span>
         </motion.h1>
 
@@ -123,40 +119,6 @@ export function Hero() {
             Appeler le {site.phoneDisplay}
           </BookingButton>
         </motion.div>
-
-        <motion.div variants={item} className="flex flex-wrap items-center gap-3 xl:hidden">
-          <InstagramCard variant="pill" />
-          <SocialCard network="tiktok" variant="pill" />
-          <SocialCard network="linkedin" variant="pill" />
-        </motion.div>
-
-        <motion.div variants={item} className="w-full max-w-3xl border-t border-white/15 pt-5">
-          <p className="mb-2 text-sm text-bg/70">Nos prestations :</p>
-          <ul className="flex flex-wrap gap-2">
-            {services.map((s) => (
-              <li key={s.id}>
-                <Link
-                  href={pageSlugByService[s.id] ? `/${pageSlugByService[s.id]}/` : "#prestations"}
-                  className="inline-flex rounded-full bg-white/10 px-3.5 py-1.5 text-sm font-semibold ring-1 ring-white/20 transition-colors hover:bg-white/20"
-                >
-                  {s.title}
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </motion.div>
-      </motion.div>
-
-      {/* Cartes Instagram, TikTok, LinkedIn : à droite, sur la photo de l'escalier (grand écran) */}
-      <motion.div
-        initial={reduce ? false : { opacity: 0, x: 24 }}
-        animate={reduce ? false : { opacity: 1, x: 0 }}
-        transition={{ duration: 0.6, delay: 0.7, ease: "easeOut" }}
-        className="absolute right-8 top-28 z-10 hidden w-[19rem] origin-top-right flex-col gap-3 2xl:right-14 xl:flex [@media(max-height:860px)]:scale-[0.85] [@media(max-height:760px)]:!scale-[0.64] [@media(max-height:760px)]:!top-24"
-      >
-        <InstagramCard variant="card" />
-        <SocialCard network="tiktok" variant="card" />
-        <SocialCard network="linkedin" variant="card" />
       </motion.div>
     </section>
   );

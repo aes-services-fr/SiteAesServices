@@ -118,6 +118,11 @@ export const site = {
     mapEmbedQuery: "AES Services peintre La Chapelle-Saint-Ursin Bourges",
   },
 
+  // --- Widget d'avis Trustindex ---------------------------------------------
+  // Identifiant du widget (voir trustindex.io > Widgets > Intégrer). Tant qu'il est
+  // vide, la section Avis affiche les avis de content/avis.json.
+  trustindex: { widgetId: "" },
+
   // --- Certifications / assurances -------------------------------------------
   certifications: ["Assurance RC Pro"] as string[], // assurances à afficher
 

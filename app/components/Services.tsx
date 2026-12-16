@@ -1,42 +1,44 @@
 "use client";
 
-import type { SVGProps, ReactNode } from "react";
+import { useEffect, useRef } from "react";
 import Link from "next/link";
 import { services } from "../lib/site";
 import { pageSlugByService } from "../lib/pages-locales";
+import { asset } from "../lib/asset";
 import { BookingButton } from "./BookingButton";
-import {
-  RollerIcon,
-  TrowelIcon,
-  PanelIcon,
-  PaletteIcon,
-  HouseIcon,
-  FloorIcon,
-} from "./icons";
 
-// One icon per service (keyed by service id).
-const SERVICE_ICONS: Record<string, (p: SVGProps<SVGSVGElement>) => ReactNode> = {
-  "mise-en-peinture": RollerIcon,
-  "ratissage-poncage": TrowelIcon,
-  "bandes-placo": PanelIcon,
-  "decoration-couleur": PaletteIcon,
-  "peinture-exterieure": HouseIcon,
-  "pose-de-sol": FloorIcon,
+// Une pastille par prestation : vidéo de Sébastien au travail, en accéléré,
+// avec uniquement le nom de la prestation. Un clic ouvre la page de la prestation.
+// Pas de vidéo pour une prestation = l'image fixe sert de pastille en attendant.
+// Fichiers : /public/videos/prestations/<id>.mp4 (+ .jpg pour l'image fixe).
+const PASTILLES: Record<string, { video: boolean }> = {
+  "mise-en-peinture": { video: true },
+  "ratissage-poncage": { video: true },
+  "bandes-placo": { video: true },
+  "decoration-couleur": { video: true },
+  "peinture-exterieure": { video: false },
+  "pose-de-sol": { video: true },
 };
 
-// Services grid. Descriptions are always visible (no tap needed) and each
-// card links straight to the quote form with the service pre-filled.
-// `aside` : encart affiché à droite des prestations sur grand écran (articles du blog),
-// sous les prestations sur mobile et tablette.
-export function Services({ aside }: { aside?: ReactNode }) {
-  const prefill = (title: string) => {
-    const ta = document.querySelector<HTMLTextAreaElement>(
-      '#contact textarea[name="message"]',
+export function Services() {
+  const refs = useRef<(HTMLVideoElement | null)[]>([]);
+
+  // Une vidéo ne joue que lorsqu'elle est visible à l'écran (page légère sur mobile).
+  useEffect(() => {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const e of entries) {
+          const v = e.target as HTMLVideoElement;
+          if (e.isIntersecting) v.play().catch(() => {});
+          else v.pause();
+        }
+      },
+      { threshold: 0.4 },
     );
-    if (ta && !ta.value.trim()) {
-      ta.value = `Bonjour, je souhaite un devis pour : ${title}.\n`;
-    }
-  };
+    for (const v of refs.current) if (v) observer.observe(v);
+    return () => observer.disconnect();
+  }, []);
 
   return (
     <section id="prestations" className="mx-auto max-w-6xl px-4 py-20 sm:px-6">
@@ -49,69 +51,58 @@ export function Services({ aside }: { aside?: ReactNode }) {
           <br />
           du sol au plafond
         </h2>
-        <p className="mt-3 text-ink-soft">
-          Chaque chantier commence par un devis gratuit et détaillé. Voici les
-          prestations les plus demandées.
-        </p>
       </div>
 
-      <div
-        className={
-          aside ? "grid gap-8 lg:grid-cols-[minmax(0,1fr)_20rem] lg:items-start" : undefined
-        }
-      >
-      <div
-        className={`grid grid-cols-1 gap-4 sm:grid-cols-2 ${aside ? "" : "lg:grid-cols-3"}`}
-      >
-        {services.map((s) => {
-          const Icon = SERVICE_ICONS[s.id] ?? RollerIcon;
+      <ul className="grid grid-cols-3 gap-2.5 sm:gap-4 lg:grid-cols-6">
+        {services.map((s, i) => {
+          const slug = pageSlugByService[s.id];
+          const cfg = PASTILLES[s.id] ?? { video: false };
+          const poster = asset(`/videos/prestations/${s.id}.jpg`);
           return (
-            <article
-              key={s.id}
-              className="group relative flex flex-col overflow-hidden rounded-[2rem] bg-gradient-to-br from-sage-soft to-accent-soft/70 p-6 shadow-sm ring-1 ring-accent/10 transition-all duration-300 hover:-translate-y-1.5 hover:shadow-xl hover:ring-accent/30 sm:p-7"
-            >
-              {/* grand cercle décoratif en arrière-plan */}
-              <span
-                aria-hidden
-                className="pointer-events-none absolute -right-10 -top-10 h-36 w-36 rounded-full bg-white/45 transition-transform duration-500 group-hover:scale-125"
-              />
-
-              <span className="relative mb-4 flex h-14 w-14 items-center justify-center rounded-full bg-accent text-white shadow-md">
-                <Icon className="text-2xl" />
-              </span>
-
-              <h3 className="relative font-serif text-xl font-bold text-ink">
-                {s.title}
-              </h3>
-
-              <p className="relative mt-1.5 text-sm text-ink-soft">{s.description}</p>
-              {pageSlugByService[s.id] && (
-                <Link
-                  href={`/${pageSlugByService[s.id]}/`}
-                  className="relative mt-3 self-start text-sm font-semibold text-ink underline decoration-accent underline-offset-4 hover:text-accent"
+            <li key={s.id}>
+              <Link
+                href={slug ? `/${slug}/` : "#contact"}
+                aria-label={s.title}
+                className="group relative block aspect-[3/4] overflow-hidden rounded-3xl bg-ink shadow-sm ring-1 ring-accent/15 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl"
+              >
+                {cfg.video ? (
+                  <video
+                    ref={(el) => {
+                      refs.current[i] = el;
+                    }}
+                    className="h-full w-full object-cover"
+                    poster={poster}
+                    muted
+                    loop
+                    playsInline
+                    preload="none"
+                    aria-hidden
+                  >
+                    <source
+                      src={asset(`/videos/prestations/${s.id}.mp4`)}
+                      type="video/mp4"
+                    />
+                  </video>
+                ) : (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img
+                    src={poster}
+                    alt=""
+                    loading="lazy"
+                    className="h-full w-full object-cover"
+                  />
+                )}
+                <span
+                  aria-hidden
+                  className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-ink/85 via-ink/40 to-transparent px-3 pb-3 pt-10 text-center font-serif text-sm font-bold leading-tight text-white sm:text-base"
                 >
-                  En savoir plus sur cette prestation
-                </Link>
-              )}
-
-              <div className="relative mt-auto flex flex-wrap items-center justify-between gap-2 pt-5">
-                <span className="rounded-full bg-white/80 px-3.5 py-1.5 text-sm font-semibold text-ink">
-                  {s.price}
+                  {s.title}
                 </span>
-                <a
-                  href="#contact"
-                  onClick={() => prefill(s.title)}
-                  className="rounded-full bg-accent px-4 py-1.5 text-sm font-semibold text-white transition-colors hover:bg-ink"
-                >
-                  Devis gratuit
-                </a>
-              </div>
-            </article>
+              </Link>
+            </li>
           );
         })}
-      </div>
-      {aside}
-      </div>
+      </ul>
 
       <div className="mt-10 flex flex-col items-start gap-3 rounded-2xl bg-ink p-6 text-bg sm:flex-row sm:items-center sm:justify-between sm:p-8">
         <p className="font-serif text-xl font-semibold">
