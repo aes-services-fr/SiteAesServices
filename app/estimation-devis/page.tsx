@@ -32,7 +32,8 @@ export default function EstimationPage() {
         <PageHero
           title="Estimez le budget de"
           accent="vos travaux"
-          intro="Indiquez votre pièce, vos travaux et vos surfaces : vous obtenez un ordre de prix de la prestation, TVA 10 % incluse. Gratuit, sans engagement et sans coordonnées à laisser."
+          wide
+          intro="Indiquez votre pièce, vos travaux et vos surfaces : vous obtenez un ordre d'idée de la prestation."
           note="Estimation approximative, hors fournitures, protection et bâchage. Seul un devis officiel fait foi."
         >
           <ul className="mt-8 flex flex-wrap justify-center gap-3 text-sm font-semibold">

@@ -31,6 +31,19 @@ const newRoom = (id: number): Room => ({
   surface: "",
 });
 
+const roomIcon = (t: string) => {
+  const k = t.toLowerCase();
+  if (k.includes("chambre")) return "🛏️";
+  if (k.includes("salon") || k.includes("séjour")) return "🛋️";
+  if (k.includes("cuisine")) return "🍳";
+  if (k.includes("bureau")) return "💻";
+  if (k.includes("bain") || k.includes("wc")) return "🛁";
+  if (k.includes("couloir") || k.includes("entrée")) return "🚪";
+  if (k.includes("escalier")) return "🪜";
+  if (k.includes("comble")) return "🏠";
+  return "🎨";
+};
+
 const num = (v: string) => {
   const n = parseFloat(v.replace(",", "."));
   return Number.isFinite(n) && n > 0 ? n : 0;
@@ -119,7 +132,7 @@ export function Estimateur() {
         const mursN = num(r.murs);
         const solN = num(r.sol);
         return (
-          <div key={r.id} className="rounded-3xl border-t-4 border-cta bg-white p-6 shadow-xl shadow-accent/15 ring-1 ring-accent/10 sm:p-8">
+          <div key={r.id} className="rounded-3xl border-t-8 border-cta bg-gradient-to-b from-sage-soft/60 to-white p-6 shadow-xl shadow-accent/15 ring-1 ring-accent/10 sm:p-8">
             <div className="flex items-center justify-between gap-3">
               <h3 className="font-serif text-2xl font-bold text-accent">
                 {rooms.length > 1 ? `Pièce ${i + 1}` : "Votre pièce"}
@@ -135,21 +148,39 @@ export function Estimateur() {
               )}
             </div>
 
-            <label className="mt-4 block text-sm font-medium text-ink">
-              Quelle pièce ?
-              <select
-                value={r.type}
-                onChange={(e) => update(r.id, { type: e.target.value })}
-                className={`${field} mt-1`}
-              >
-                {roomTypes.map((t) => (
-                  <option key={t}>{t}</option>
-                ))}
-              </select>
-            </label>
+            <fieldset className="mt-5">
+              <legend className="flex items-center gap-3 text-base font-bold text-ink">
+                <span className="flex h-7 w-7 items-center justify-center rounded-full bg-cta text-sm font-bold text-ink">1</span>
+                Quelle pièce ?
+              </legend>
+              <div className="mt-3 flex flex-wrap gap-2">
+                {roomTypes.map((t) => {
+                  const on = r.type === t;
+                  return (
+                    <button
+                      key={t}
+                      type="button"
+                      aria-pressed={on}
+                      onClick={() => update(r.id, { type: t })}
+                      className={`inline-flex items-center gap-2 rounded-full px-4 py-2.5 text-sm font-semibold transition-all ${
+                        on
+                          ? "scale-105 bg-accent text-white shadow-lg shadow-accent/30"
+                          : "bg-sage-soft text-ink ring-1 ring-accent/20 hover:-translate-y-0.5 hover:bg-white hover:shadow-md"
+                      }`}
+                    >
+                      <span aria-hidden className="text-lg">{roomIcon(t)}</span>
+                      {t}
+                    </button>
+                  );
+                })}
+              </div>
+            </fieldset>
 
             <fieldset className="mt-5">
-              <legend className="text-base font-bold text-ink">Quels travaux ?</legend>
+              <legend className="flex items-center gap-3 text-base font-bold text-ink">
+                <span className="flex h-7 w-7 items-center justify-center rounded-full bg-cta text-sm font-bold text-ink">2</span>
+                Quels travaux ?
+              </legend>
               <div className="mt-2 grid gap-2 sm:grid-cols-2">
                 {tasks.map((t) => (
                   <label
@@ -174,7 +205,10 @@ export function Estimateur() {
             </fieldset>
 
             <div className="mt-6 rounded-2xl bg-sage-soft p-5 text-sm text-ink-soft ring-1 ring-accent/15">
-              <p className="font-semibold text-ink">Les surfaces, point important</p>
+              <p className="flex items-center gap-3 text-base font-bold text-ink">
+                <span className="flex h-7 w-7 items-center justify-center rounded-full bg-cta text-sm font-bold text-ink">3</span>
+                Les surfaces, point important
+              </p>
               <p className="mt-1">
                 Pour peindre, ratisser ou traiter des bandes, il faut les <b>m² des murs</b> et les{" "}
                 <b>m² du plafond</b>, pas seulement les m² au sol de la pièce. Une pièce de 12 m² au
