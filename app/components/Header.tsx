@@ -42,10 +42,10 @@ export function Header({ home = true }: { home?: boolean } = {}) {
   }, [open]);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-line bg-bg/90 backdrop-blur">
+    <header className="sticky top-0 z-50 bg-bg/90 backdrop-blur">
       <div
         className={`mx-auto flex max-w-6xl items-center justify-between px-4 transition-all duration-300 sm:px-6 ${
-          scrolled ? "h-14" : "h-16"
+          scrolled ? "h-[3.65rem]" : "h-[4.25rem]"
         }`}
       >
         <a href={home ? "#top" : "/"} aria-label={`${site.name}, accueil`} className="flex items-center">
@@ -135,6 +135,7 @@ export function Header({ home = true }: { home?: boolean } = {}) {
           </nav>
         </div>
       )}
+      <div aria-hidden className="h-[2px] w-full bg-gradient-to-r from-accent-soft via-accent to-accent-soft" />
     </header>
   );
 }
