@@ -23,8 +23,8 @@ export function BlogFilter({
   const chip = (isActive: boolean) =>
     `inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-sm font-semibold transition-colors ${
       isActive
-        ? "bg-ink text-bg"
-        : "bg-white text-ink ring-1 ring-line hover:ring-accent hover:text-accent"
+        ? "bg-accent text-white shadow-md shadow-accent/30"
+        : "bg-white text-ink ring-1 ring-accent/25 hover:bg-sage-soft"
     }`;
 
   return (
@@ -51,7 +51,7 @@ export function BlogFilter({
       </div>
 
       {/* Grand écran : pastilles */}
-      <nav aria-label="Prestations" className="hidden flex-wrap gap-2 sm:flex">
+      <nav aria-label="Prestations" className="hidden flex-wrap justify-center gap-2 sm:flex">
         <Link href={href()} className={chip(!active)} aria-current={!active ? "page" : undefined}>
           Toutes les prestations
         </Link>

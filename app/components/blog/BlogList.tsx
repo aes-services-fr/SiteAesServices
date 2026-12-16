@@ -2,6 +2,7 @@ import Link from "next/link";
 import { site, services } from "../../lib/site";
 import { pageSlugByService } from "../../lib/pages-locales";
 import { blogCategories, getPosts, type BlogPost } from "../../lib/blog";
+import { PageHero } from "../PageHero";
 import { Header } from "../Header";
 import { Footer } from "../Footer";
 import { Contact } from "../Contact";
@@ -16,11 +17,13 @@ export function BlogList({
   posts,
   active,
   h1,
+  accent: accentWord = "",
   intro,
 }: {
   posts: BlogPost[];
   active?: string;
   h1: string;
+  accent?: string;
   intro: string;
 }) {
   const all = getPosts();
@@ -37,32 +40,9 @@ export function BlogList({
     <>
       <Header home={false} />
       <main>
-        <section className="bg-ink text-bg">
-          <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20">
-            <nav aria-label="Fil d'Ariane" className="text-sm text-bg/70">
-              <Link href="/" className="hover:text-bg">
-                Accueil
-              </Link>{" "}
-              <span aria-hidden>/</span>{" "}
-              {category ? (
-                <>
-                  <Link href="/blog/" className="hover:text-bg">
-                    Blog
-                  </Link>{" "}
-                  <span aria-hidden>/</span> <span>{category.label}</span>
-                </>
-              ) : (
-                <span>Blog</span>
-              )}
-            </nav>
-            <h1 className="mt-4 max-w-3xl font-serif text-3xl font-bold leading-tight sm:text-5xl">
-              {h1}
-            </h1>
-            <p className="mt-4 max-w-2xl text-base text-bg/80 sm:text-lg">{intro}</p>
-          </div>
-        </section>
+        <PageHero title={h1} accent={accentWord} intro={intro} />
 
-        <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+        <section className="bg-bg-soft py-16"><div className="mx-auto max-w-6xl px-4 sm:px-6">
           <BlogFilter categories={items} total={all.length} active={active} />
 
           {posts.length > 0 ? (
@@ -96,7 +76,7 @@ export function BlogList({
               </div>
             </div>
           )}
-        </section>
+        </div></section>
 
         <Contact />
       </main>

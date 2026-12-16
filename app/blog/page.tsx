@@ -23,7 +23,8 @@ export default function BlogIndexPage() {
   return (
     <BlogList
       posts={getPosts()}
-      h1="Le blog conseils de peintre"
+      h1="Le blog"
+      accent="du peintre"
       intro={`Conseils, prix et exemples de chantiers de peinture à ${site.city} et dans le Cher. Choisissez une prestation pour ne voir que les articles qui vous concernent.`}
     />
   );

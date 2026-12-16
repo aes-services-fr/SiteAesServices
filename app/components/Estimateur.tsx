@@ -119,9 +119,9 @@ export function Estimateur() {
         const mursN = num(r.murs);
         const solN = num(r.sol);
         return (
-          <div key={r.id} className="rounded-2xl border border-line bg-white p-5 shadow-sm sm:p-6">
+          <div key={r.id} className="rounded-3xl border-t-4 border-cta bg-white p-6 shadow-xl shadow-accent/15 ring-1 ring-accent/10 sm:p-8">
             <div className="flex items-center justify-between gap-3">
-              <h3 className="font-serif text-xl font-bold text-ink">
+              <h3 className="font-serif text-2xl font-bold text-accent">
                 {rooms.length > 1 ? `Pièce ${i + 1}` : "Votre pièce"}
               </h3>
               {rooms.length > 1 && (
@@ -149,20 +149,20 @@ export function Estimateur() {
             </label>
 
             <fieldset className="mt-5">
-              <legend className="text-sm font-medium text-ink">Quels travaux ?</legend>
+              <legend className="text-base font-bold text-ink">Quels travaux ?</legend>
               <div className="mt-2 grid gap-2 sm:grid-cols-2">
                 {tasks.map((t) => (
                   <label
                     key={t.id}
-                    className={`flex cursor-pointer items-start gap-3 rounded-xl border p-3 text-sm transition-colors ${
-                      r.tasks[t.id] ? "border-accent bg-accent/10" : "border-line bg-bg"
+                    className={`flex cursor-pointer items-start gap-3 rounded-2xl border-2 p-4 text-sm transition-all ${
+                      r.tasks[t.id] ? "border-accent bg-sage-soft shadow-md ring-1 ring-accent/30" : "border-accent/15 bg-bg hover:border-accent/50"
                     }`}
                   >
                     <input
                       type="checkbox"
                       checked={r.tasks[t.id]}
                       onChange={(e) => update(r.id, { tasks: { ...r.tasks, [t.id]: e.target.checked } })}
-                      className="mt-0.5 h-4 w-4 accent-[var(--color-accent)]"
+                      className="mt-0.5 h-5 w-5 accent-[var(--color-accent)]"
                     />
                     <span>
                       <span className="block font-semibold text-ink">{t.label}</span>
@@ -173,7 +173,7 @@ export function Estimateur() {
               </div>
             </fieldset>
 
-            <div className="mt-5 rounded-xl bg-bg-soft p-4 text-sm text-ink-soft">
+            <div className="mt-6 rounded-2xl bg-sage-soft p-5 text-sm text-ink-soft ring-1 ring-accent/15">
               <p className="font-semibold text-ink">Les surfaces, point important</p>
               <p className="mt-1">
                 Pour peindre, ratisser ou traiter des bandes, il faut les <b>m² des murs</b> et les{" "}
@@ -308,26 +308,26 @@ export function Estimateur() {
       )}
 
       {result && (
-        <div className="rounded-2xl border-2 border-accent bg-white p-5 shadow-md sm:p-7" aria-live="polite">
-          <p className="text-sm font-semibold uppercase tracking-wide text-accent">Votre estimation</p>
-          <p className="mt-2 font-serif text-3xl font-bold text-ink sm:text-4xl">
+        <div className="rounded-3xl bg-gradient-to-br from-accent via-[#406a37] to-[#2f4d29] p-7 text-white shadow-2xl shadow-accent/30 sm:p-9" aria-live="polite">
+          <p className="text-sm font-semibold uppercase tracking-wide text-cta">Votre estimation</p>
+          <p className="mt-2 font-serif text-4xl font-bold text-white sm:text-5xl">
             {eur(result.min)} à {eur(result.max)} <span className="text-lg font-semibold">TTC</span>
           </p>
-          <p className="mt-1 text-sm text-ink-soft">
+          <p className="mt-1 text-sm text-white/80">
             Prestation de service (main d&apos;œuvre), TVA 10 % incluse. Ordre d&apos;idée uniquement.
           </p>
 
-          <ul className="mt-5 divide-y divide-line rounded-xl border border-line text-sm">
+          <ul className="mt-5 divide-y divide-white/20 rounded-2xl bg-white/10 text-sm ring-1 ring-white/20">
             {result.lines.map((l, i) => (
               <li key={i} className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 px-4 py-3">
                 <span>
-                  <b className="text-ink">{l.task}</b>
-                  <span className="text-ink-soft">
+                  <b className="text-white">{l.task}</b>
+                  <span className="text-white/75">
                     {" "}
                     · {l.room} · {txtM2(l.surface)} m²
                   </span>
                 </span>
-                <span className="font-semibold text-ink">
+                <span className="font-semibold text-white">
                   {eur(l.min * (1 + TVA))} à {eur(l.max * (1 + TVA))}
                 </span>
               </li>
