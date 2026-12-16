@@ -47,16 +47,17 @@ export function Partenaires() {
               key={p.nom}
               className="flex flex-col rounded-[2rem] bg-gradient-to-br from-sage-soft to-white p-7 shadow-lg shadow-accent/10 ring-1 ring-accent/15"
             >
-              <div className="flex items-center gap-4">
-                <span className={`flex h-20 min-w-[11rem] items-center justify-center rounded-2xl px-6 shadow-md ring-2 ring-cta ${p.sombre ? "bg-[#2b2d2a]" : "bg-white"}`}>
+              <div className="flex flex-wrap items-center gap-4">
+                <span className={`flex h-28 min-w-[14rem] items-center justify-center rounded-3xl px-8 shadow-xl shadow-accent/25 ring-4 ring-cta ${p.sombre ? "bg-[#2b2d2a]" : "bg-white"}`}>
                   {p.logo ? (
                     // eslint-disable-next-line @next/next/no-img-element
-                    <img src={asset(p.logo)} alt={p.nom} className="max-h-10 w-auto max-w-[9.5rem]" />
+                    <img src={asset(p.logo)} alt={p.nom} className="max-h-14 w-auto max-w-[11.5rem]" />
                   ) : (
-                    <span className="font-serif text-2xl font-bold uppercase tracking-wide text-accent">{p.nom}</span>
+                    <span className="font-serif text-3xl font-bold uppercase tracking-wide text-accent">{p.nom}</span>
                   )}
                 </span>
-                <span className="rounded-full bg-cta px-3 py-1.5 text-[11px] font-extrabold uppercase tracking-wide text-ink shadow-sm">
+                <span className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-accent to-[#2f4d29] px-5 py-3 text-sm font-extrabold text-white shadow-lg shadow-accent/30 ring-2 ring-cta">
+                  <span aria-hidden className="text-base text-cta">★</span>
                   {p.repere}
                 </span>
               </div>
