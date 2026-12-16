@@ -5,7 +5,7 @@ import { site } from "../lib/site";
 import { asset } from "../lib/asset";
 import { trackEvent } from "../lib/analytics";
 import { BookingButton } from "./BookingButton";
-import { MenuIcon, CloseIcon, PhoneIcon } from "./icons";
+import { MenuIcon, CloseIcon, PhoneIcon, MapPinIcon, ClockIcon } from "./icons";
 
 const NAV = [
   { href: "#prestations", label: "Prestations" },
@@ -40,7 +40,29 @@ export function Header({ home = true }: { home?: boolean } = {}) {
   }, [open]);
 
   return (
-    <header className="sticky top-0 z-50 bg-bg/90 backdrop-blur">
+    <>
+    {/* Liseré supérieur : adresse, horaires, téléphone (défile avec la page) */}
+    <div className="bg-gradient-to-r from-[#2f4d29] via-accent to-[#2f4d29] text-white">
+      <div className="mx-auto flex max-w-6xl items-center justify-center gap-x-6 gap-y-1 px-4 py-1.5 text-[11px] font-medium sm:justify-between sm:px-6 sm:text-xs">
+        <span className="hidden items-center gap-1.5 sm:inline-flex">
+          <MapPinIcon className="text-sm text-cta" />
+          {site.address.street}, {site.address.postalCode} {site.address.city}
+        </span>
+        <span className="inline-flex items-center gap-1.5">
+          <ClockIcon className="text-sm text-cta" />
+          {site.hours.display}
+        </span>
+        <a
+          href={`tel:${site.phone}`}
+          onClick={() => trackEvent("cta_call", { source: "topbar" })}
+          className="hidden items-center gap-1.5 font-semibold hover:text-cta sm:inline-flex"
+        >
+          <PhoneIcon className="text-sm text-cta" />
+          {site.phoneDisplay}
+        </a>
+      </div>
+    </div>
+    <header className="sticky top-0 z-50 bg-white">
       <div
         className={`mx-auto flex max-w-6xl items-center justify-between px-4 transition-all duration-300 sm:px-6 ${
           scrolled ? "h-[3.65rem]" : "h-[4.25rem]"
@@ -133,7 +155,10 @@ export function Header({ home = true }: { home?: boolean } = {}) {
           </nav>
         </div>
       )}
-      <div aria-hidden className="h-[2px] w-full bg-gradient-to-r from-accent-soft via-accent to-accent-soft" />
+      {/* Trait fin puis petit liseré blanc avant la bannière */}
+      <div aria-hidden className="h-px w-full bg-accent/40" />
+      <div aria-hidden className="h-[5px] w-full bg-white" />
     </header>
+    </>
   );
 }
