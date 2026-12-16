@@ -43,7 +43,7 @@ export function Header({ home = true }: { home?: boolean } = {}) {
     <>
     {/* Liseré supérieur : adresse, horaires, téléphone (défile avec la page) */}
     <div className="bg-gradient-to-r from-[#2f4d29] via-accent to-[#2f4d29] text-white">
-      <div className="mx-auto flex max-w-6xl items-center justify-start gap-x-6 gap-y-1 px-4 py-1.5 text-[11px] font-medium sm:px-6 sm:text-xs">
+      <div className="mx-auto flex max-w-6xl items-center justify-between gap-x-6 gap-y-1 px-4 py-1.5 text-[11px] font-medium sm:px-6 sm:text-xs">
         <span className="inline-flex items-center gap-1.5">
           <MapPinIcon className="text-sm text-cta" />
           {site.address.postalCode} {site.address.city}
@@ -149,7 +149,7 @@ export function Header({ home = true }: { home?: boolean } = {}) {
       )}
       {/* Trait fin puis petit liseré blanc avant la bannière */}
       <div aria-hidden className="h-px w-full bg-accent/40" />
-      <div aria-hidden className="h-[5px] w-full bg-white" />
+      <div aria-hidden className="h-3 w-full bg-white" />
     </header>
     </>
   );
