@@ -179,8 +179,33 @@ export default async function LocalPageRoute({
           </div>
         </section>
 
+        {/* Avantages */}
+        <section className="bg-bg pt-10 sm:pt-14">
+          <ul className="mx-auto grid max-w-6xl gap-4 px-4 sm:grid-cols-2 sm:px-6 lg:grid-cols-4">
+            {[
+              { emoji: "👤", title: "Un seul intervenant", text: "Le même peintre du devis à la finition." },
+              { emoji: "🧹", title: "Chantier propre", text: "Sols et mobilier protégés, nettoyage en fin de chantier." },
+              { emoji: "⚡", title: "Devis sous 24 h", text: "Clair, détaillé, gratuit et sans engagement." },
+              { emoji: "🛡️", title: "Assuré RC Pro", text: "Vous êtes couvert pendant toute l'intervention." },
+            ].map((a) => (
+              <li
+                key={a.title}
+                className="flex items-start gap-4 rounded-3xl bg-white p-5 shadow-lg shadow-accent/10 ring-1 ring-accent/10"
+              >
+                <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-sage-soft text-2xl">
+                  {a.emoji}
+                </span>
+                <span>
+                  <span className="block font-serif text-base font-bold text-accent">{a.title}</span>
+                  <span className="mt-1 block text-sm leading-snug text-ink-soft">{a.text}</span>
+                </span>
+              </li>
+            ))}
+          </ul>
+        </section>
+
         {/* Présentation */}
-        <section className="bg-bg py-16 sm:py-20">
+        <section className="bg-bg pb-16 pt-12 sm:pb-20 sm:pt-16">
           <div className="mx-auto grid max-w-6xl gap-10 px-4 sm:px-6 lg:grid-cols-[1.4fr_1fr]">
             <div>
               <h2 className="font-serif text-3xl font-bold text-ink sm:text-4xl">
