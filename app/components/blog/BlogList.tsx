@@ -51,9 +51,9 @@ export function BlogList({
                 <FeaturedPost post={posts[0]} />
               </div>
               {posts.length > 1 && (
-                <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3 lg:gap-8">
-                  {posts.slice(1).map((p, i) => (
-                    <div key={p.slug} className={i % 3 === 1 ? "lg:translate-y-8" : ""}>
+                <div className="mt-10 flex flex-wrap justify-center gap-6 lg:gap-8">
+                  {posts.slice(1).map((p) => (
+                    <div key={p.slug} className="w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1.34rem)]">
                       <PostCard post={p} />
                     </div>
                   ))}
