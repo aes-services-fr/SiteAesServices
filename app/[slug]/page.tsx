@@ -172,7 +172,7 @@ export default async function LocalPageRoute({
                   </>
                 )}
                 <span className="absolute right-4 top-4 rounded-full bg-cta px-4 py-2 text-xs font-extrabold text-ink shadow-lg">
-                  📍 {site.address.city} et {site.radiusKm} km
+                  📍 Bourges et {site.radiusKm} km
                 </span>
               </div>
             )}

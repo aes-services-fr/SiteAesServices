@@ -111,7 +111,7 @@ export const localPages: LocalPage[] = [
       },
     ],
     price: "À partir de 25 €/m²",
-    photos: ["r14.jpg", "r27.jpg", "r50.jpg", "r51.jpg", "r54.jpg", "r40.jpg"],
+    photos: ["escalier-chene-terracotta-vert", "escalier-porte-verte-placard", "r14.jpg", "r27.jpg", "r50.jpg", "r51.jpg", "r54.jpg", "r40.jpg"],
     beforeAfter: ["r37.jpg", "r40.jpg", "r29.jpg"],
     reviewAuthors: ["Emma", "Alice", "Caroline"],
     faqs: [
