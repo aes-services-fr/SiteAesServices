@@ -16,7 +16,7 @@ export function ServiceAreaMap({ label, title }: { label: string; title: string 
     (async () => {
       const L = (await import("leaflet")).default;
       if (cancelled || !ref.current) return;
-      map = L.map(ref.current, { scrollWheelZoom: false, zoomControl: true, attributionControl: true });
+      map = L.map(ref.current, { zoomSnap: 0.5, scrollWheelZoom: false, zoomControl: true, attributionControl: true });
       map.setView(CENTER, 9);
       L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
         maxZoom: 18,
@@ -33,14 +33,15 @@ export function ServiceAreaMap({ label, title }: { label: string; title: string 
       L.marker(CENTER, {
         icon: L.divIcon({
           className: "",
-          html: '<div style="font-size:34px;line-height:1;transform:translate(-50%,-92%);filter:drop-shadow(0 2px 3px rgba(0,0,0,.45))">📍</div>',
+          html: '<div style="position:relative;font-size:38px;line-height:1;transform:translate(-50%,-92%);filter:drop-shadow(0 2px 3px rgba(0,0,0,.45))">📍</div><div style="position:absolute;right:20px;top:-34px;white-space:nowrap;background:#fff;color:#2c2e30;font:700 12px/1 Inter,system-ui,sans-serif;padding:5px 9px;border-radius:999px;box-shadow:0 1px 5px rgba(0,0,0,.35)">La Chapelle-Saint-Ursin</div>',
           iconSize: [0, 0],
         }),
         interactive: false,
         keyboard: false,
       }).addTo(map);
       map.invalidateSize();
-      map.fitBounds(circle.getBounds(), { padding: [12, 12] });
+      map.setView(CENTER, 9.5);
+      void circle;
     })();
     return () => {
       cancelled = true;
