@@ -30,40 +30,27 @@ export function Hero() {
     <section id="top" className="relative isolate overflow-hidden bg-ink text-bg">
       {/* Signature photo */}
       {/* Escalier : plein écran sur mobile/tablette, panneau de droite sur grand écran */}
-      <div className="absolute inset-y-0 right-0 -z-20 w-full xl:w-[48%]">
+      <div className="absolute inset-0 -z-20">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={asset("/images/hero-escalier.jpg")}
           alt="Cage d'escalier repeinte par AES SERVICES à Bourges : mur terracotta, porte vert olive, sol neuf"
-          className="h-full w-full object-cover object-center xl:[mask-image:linear-gradient(90deg,transparent,#000_38%)]"
+          className="h-full w-full object-cover object-center"
           fetchPriority="high"
         />
       </div>
-      {/* Portrait de Sébastien : panneau de gauche, à gauche du texte (grand écran uniquement) */}
-      <div className="absolute inset-y-0 left-0 -z-[15] hidden w-[40%] xl:block">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src={asset("/images/hero-portrait-flou.jpg")}
-          alt="Sébastien, travaux de peinture AES SERVICES à Bourges"
-          className="h-full w-full object-cover object-[50%_18%] [mask-image:linear-gradient(270deg,transparent,#000_45%)]"
-          fetchPriority="high"
-        />
-      </div>
+      {/* Portrait de Sébastien (retiré de la bannière à sa demande, 16/12/2026).
+          Pour le remettre : panneau de gauche, grand écran uniquement :
+          <div className="absolute inset-y-0 left-0 -z-[15] hidden w-[40%] xl:block"><img src="/images/hero-portrait-flou.jpg"
+          className="h-full w-full object-cover object-[50%_18%] [mask-image:linear-gradient(270deg,transparent,#000_45%)]" /></div>
+          (+ photo d'escalier en xl:w-[48%] avec mask-image 90deg, voile central, texte aligné à gauche avec xl:pl-[29%] xl:pr-[27%]). */}
       {/* Scrim: mobile/tablette = lisibilité du texte sur la photo ; grand écran = voile au centre sous le texte */}
       <div
         aria-hidden
-        className="absolute inset-0 -z-10 xl:hidden"
+        className="absolute inset-0 -z-10"
         style={{
           background:
-            "linear-gradient(180deg, color-mix(in srgb, var(--color-ink) 42%, transparent) 0%, color-mix(in srgb, var(--color-ink) 58%, transparent) 55%, color-mix(in srgb, var(--color-ink) 88%, transparent) 100%)",
-        }}
-      />
-      <div
-        aria-hidden
-        className="absolute inset-0 -z-10 hidden xl:block"
-        style={{
-          background:
-            "linear-gradient(90deg, transparent 0%, transparent 22%, color-mix(in srgb, var(--color-ink) 62%, transparent) 40%, color-mix(in srgb, var(--color-ink) 62%, transparent) 62%, transparent 82%), linear-gradient(180deg, transparent 70%, color-mix(in srgb, var(--color-ink) 70%, transparent) 100%)",
+            "linear-gradient(180deg, color-mix(in srgb, var(--color-ink) 52%, transparent) 0%, color-mix(in srgb, var(--color-ink) 58%, transparent) 60%, color-mix(in srgb, var(--color-ink) 80%, transparent) 100%)",
         }}
       />
 
@@ -71,7 +58,7 @@ export function Hero() {
         variants={container}
         initial={reduce ? false : "hidden"}
         animate={reduce ? false : "show"}
-        className="mx-auto flex max-w-6xl flex-col items-start gap-7 px-4 py-24 [text-shadow:0_1px_14px_rgba(0,0,0,0.5)] sm:px-6 sm:py-32 xl:max-w-none xl:px-0 xl:pl-[29%] xl:pr-[27%] lg:py-40"
+        className="mx-auto flex max-w-4xl flex-col items-center gap-7 px-4 py-24 text-center [text-shadow:0_1px_14px_rgba(0,0,0,0.5)] sm:px-6 sm:py-32 lg:py-40"
       >
         {site.google.hasReviews && (
           <motion.div
@@ -84,19 +71,19 @@ export function Hero() {
 
         <motion.h1
           variants={item}
-          className="max-w-3xl font-serif text-4xl font-bold leading-[1.05] sm:text-5xl lg:text-6xl xl:max-w-none"
+          className="font-serif text-4xl font-bold leading-[1.05] sm:text-5xl lg:text-6xl"
         >
           Votre expert peinture à {site.city}
           <span className="text-accent-soft"> et dans le Cher</span>
         </motion.h1>
 
-        <motion.p variants={item} className="max-w-xl text-lg text-bg/80 xl:max-w-none">
+        <motion.p variants={item} className="max-w-2xl text-lg text-bg/90">
           Peinture intérieure et ratissage, pose de bandes à placo, pose de sol et projet
           déco complet. Un travail propre, des délais tenus et un devis gratuit sans
           engagement.
         </motion.p>
 
-        <motion.ul variants={item} className="flex flex-wrap gap-x-6 gap-y-2">
+        <motion.ul variants={item} className="flex flex-wrap justify-center gap-x-6 gap-y-2">
           {valueProps.map((vp) => (
             <li key={vp} className="flex items-center gap-2 text-sm text-bg/90">
               <CheckIcon className="text-base text-accent-soft" />

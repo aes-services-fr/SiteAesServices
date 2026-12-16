@@ -42,24 +42,17 @@ export function Services() {
 
   return (
     <section id="prestations" className="mx-auto max-w-6xl px-4 py-20 sm:px-6">
-      <div className="mb-10 max-w-2xl">
-        <p className="text-sm font-semibold uppercase tracking-wide text-accent">
-          Prestations
-        </p>
-        <h2 className="mt-2 font-serif text-3xl font-bold text-ink sm:text-4xl">
-          Des travaux de peinture soignés,
-          <br />
-          du sol au plafond
-        </h2>
-      </div>
+      <h2 className="mb-10 text-center font-serif text-3xl font-bold text-ink sm:text-4xl">
+        Découvrez nos prestations
+      </h2>
 
-      <ul className="grid grid-cols-3 gap-2.5 sm:gap-4 lg:grid-cols-6">
-        {services.map((s, i) => {
+      <ul className="flex flex-wrap justify-center gap-2.5 sm:gap-4">
+        {services.filter((s) => s.id !== "peinture-exterieure").map((s, i) => {
           const slug = pageSlugByService[s.id];
           const cfg = PASTILLES[s.id] ?? { video: false };
           const poster = asset(`/videos/prestations/${s.id}.jpg`);
           return (
-            <li key={s.id}>
+            <li key={s.id} className="w-[calc(33.333%-0.45rem)] sm:w-[calc(33.333%-0.7rem)] lg:w-[calc(20%-0.8rem)]">
               <Link
                 href={slug ? `/${slug}/` : "#contact"}
                 aria-label={s.title}
