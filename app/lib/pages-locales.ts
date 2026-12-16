@@ -13,6 +13,7 @@ export type LocalPage = {
   forWho: string[]; // « Dans quels cas ? »
   price: string;
   heroPhoto?: { src: string; alt: string; caption: string }; // photo de Sébastien au travail
+  heroPhoto2?: { src: string; alt: string }; // petite photo en bas à gauche de la bannière (sinon : 2e photo de la liste)
   photos: string[]; // fragments de nom de fichier (content/realisations.json)
   beforeAfter: string[]; // fragments du nom de la photo « après »
   reviewAuthors: string[]; // avis mis en avant (content/avis.json)
@@ -60,6 +61,10 @@ export const localPages: LocalPage[] = [
       src: "/images/chantier-ratissage.jpg",
       alt: "Sébastien Joaquim ratisse un mur à la lisseuse, travaux de peinture à Bourges",
       caption: "Ratissage d'un mur à Bourges",
+    },
+    heroPhoto2: {
+      src: "/videos/ratissage-piece.jpg",
+      alt: "Sébastien ratisse un mur à la lisseuse : passe d'enduit en cours, travaux de peinture à Bourges",
     },
     photos: ["IMG_2068", "IMG_7587", "IMG_7775", "52438BFC", "A2439E8A", "18729B2F"],
     beforeAfter: ["041D4FBB", "818087FC", "5EAED12A", "AF7DE31D"],
@@ -165,7 +170,7 @@ export const localPages: LocalPage[] = [
       },
     ],
     price: "À partir de 10 €/m²",
-    photos: ["IMG_2404", "69D76BD7", "2FFE2C3A", "IMG_2285", "2306BCA4", "IMG_2068"],
+    photos: ["69D76BD7", "2FFE2C3A", "IMG_2404", "2306BCA4", "IMG_2285", "IMG_2068"],
     beforeAfter: [],
     reviewAuthors: ["Caroline", "Lilou", "Laure"],
     faqs: [
@@ -275,8 +280,8 @@ export const localPages: LocalPage[] = [
     price: "Sur devis",
     photos: [
       "escalier-chene-terracotta-vert.jpg",
-      "combles-mur-vert-poutres.jpg",
       "chambre-bleue-lit-arche.jpg",
+      "combles-mur-vert-poutres.jpg",
       "escalier-mur-terracotta.jpg",
       "chambre-bleue-arche-mur.jpg",
       "combles-velux-vert-fonce.jpg",

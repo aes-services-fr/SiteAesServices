@@ -70,7 +70,7 @@ export default async function LocalPageRoute({
     photos: variantPhotos(v).map((p) => ({ src: p.src, alt: p.alt })),
   }));
   const cover = page.heroPhoto ?? photos[0];
-  const second = photos[1];
+  const second = page.heroPhoto2 ?? photos[1];
   const transformations = page.beforeAfter
     .map((k) => beforeAfter.find((b) => b.after.includes(k)))
     .filter((b): b is NonNullable<typeof b> => Boolean(b));
