@@ -248,6 +248,7 @@ export const gallery: GalleryImage[] = galleryData as GalleryImage[];
 
 export type BeforeAfter = {
   title: string;
+  city: string; // commune du chantier
   before: string;
   after: string;
   beforeAlt: string;
