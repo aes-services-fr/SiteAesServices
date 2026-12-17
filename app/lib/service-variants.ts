@@ -41,7 +41,7 @@ export const variantsByService: Record<string, Variant[]> = {
   "pose-de-sol": [
     { icon: "🪵", title: "Parquet stratifié", text: "Pose de parquet stratifié, pose seule.", match: { alt: /parquet/i } },
     { icon: "🧩", title: "Lames PVC clipsables", text: "Lames PVC clipsables, pose seule.", match: { src: /escalier-chene-terracotta-vert|chambre-porte-verte-parquet|2306BCA4/ } },
-    { icon: "🛏️", title: "Chambres", text: "Pose de sol dans les chambres.", match: { src: /IMG_7587/ } },
+    { icon: "🛏️", title: "Chambres", text: "Pose de sol dans les chambres.", match: { src: /IMG_7587|chambre-mur-vert-sauge-pose-sol/ } },
   ],
   "peinture-exterieure": [
     { icon: "🏡", title: "Façades", text: "Nettoyage, anti-mousse puis peinture extérieure durable.", match: { alt: /façade/i } },
