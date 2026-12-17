@@ -54,7 +54,7 @@ export function OffreFetes() {
         <ul className="relative mt-7 grid gap-x-8 gap-y-1.5 border-t border-white/20 pt-4 text-xs text-bg/80 sm:grid-cols-2">
           {[
             "Remise de 10 % appliquée sur le total de votre devis.",
-            "Devis accepté et signé au plus tard le 31 décembre 2026.",
+            "Devis accepté, signé et acompte versé au plus tard le 31 décembre 2026.",
             "Valable sur les nouveaux devis, à Bourges et 30 km autour.",
             "Non cumulable avec une autre offre ou remise en cours.",
           ].map((c) => (
