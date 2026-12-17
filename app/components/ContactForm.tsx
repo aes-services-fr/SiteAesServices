@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { site } from "../lib/site";
 import { trackEvent } from "../lib/analytics";
+import { OFFRE_EVENT, OFFRE_ID, OFFRE_LABEL, hasOffre, setOffre } from "../lib/offre";
 
 type Status = "idle" | "loading" | "success" | "error";
 
@@ -11,7 +12,16 @@ type Status = "idle" | "loading" | "success" | "error";
 // falls back to a mailto: link, both work on a static export.
 export function ContactForm() {
   const [status, setStatus] = useState<Status>("idle");
+  const [offre, setOffreState] = useState(false);
   const formRef = useRef<HTMLFormElement>(null);
+
+  // Offre de fin d'année : activée par le clic sur le bouton du bandeau de l'offre.
+  useEffect(() => {
+    const sync = () => setOffreState(hasOffre());
+    sync();
+    window.addEventListener(OFFRE_EVENT, sync);
+    return () => window.removeEventListener(OFFRE_EVENT, sync);
+  }, []);
 
   // Pré-remplit le message avec l'estimation faite sur /estimation-devis/.
   useEffect(() => {
@@ -33,25 +43,28 @@ export function ContactForm() {
     const name = String(data.get("name") || "");
     const phone = String(data.get("phone") || "");
     const email = String(data.get("email") || "");
-    const message = String(data.get("message") || "");
+    const rawMessage = String(data.get("message") || "");
+    const message = offre ? `[${OFFRE_LABEL}, via le bouton de l'offre]\n${rawMessage}` : rawMessage;
+    const subjectTag = offre ? "[OFFRE -10 %] " : "";
 
     if (useApi) {
       e.preventDefault();
       if (data.get("botcheck")) return; // honeypot
       setStatus("loading");
-      trackEvent("quote_submit", { source: "contact_form" });
+      trackEvent("quote_submit", offre ? { source: "contact_form", offre: OFFRE_ID } : { source: "contact_form" });
       try {
         const res = await fetch("https://api.web3forms.com/submit", {
           method: "POST",
           headers: { "Content-Type": "application/json", Accept: "application/json" },
           body: JSON.stringify({
             access_key: site.formAccessKey,
-            subject: `Demande de devis, ${name || "site web"}`,
+            subject: `${subjectTag}Demande de devis, ${name || "site web"}`,
             from_name: `${site.name}, site web`,
             name,
             phone,
             email: email || "non renseigné",
             message,
+            offre: offre ? OFFRE_ID : "aucune",
           }),
         });
         setStatus(res.ok ? "success" : "error");
@@ -69,6 +82,7 @@ export function ContactForm() {
                   phone,
                   email,
                   message,
+                  offre: offre ? OFFRE_ID : "",
                   page: window.location.pathname,
                 }),
               }).catch(() => {});
@@ -77,6 +91,7 @@ export function ContactForm() {
             }
           }
           form.reset();
+          setOffre(false);
         }
       } catch {
         setStatus("error");
@@ -86,7 +101,7 @@ export function ContactForm() {
 
     // Fallback: mailto
     e.preventDefault();
-    const subject = `Demande de devis, ${name || "site web"}`;
+    const subject = `${subjectTag}Demande de devis, ${name || "site web"}`;
     const body = [
       `Nom : ${name}`,
       `Téléphone : ${phone}`,
@@ -95,7 +110,7 @@ export function ContactForm() {
       "Projet :",
       message,
     ].join("\n");
-    trackEvent("quote_submit", { source: "contact_form" });
+    trackEvent("quote_submit", offre ? { source: "contact_form", offre: OFFRE_ID } : { source: "contact_form" });
     setStatus("success");
     window.location.href = `mailto:${site.email}?subject=${encodeURIComponent(
       subject,
@@ -134,6 +149,18 @@ export function ContactForm() {
         className="hidden"
         aria-hidden
       />
+      {offre && (
+        <div className="flex items-center justify-between gap-3 rounded-xl bg-accent px-4 py-2.5 text-sm font-semibold text-white ring-2 ring-cta">
+          <span>🎄 Offre de fin d&apos;année : -10 % sur votre devis</span>
+          <button
+            type="button"
+            onClick={() => setOffre(false)}
+            className="shrink-0 text-xs font-medium text-white/80 underline hover:text-white"
+          >
+            Retirer
+          </button>
+        </div>
+      )}
       <div className="grid gap-3 sm:grid-cols-2">
         <input name="name" required placeholder="Votre nom *" className={field} />
         <input

@@ -18,6 +18,7 @@ export function BookingButton({
   withIcon = false,
   withArrow = false,
   className = "",
+  onClick,
 }: {
   source: string;
   action?: Action;
@@ -26,6 +27,7 @@ export function BookingButton({
   withIcon?: boolean;
   withArrow?: boolean;
   className?: string;
+  onClick?: () => void;
 }) {
   const styles: Record<Variant, string> = {
     primary:
@@ -80,7 +82,10 @@ export function BookingButton({
     <a
       href="#contact"
       className={cls}
-      onClick={() => trackEvent("cta_quote", { source })}
+      onClick={() => {
+        trackEvent("cta_quote", { source });
+        onClick?.();
+      }}
     >
       {inner}
     </a>
