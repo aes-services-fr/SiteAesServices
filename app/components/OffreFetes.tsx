@@ -1,5 +1,8 @@
+"use client";
+
 import { site } from "../lib/site";
 import { BookingButton } from "./BookingButton";
+import { setOffre } from "../lib/offre";
 import { SparkleIcon, CheckIcon } from "./icons";
 
 // Offre commerciale de fin d'année, juste sous la bannière principale.
@@ -34,7 +37,7 @@ export function OffreFetes() {
             </p>
 
             <div className="mt-5 flex flex-col justify-center gap-3 sm:flex-row lg:justify-start">
-              <BookingButton source="offre_fetes" action="form" variant="primary" withArrow>
+              <BookingButton source="offre_fetes" action="form" variant="primary" withArrow onClick={() => setOffre(true)}>
                 Demander mon devis avec -10&nbsp;%
               </BookingButton>
               <BookingButton
