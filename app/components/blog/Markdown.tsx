@@ -118,7 +118,7 @@ export function Markdown({ source }: { source: string }) {
             loading="lazy"
             className="max-h-[32rem] w-auto max-w-full"
           />
-          {img[1] && <figcaption className="bg-sage-soft px-5 py-3 text-sm text-ink-soft">{img[1]}</figcaption>}
+          {img[1] && <figcaption className="w-0 min-w-full bg-sage-soft px-5 py-3 text-sm text-ink-soft">{img[1]}</figcaption>}
         </figure>,
       );
       i++;
