@@ -26,7 +26,7 @@ export function Footer() {
           <img
             src={asset("/images/logo.png")}
             alt={`${site.name}, travaux de peinture`}
-            className="h-10 w-auto"
+            className="h-20 w-auto"
           />
           <p className="mt-3 max-w-sm text-sm text-ink-soft">
             Peinture intérieure et ratissage, pose de bandes à placo, pose de sol et projet déco
