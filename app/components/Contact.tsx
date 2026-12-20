@@ -18,7 +18,7 @@ export function Contact() {
   const waHref = `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(PREFILLED)}`;
 
   return (
-    <section id="contact" className="scroll-mt-20 bg-bg py-24">
+    <section id="contact" className="scroll-mt-28 bg-bg py-24">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <div className="mb-12 text-center">
           <h2 className="font-serif text-3xl font-bold text-ink sm:text-5xl">

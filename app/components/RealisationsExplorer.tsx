@@ -96,7 +96,7 @@ export function RealisationsExplorer() {
         <section
           key={c.id}
           id={c.id}
-          className={`scroll-mt-20 py-16 sm:py-20 ${idx % 2 === 0 ? "bg-bg" : "bg-sage-soft"}`}
+          className={`scroll-mt-28 py-16 sm:py-20 ${idx % 2 === 0 ? "bg-bg" : "bg-sage-soft"}`}
         >
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
             <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
