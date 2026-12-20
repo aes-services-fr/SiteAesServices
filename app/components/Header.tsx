@@ -57,7 +57,7 @@ export function Header({ home = true }: { home?: boolean } = {}) {
     <header className="sticky top-0 z-50 bg-white">
       <div
         className={`mx-auto flex max-w-6xl items-center justify-between px-4 transition-all duration-300 sm:px-6 ${
-          scrolled ? "h-[3.65rem]" : "h-[4.25rem]"
+          scrolled ? "h-[4.5rem]" : "h-[5.5rem]"
         }`}
       >
         <a href={home ? "#top" : "/"} aria-label={`${site.name}, accueil`} className="flex items-center">
@@ -65,7 +65,7 @@ export function Header({ home = true }: { home?: boolean } = {}) {
           <img
             src={asset("/images/logo.png")}
             alt={`${site.name}, travaux de peinture à ${site.city}`}
-            className={`w-auto transition-all duration-300 ${scrolled ? "h-8" : "h-9"}`}
+            className={`w-auto transition-all duration-300 ${scrolled ? "h-14" : "h-[4.5rem]"}`}
           />
         </a>
 

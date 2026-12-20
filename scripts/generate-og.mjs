@@ -13,7 +13,7 @@ const PUBLIC = path.join(ROOT, "public");
 // --- Brand (keep in sync with app/lib/site.ts) -----------------------------
 const BRAND = {
   name: "AES SERVICES",
-  tagline: "Peintre en bâtiment à Bourges",
+  tagline: "Travaux de peinture à Bourges",
   subline: "Devis gratuit · Bourges et 30 km alentour",
   bg: "#2c2e30", // charcoal (logo black)
   bgSoft: "#3a3d3f",
@@ -62,14 +62,20 @@ function ogOverlaySvg(rating, reviewCount) {
 }
 
 function iconSvg(size) {
-  const { bg, accent, ink } = BRAND;
-  const fs1 = Math.round(size * 0.64);
-  const dot = Math.round(size * 0.085);
   return `<svg width="${size}" height="${size}" viewBox="0 0 ${size} ${size}" xmlns="http://www.w3.org/2000/svg">
-  <rect width="${size}" height="${size}" rx="${Math.round(size * 0.22)}" fill="${bg}"/>
-  <text x="${size * 0.46}" y="${size * 0.54}" text-anchor="middle" dominant-baseline="central" font-family="Helvetica, Arial, sans-serif" font-size="${fs1}" font-weight="700" fill="${ink}">A</text>
-  <circle cx="${size * 0.72}" cy="${size * 0.66}" r="${dot}" fill="${accent}"/>
+  <rect width="${size}" height="${size}" rx="${Math.round(size * 0.22)}" fill="#ffffff"/>
 </svg>`;
+}
+
+// Icône : fond blanc arrondi + emblème « A » du logo centré.
+async function iconPng(size) {
+  const emblem = await sharp(path.join(PUBLIC, "images", "emblem.png"))
+    .resize({ width: Math.round(size * 0.78) })
+    .toBuffer();
+  return sharp(Buffer.from(iconSvg(size)))
+    .composite([{ input: emblem, gravity: "center" }])
+    .png()
+    .toBuffer();
 }
 
 async function readRating() {
@@ -112,18 +118,12 @@ async function main() {
     .toFile(path.join(PUBLIC, "og.jpg"));
   console.log("[generate-og] wrote public/og.jpg (1200×630, photo + logo)");
 
-  await sharp(Buffer.from(iconSvg(180)))
-    .png()
-    .toFile(path.join(PUBLIC, "apple-touch-icon.png"));
+  await fs.writeFile(path.join(PUBLIC, "apple-touch-icon.png"), await iconPng(180));
   console.log("[generate-og] wrote public/apple-touch-icon.png (180×180)");
 
-  await sharp(Buffer.from(iconSvg(32)))
-    .png()
-    .toFile(path.join(PUBLIC, "favicon-32.png"));
+  await fs.writeFile(path.join(PUBLIC, "favicon-32.png"), await iconPng(32));
   // icon.png is picked up by Next.js as a favicon source too.
-  await sharp(Buffer.from(iconSvg(512)))
-    .png()
-    .toFile(path.join(PUBLIC, "icon.png"));
+  await fs.writeFile(path.join(PUBLIC, "icon.png"), await iconPng(512));
   console.log("[generate-og] wrote public/favicon-32.png + public/icon.png");
 }
 
