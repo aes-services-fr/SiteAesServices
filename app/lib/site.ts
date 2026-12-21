@@ -289,7 +289,7 @@ export type ChantierVideo = {
 export const chantierVideos: ChantierVideo[] = [
   {
     src: "/videos/ratissage.mp4",
-    speed: 0.5,
+    speed: 0.35,
     services: ["ratissage-poncage"],
     city: "La Chapelle-Saint-Ursin",
     poster: "/videos/ratissage.jpg",
@@ -298,7 +298,7 @@ export const chantierVideos: ChantierVideo[] = [
   },
   {
     src: "/videos/poncage.mp4",
-    speed: 0.6,
+    speed: 0.4,
     services: ["ratissage-poncage"],
     city: "Morthomiers",
     poster: "/videos/poncage.jpg",
@@ -307,7 +307,7 @@ export const chantierVideos: ChantierVideo[] = [
   },
   {
     src: "/videos/jointage.mp4",
-    speed: 0.4,
+    speed: 0.28,
     services: ["bandes-placo"],
     city: "Marmagne",
     poster: "/videos/jointage.jpg",
@@ -316,7 +316,7 @@ export const chantierVideos: ChantierVideo[] = [
   },
   {
     src: "/videos/mise-en-couleur.mp4",
-    speed: 0.4,
+    speed: 0.28,
     services: ["mise-en-peinture", "decoration-couleur"],
     city: "Saint-Doulchard",
     poster: "/videos/mise-en-couleur.jpg",
@@ -325,7 +325,7 @@ export const chantierVideos: ChantierVideo[] = [
   },
   {
     src: "/videos/ratissage-piece.mp4",
-    speed: 0.5,
+    speed: 0.35,
     services: ["ratissage-poncage"],
     city: "Asnières-lès-Bourges",
     poster: "/videos/ratissage-piece.jpg",
@@ -334,7 +334,7 @@ export const chantierVideos: ChantierVideo[] = [
   },
   {
     src: "/videos/enduit-reprises.mp4",
-    speed: 0.5,
+    speed: 0.35,
     services: ["ratissage-poncage", "bandes-placo"],
     city: "Bourges",
     poster: "/videos/enduit-reprises.jpg",
@@ -343,7 +343,7 @@ export const chantierVideos: ChantierVideo[] = [
   },
   {
     src: "/videos/peinture-combles.mp4",
-    speed: 0.5,
+    speed: 0.35,
     services: ["mise-en-peinture", "decoration-couleur"],
     city: "Bourges",
     poster: "/videos/peinture-combles.jpg",
@@ -352,7 +352,7 @@ export const chantierVideos: ChantierVideo[] = [
   },
   {
     src: "/videos/peinture-porte.mp4",
-    speed: 0.7,
+    speed: 0.5,
     services: ["mise-en-peinture"],
     city: "Bourges",
     poster: "/videos/peinture-porte.jpg",
@@ -361,7 +361,7 @@ export const chantierVideos: ChantierVideo[] = [
   },
   {
     src: "/videos/pose-sol.mp4",
-    speed: 0.6,
+    speed: 0.4,
     services: ["pose-de-sol"],
     city: "Bourges",
     poster: "/videos/pose-sol.jpg",
@@ -370,7 +370,7 @@ export const chantierVideos: ChantierVideo[] = [
   },
   {
     src: "/videos/pose-sol-couloir.mp4",
-    speed: 0.6,
+    speed: 0.4,
     services: ["pose-de-sol"],
     city: "Bourges",
     poster: "/videos/pose-sol-couloir.jpg",
