@@ -11,8 +11,8 @@ import { BookingButton } from "./BookingButton";
 // avec uniquement le nom de la prestation. Un clic ouvre la page de la prestation.
 // Pas de vidéo pour une prestation = l'image fixe sert de pastille en attendant.
 // Fichiers : /public/videos/prestations/<id>.mp4 (+ .jpg pour l'image fixe).
-// Vitesse de lecture des pastilles (0.35 = environ trois fois plus lent que le fichier).
-const PASTILLE_SPEED = 0.35;
+// Vitesse de lecture des pastilles (0.25 = quatre fois plus lent que le fichier).
+const PASTILLE_SPEED = 0.25;
 
 const PASTILLES: Record<string, { video: boolean }> = {
   "mise-en-peinture": { video: true },
