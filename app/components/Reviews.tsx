@@ -43,11 +43,11 @@ function Card({ r }: { r: Review }) {
 
 // Reviews section on a full-width charcoal band (marks a section change), with
 // white review cards.
-export function Reviews() {
+export function Reviews({ bg = "bg-sage-soft" }: { bg?: string } = {}) {
   if (!site.google.hasReviews && reviews.length === 0) return null;
 
   return (
-    <section id="avis" className="bg-sage-soft py-20 text-ink">
+    <section id="avis" className={`${bg} py-20 text-ink`}>
       <div className="mx-auto max-w-6xl px-4 text-center sm:px-6">
         <div className="flex justify-center">
           <GoogleRating variant="light" />

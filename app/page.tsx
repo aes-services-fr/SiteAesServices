@@ -5,6 +5,7 @@ import { Services } from "./components/Services";
 import { BeforeAfter } from "./components/BeforeAfter";
 import { About } from "./components/About";
 import { ChantierVideos } from "./components/ChantierVideos";
+import { InstagramFeed } from "./components/InstagramFeed";
 import { Reviews } from "./components/Reviews";
 import { ServiceArea } from "./components/ServiceArea";
 import { Contact } from "./components/Contact";
@@ -29,6 +30,7 @@ export default function Home() {
         <Reveal><ServiceArea /></Reveal>
         <Reveal><About /></Reveal>
         <div className="bg-bg-soft"><Reveal><ChantierVideos /></Reveal></div>
+        <Reveal><InstagramFeed /></Reveal>
         <Reveal><Contact /></Reveal>
       </main>
       <Footer />

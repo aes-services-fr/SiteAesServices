@@ -7,10 +7,13 @@ import { pageSlugByService } from "../lib/pages-locales";
 import { asset } from "../lib/asset";
 import { BookingButton } from "./BookingButton";
 
-// Une pastille par prestation : vidéo de Sébastien au travail, en accéléré,
+// Une pastille par prestation : vidéo de Sébastien au travail, ralentie pour bien voir le geste,
 // avec uniquement le nom de la prestation. Un clic ouvre la page de la prestation.
 // Pas de vidéo pour une prestation = l'image fixe sert de pastille en attendant.
 // Fichiers : /public/videos/prestations/<id>.mp4 (+ .jpg pour l'image fixe).
+// Vitesse de lecture des pastilles (0.5 = deux fois plus lent que le fichier).
+const PASTILLE_SPEED = 0.5;
+
 const PASTILLES: Record<string, { video: boolean }> = {
   "mise-en-peinture": { video: true },
   "ratissage-poncage": { video: true },
@@ -65,6 +68,10 @@ export function Services() {
                   <video
                     ref={(el) => {
                       refs.current[i] = el;
+                      if (el) el.defaultPlaybackRate = PASTILLE_SPEED;
+                    }}
+                    onLoadedMetadata={(e) => {
+                      e.currentTarget.playbackRate = PASTILLE_SPEED;
                     }}
                     className="h-full w-full object-cover"
                     poster={poster}
