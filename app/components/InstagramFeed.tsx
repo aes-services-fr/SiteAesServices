@@ -69,7 +69,8 @@ export function InstagramFeed() {
           </p>
         </div>
 
-        <div className="mx-auto max-w-4xl rounded-[2rem] bg-white p-5 shadow-2xl shadow-accent/15 ring-1 ring-accent/10 sm:p-8">
+        <div className="mx-auto max-w-4xl rounded-[2.1rem] bg-gradient-to-br from-cta via-[#ffe08f] to-cta p-[3px] shadow-[0_20px_60px_-15px_rgba(245,167,33,0.6)]">
+        <div className="rounded-[2rem] bg-white p-5 sm:p-8">
           <div className="flex flex-col items-center gap-5 text-center sm:flex-row sm:text-left">
             <BrandAvatar network="instagram" size="h-24 w-24 sm:h-28 sm:w-28" alt="AES SERVICES sur Instagram" />
             <div className="min-w-0 flex-1">
@@ -138,6 +139,7 @@ export function InstagramFeed() {
               Voir toutes mes publications →
             </a>
           </div>
+        </div>
         </div>
       </div>
     </section>

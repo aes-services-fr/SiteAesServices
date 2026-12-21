@@ -66,7 +66,7 @@ export function ContactForm() {
             firstname,
             lastname,
             phone,
-            email: email || "non renseigné",
+            email,
             message,
             offre: offre ? OFFRE_ID : "aucune",
           }),
@@ -172,7 +172,7 @@ export function ContactForm() {
         <input name="lastname" required autoComplete="family-name" placeholder="Nom *" className={field} />
       </div>
       <div className="grid gap-3 sm:grid-cols-2">
-        <input name="email" type="email" autoComplete="email" placeholder="Email (optionnel)" className={field} />
+        <input name="email" type="email" required autoComplete="email" placeholder="Email *" className={field} />
         <input
           name="phone"
           type="tel"
