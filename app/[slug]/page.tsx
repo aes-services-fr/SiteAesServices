@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { site, beforeAfter, reviews, services } from "../lib/site";
+import { site, beforeAfter, services, chantierVideos } from "../lib/site";
 import { localPages } from "../lib/pages-locales";
 import { asset } from "../lib/asset";
 import { abs } from "../lib/seo";
@@ -13,8 +13,9 @@ import { WhatsAppButton } from "../components/WhatsAppButton";
 import { MobileStickyCta } from "../components/MobileStickyCta";
 import { GoogleRating } from "../components/GoogleRating";
 import { Decoration } from "../components/Decoration";
-import { CheckIcon, StarIcon } from "../components/icons";
-import { GoogleG } from "../components/GoogleG";
+import { CheckIcon } from "../components/icons";
+import { Reviews } from "../components/Reviews";
+import { ServiceVideos } from "../components/ServiceVideos";
 import { PhotoGallery } from "../components/PhotoGallery";
 import { Faq } from "../components/Faq";
 import { BeforeAfterSlider } from "../components/BeforeAfterSlider";
@@ -75,9 +76,9 @@ export default async function LocalPageRoute({
   const transformations = page.beforeAfter
     .map((k) => beforeAfter.find((b) => b.after.includes(k)))
     .filter((b): b is NonNullable<typeof b> => Boolean(b));
-  const picked = page.reviewAuthors
-    .map((a) => reviews.find((r) => r.author === a))
-    .filter((r): r is NonNullable<typeof r> => Boolean(r));
+  const clips = chantierVideos
+    .filter((v) => v.services.includes(page.serviceId))
+    .map(({ src, poster, label, city, alt, speed }) => ({ src, poster, label, city, alt, speed }));
   const others = localPages.filter((p) => p.slug !== page.slug);
 
   const jsonLd = [
@@ -298,6 +299,22 @@ export default async function LocalPageRoute({
           </section>
         )}
 
+        {/* Vidéos de chantier en lien avec la prestation */}
+        {clips.length > 0 && (
+          <section className="bg-sage-soft py-16 sm:py-20">
+            <div className="mx-auto max-w-6xl px-4 sm:px-6">
+              <h2 className="text-center font-serif text-3xl font-bold text-ink sm:text-4xl">
+                Le travail <span className="text-accent">en vidéo</span>
+              </h2>
+              <span aria-hidden className="mx-auto mt-4 block h-1 w-16 rounded-full bg-cta" />
+              <p className="mx-auto mt-4 max-w-xl text-center text-ink-soft">Des extraits de vrais chantiers, au rythme du geste.</p>
+              <div className="mt-10">
+                <ServiceVideos clips={clips} />
+              </div>
+            </div>
+          </section>
+        )}
+
         {/* Chantiers réels */}
         {photos.length > 0 && (
           <section className="bg-bg py-16 sm:py-20">
@@ -343,40 +360,8 @@ export default async function LocalPageRoute({
           </section>
         )}
 
-        {/* Avis */}
-        {picked.length > 0 && (
-          <section className="bg-bg py-16 sm:py-20">
-            <div className="mx-auto max-w-6xl px-4 sm:px-6">
-              <h2 className="text-center font-serif text-3xl font-bold text-ink sm:text-4xl">
-                Ce que disent <span className="text-accent">nos clients</span>
-              </h2>
-              <span aria-hidden className="mx-auto mt-4 block h-1 w-16 rounded-full bg-cta" />
-              <div className="mt-10 grid gap-6 md:grid-cols-3">
-                {picked.map((r) => (
-                  <blockquote key={r.author} className="flex flex-col rounded-3xl bg-white p-6 shadow-lg shadow-accent/10 ring-1 ring-accent/10">
-                    <div className="flex items-center justify-between gap-2">
-                      <span className="inline-flex items-center gap-2 rounded-full bg-bg-soft px-3 py-1.5 text-xs font-bold text-ink ring-1 ring-accent/15">
-                        <GoogleG className="h-4 w-4" /> Avis Google
-                      </span>
-                      <span className="flex gap-0.5 text-[#f5a623]">
-                        {Array.from({ length: r.rating }).map((_, j) => (
-                          <StarIcon key={j} className="text-sm" />
-                        ))}
-                      </span>
-                    </div>
-                    <p className="mt-4 flex-1 text-base leading-7 text-ink/85">“{r.text}”</p>
-                    <footer className="mt-4 flex items-center gap-3">
-                      <span className="flex h-10 w-10 items-center justify-center rounded-full bg-accent font-bold text-white">
-                        {r.author.charAt(0)}
-                      </span>
-                      <span className="font-semibold text-ink">{r.author}</span>
-                    </footer>
-                  </blockquote>
-                ))}
-              </div>
-            </div>
-          </section>
-        )}
+        {/* Avis : même présentation (Trustindex) que sur l'accueil */}
+        <Reviews bg="bg-bg" />
 
         {/* Fournisseurs partenaires */}
         {page.serviceId === "mise-en-peinture" && <Partenaires />}

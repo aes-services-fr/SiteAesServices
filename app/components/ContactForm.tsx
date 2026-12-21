@@ -40,7 +40,9 @@ export function ContactForm() {
   const onSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     const form = e.currentTarget;
     const data = new FormData(form);
-    const name = String(data.get("name") || "");
+    const firstname = String(data.get("firstname") || "").trim();
+    const lastname = String(data.get("lastname") || "").trim();
+    const name = `${firstname} ${lastname}`.trim();
     const phone = String(data.get("phone") || "");
     const email = String(data.get("email") || "");
     const rawMessage = String(data.get("message") || "");
@@ -61,6 +63,8 @@ export function ContactForm() {
             subject: `${subjectTag}Demande de devis, ${name || "site web"}`,
             from_name: `${site.name}, site web`,
             name,
+            firstname,
+            lastname,
             phone,
             email: email || "non renseigné",
             message,
@@ -79,6 +83,8 @@ export function ContactForm() {
                 keepalive: true,
                 body: new URLSearchParams({
                   name,
+                  firstname,
+                  lastname,
                   phone,
                   email,
                   message,
@@ -162,16 +168,20 @@ export function ContactForm() {
         </div>
       )}
       <div className="grid gap-3 sm:grid-cols-2">
-        <input name="name" required placeholder="Votre nom *" className={field} />
+        <input name="firstname" required autoComplete="given-name" placeholder="Prénom *" className={field} />
+        <input name="lastname" required autoComplete="family-name" placeholder="Nom *" className={field} />
+      </div>
+      <div className="grid gap-3 sm:grid-cols-2">
+        <input name="email" type="email" autoComplete="email" placeholder="Email (optionnel)" className={field} />
         <input
           name="phone"
           type="tel"
           required
+          autoComplete="tel"
           placeholder="Téléphone *"
           className={field}
         />
       </div>
-      <input name="email" type="email" placeholder="Email (optionnel)" className={field} />
       <textarea
         name="message"
         required

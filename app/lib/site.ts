@@ -138,6 +138,12 @@ export const site = {
     facebook: "https://www.facebook.com/profile.php?id=61570133319256",
   },
 
+  // --- Fil Instagram en direct (optionnel) ------------------------------------
+  // Identifiant d'un flux Behold (behold.so, gratuit : on connecte le compte Instagram
+  // et on copie l'identifiant du flux). Tant qu'il est vide, la section Instagram
+  // affiche une sélection de photos de chantier qui renvoie vers le compte.
+  instagramFeed: { beholdId: "" },
+
   // --- Prise de RDV ----------------------------------------------------------
   booking: {
     // Téléphone / WhatsApp en CTA principal + formulaire de devis (mailto).
@@ -274,6 +280,8 @@ export type ChantierVideo = {
   label: string; // libellé court affiché sur la vidéo
   city: string; // commune du chantier, affichée sous le libellé
   alt: string;
+  speed: number; // vitesse de lecture (1 = vitesse du fichier ; < 1 = ralenti, pour bien voir le geste)
+  services: string[]; // prestations auxquelles la vidéo se rapporte (pages prestations)
 };
 
 // Vidéos verticales (format réseaux sociaux) de Sébastien à l'œuvre. Lecture
@@ -281,6 +289,8 @@ export type ChantierVideo = {
 export const chantierVideos: ChantierVideo[] = [
   {
     src: "/videos/ratissage.mp4",
+    speed: 0.5,
+    services: ["ratissage-poncage"],
     city: "La Chapelle-Saint-Ursin",
     poster: "/videos/ratissage.jpg",
     label: "Ratissage",
@@ -288,6 +298,8 @@ export const chantierVideos: ChantierVideo[] = [
   },
   {
     src: "/videos/poncage.mp4",
+    speed: 0.6,
+    services: ["ratissage-poncage"],
     city: "Morthomiers",
     poster: "/videos/poncage.jpg",
     label: "Ponçage",
@@ -295,6 +307,8 @@ export const chantierVideos: ChantierVideo[] = [
   },
   {
     src: "/videos/jointage.mp4",
+    speed: 0.4,
+    services: ["bandes-placo"],
     city: "Marmagne",
     poster: "/videos/jointage.jpg",
     label: "Bandes & jointage",
@@ -302,6 +316,8 @@ export const chantierVideos: ChantierVideo[] = [
   },
   {
     src: "/videos/mise-en-couleur.mp4",
+    speed: 0.4,
+    services: ["mise-en-peinture", "decoration-couleur"],
     city: "Saint-Doulchard",
     poster: "/videos/mise-en-couleur.jpg",
     label: "Mise en couleur",
@@ -309,6 +325,8 @@ export const chantierVideos: ChantierVideo[] = [
   },
   {
     src: "/videos/ratissage-piece.mp4",
+    speed: 0.5,
+    services: ["ratissage-poncage"],
     city: "Asnières-lès-Bourges",
     poster: "/videos/ratissage-piece.jpg",
     label: "Ratissage d'une pièce",
@@ -316,6 +334,8 @@ export const chantierVideos: ChantierVideo[] = [
   },
   {
     src: "/videos/enduit-reprises.mp4",
+    speed: 0.5,
+    services: ["ratissage-poncage", "bandes-placo"],
     city: "Bourges",
     poster: "/videos/enduit-reprises.jpg",
     label: "Enduit & reprises",
@@ -323,6 +343,8 @@ export const chantierVideos: ChantierVideo[] = [
   },
   {
     src: "/videos/peinture-combles.mp4",
+    speed: 0.5,
+    services: ["mise-en-peinture", "decoration-couleur"],
     city: "Bourges",
     poster: "/videos/peinture-combles.jpg",
     label: "Peinture des combles",
@@ -330,6 +352,8 @@ export const chantierVideos: ChantierVideo[] = [
   },
   {
     src: "/videos/peinture-porte.mp4",
+    speed: 0.7,
+    services: ["mise-en-peinture"],
     city: "Bourges",
     poster: "/videos/peinture-porte.jpg",
     label: "Finition au laser",
@@ -337,6 +361,8 @@ export const chantierVideos: ChantierVideo[] = [
   },
   {
     src: "/videos/pose-sol.mp4",
+    speed: 0.6,
+    services: ["pose-de-sol"],
     city: "Bourges",
     poster: "/videos/pose-sol.jpg",
     label: "Pose de sol",
@@ -344,6 +370,8 @@ export const chantierVideos: ChantierVideo[] = [
   },
   {
     src: "/videos/pose-sol-couloir.mp4",
+    speed: 0.6,
+    services: ["pose-de-sol"],
     city: "Bourges",
     poster: "/videos/pose-sol-couloir.jpg",
     label: "Pose de sol (couloir)",

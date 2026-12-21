@@ -54,6 +54,10 @@ function VideoRow({ clips }: { clips: Clip[] }) {
               <video
                 ref={(el) => {
                   videoRefs.current[i] = el;
+                  if (el) el.defaultPlaybackRate = v.speed;
+                }}
+                onLoadedMetadata={(e) => {
+                  e.currentTarget.playbackRate = v.speed;
                 }}
                 className="h-full w-full object-cover"
                 poster={asset(v.poster)}

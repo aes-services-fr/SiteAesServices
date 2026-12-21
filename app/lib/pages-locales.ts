@@ -67,7 +67,7 @@ export const localPages: LocalPage[] = [
       alt: "Sébastien ratisse un mur à la lisseuse : passe d'enduit en cours, travaux de peinture à Bourges",
     },
     photos: ["IMG_2068", "IMG_7587", "IMG_7775", "52438BFC", "A2439E8A", "18729B2F"],
-    beforeAfter: ["041D4FBB", "818087FC", "5EAED12A", "AF7DE31D"],
+    beforeAfter: ["041D4FBB", "818087FC", "5EAED12A", "AF7DE31D", "324F4D3B", "90D8208C"],
     reviewAuthors: ["Laure", "Lilou", "Frédérique"],
     faqs: [
       {
@@ -286,7 +286,7 @@ export const localPages: LocalPage[] = [
       "chambre-bleue-arche-mur.jpg",
       "combles-velux-vert-fonce.jpg",
     ],
-    beforeAfter: [],
+    beforeAfter: ["ba-escalier-apres", "ba-combles-canape", "ba-combles-velux", "ba-porte-apres", "818087FC"],
     reviewAuthors: ["Alice", "Emma", "Caroline"],
     faqs: [
       {
@@ -336,7 +336,7 @@ export const localPages: LocalPage[] = [
     ],
     price: "Sur devis",
     photos: ["r46.jpg", "r51.jpg", "r54.jpg", "r49.jpg"],
-    beforeAfter: [],
+    beforeAfter: ["ba-escalier-apres", "ba-porte-apres"],
     reviewAuthors: [],
     faqs: [
       {
