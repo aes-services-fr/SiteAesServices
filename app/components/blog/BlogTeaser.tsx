@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { asset } from "../../lib/asset";
+import { Photo } from "../Photo";
 import { formatDate, getCategory, type BlogPost } from "../../lib/blog";
 
 // Encart « Le blog » de la page d'accueil : derniers articles, en second plan
@@ -22,9 +22,10 @@ export function BlogTeaser({ posts }: { posts: BlogPost[] }) {
           return (
             <li key={p.slug}>
               <Link href={`/blog/${p.slug}/`} className="group flex gap-3">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src={asset(p.image)}
+                <Photo
+                  src={p.image}
+                  sizes="80px"
+                  ratio={1}
                   alt={p.imageAlt}
                   loading="lazy"
                   className="h-20 w-20 shrink-0 rounded-xl object-cover"

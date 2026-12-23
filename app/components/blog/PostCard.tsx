@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { asset } from "../../lib/asset";
+import { Photo } from "../Photo";
 import { formatDate, getCategory, type BlogPost } from "../../lib/blog";
 
 // Carte article : photo en haut avec pastilles, corps blanc (titre, résumé), bouton orange.
@@ -13,9 +13,10 @@ export function PostCard({ post }: { post: BlogPost }) {
         className="absolute inset-0 z-20"
       />
       <div className="relative aspect-[4/3] overflow-hidden bg-accent">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src={asset(post.image)}
+        <Photo
+          src={post.image}
+          sizes="(min-width: 1152px) 370px, (min-width: 640px) 46vw, 92vw"
+          ratio={4 / 3}
           alt={post.imageAlt}
           loading="lazy"
           className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
@@ -58,9 +59,10 @@ export function FeaturedPost({ post }: { post: BlogPost }) {
         className="absolute inset-0 z-20"
       />
       <div className="relative min-h-[260px] overflow-hidden md:col-span-3">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src={asset(post.image)}
+        <Photo
+          src={post.image}
+          sizes="(min-width: 1152px) 690px, (min-width: 768px) 60vw, 92vw"
+          ratio={3 / 2}
           alt={post.imageAlt}
           className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
         />
