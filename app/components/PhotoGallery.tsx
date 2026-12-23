@@ -85,7 +85,7 @@ export function PhotoGallery({ photos }: { photos: GalleryPhoto[] }) {
           <button type="button" onClick={close} aria-label="Fermer" className="absolute right-4 top-4 flex h-11 w-11 items-center justify-center rounded-full bg-white/15 text-2xl text-white hover:bg-white/25">×</button>
           <button type="button" aria-label="Photo précédente" onClick={(e) => { e.stopPropagation(); step(-1); }} className="absolute left-3 top-1/2 flex h-12 w-12 -translate-y-1/2 items-center justify-center rounded-full bg-accent text-2xl text-white shadow-lg">‹</button>
           <button type="button" aria-label="Photo suivante" onClick={(e) => { e.stopPropagation(); step(1); }} className="absolute right-3 top-1/2 flex h-12 w-12 -translate-y-1/2 items-center justify-center rounded-full bg-accent text-2xl text-white shadow-lg">›</button>
-          <Photo src={cur.src} sizes="92vw" alt={cur.alt} onClick={(e) => e.stopPropagation()} className="max-h-[88vh] max-w-full rounded-2xl object-contain shadow-2xl" />
+          <Photo src={cur.src} sizes="92vw" alt={cur.alt} onClick={(e) => e.stopPropagation()} className="h-auto max-h-[88vh] w-auto max-w-full rounded-2xl object-contain shadow-2xl" />
         </div>
       )}
     </>

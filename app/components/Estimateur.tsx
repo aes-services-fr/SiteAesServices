@@ -50,6 +50,8 @@ const num = (v: string) => {
 };
 
 const eur = (n: number) => `${Math.round(n / 10) * 10} €`.replace(/\B(?=(\d{3})+(?!\d))/g, " ");
+// Un seul montant quand le tarif n'a pas de fourchette.
+const fourchette = (a: number, b: number) => (eur(a) === eur(b) ? eur(a) : `${eur(a)} à ${eur(b)}`);
 const txtM2 = (n: number) => `${Math.round(n * 10) / 10}`.replace(".", ",");
 
 const field =
@@ -111,7 +113,7 @@ export function Estimateur() {
           return `- ${r.type}${rooms.length > 1 ? ` ${i + 1}` : ""} : murs ${txtM2(num(r.murs))} m², plafond ${txtM2(num(r.plafond))} m², sol ${txtM2(num(r.sol))} m² → ${ts.join(", ") || "aucune prestation"}`;
         })
         .join("\n") +
-      `\nFourchette indiquée : ${eur(min)} à ${eur(max)} TTC.\nJe souhaite un devis officiel gratuit.`;
+      `\nEstimation indiquée : ${fourchette(min, max)} TTC.\nJe souhaite un devis officiel gratuit.`;
     setResult({ lines, min, max, summary });
     trackEvent("estimator_result", { value_min: Math.round(min), value_max: Math.round(max) });
   }
@@ -345,7 +347,7 @@ export function Estimateur() {
         <div className="rounded-3xl bg-gradient-to-br from-accent via-[#406a37] to-[#2f4d29] p-7 text-white shadow-2xl shadow-accent/30 sm:p-9" aria-live="polite">
           <p className="text-sm font-semibold uppercase tracking-wide text-cta">Votre estimation</p>
           <p className="mt-2 font-serif text-4xl font-bold text-white sm:text-5xl">
-            {eur(result.min)} à {eur(result.max)} <span className="text-lg font-semibold">TTC</span>
+            {fourchette(result.min, result.max)} <span className="text-lg font-semibold">TTC</span>
           </p>
           <p className="mt-1 text-sm text-white/80">
             Prestation de service (main d&apos;œuvre), TVA 10 % incluse. Ordre d&apos;idée uniquement.
@@ -362,7 +364,7 @@ export function Estimateur() {
                   </span>
                 </span>
                 <span className="font-semibold text-white">
-                  {eur(l.min * (1 + TVA))} à {eur(l.max * (1 + TVA))}
+                  {fourchette(l.min * (1 + TVA), l.max * (1 + TVA))}
                 </span>
               </li>
             ))}

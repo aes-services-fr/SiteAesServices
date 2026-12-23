@@ -7,13 +7,45 @@ import { OFFRE_EVENT, OFFRE_ID, OFFRE_LABEL, hasOffre, setOffre } from "../lib/o
 
 type Status = "idle" | "loading" | "success" | "error";
 
+// Un message par champ : dit quoi corriger, affiché juste sous le champ concerné.
+const FIELDS = ["firstname", "lastname", "email", "phone", "message"] as const;
+type FieldName = (typeof FIELDS)[number];
+type Errors = Partial<Record<FieldName, string>>;
+
+function check(name: FieldName, value: string): string | undefined {
+  const v = value.trim();
+  switch (name) {
+    case "firstname":
+      return v ? undefined : "Indiquez votre prénom.";
+    case "lastname":
+      return v ? undefined : "Indiquez votre nom.";
+    case "email":
+      return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)
+        ? undefined
+        : "Indiquez une adresse email complète, par exemple nom@exemple.fr.";
+    case "phone":
+      return v.replace(/\D/g, "").length >= 10
+        ? undefined
+        : "Indiquez un numéro de téléphone complet, par exemple 06 12 34 56 78.";
+    case "message":
+      return v ? undefined : "Décrivez votre projet en quelques mots.";
+  }
+}
+
 // Quote form. If a Web3Forms access key is configured, submissions are sent
 // straight to the painter's inbox via fetch (no mail app needed). Otherwise it
 // falls back to a mailto: link, both work on a static export.
 export function ContactForm() {
   const [status, setStatus] = useState<Status>("idle");
   const [offre, setOffreState] = useState(false);
+  const [errors, setErrors] = useState<Errors>({});
   const formRef = useRef<HTMLFormElement>(null);
+  const doneRef = useRef<HTMLDivElement>(null);
+
+  // Amène la confirmation sous les yeux du visiteur : le formulaire qu'elle remplace est plus haut.
+  useEffect(() => {
+    if (status === "success") doneRef.current?.focus();
+  }, [status]);
 
   // Offre de fin d'année : activée par le clic sur le bouton du bandeau de l'offre.
   useEffect(() => {
@@ -34,7 +66,10 @@ export function ContactForm() {
       try {
         const txt = sessionStorage.getItem("aes_estimation");
         const area = formRef.current?.elements.namedItem("message") as HTMLTextAreaElement | null;
-        if (txt && area) area.value = txt;
+        if (txt && area) {
+          area.value = txt;
+          setErrors((prev) => ({ ...prev, message: undefined }));
+        }
       } catch {}
     };
     window.addEventListener("aes-estimation", fill);
@@ -45,6 +80,20 @@ export function ContactForm() {
   const onSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     const form = e.currentTarget;
     const data = new FormData(form);
+
+    const found: Errors = {};
+    for (const name of FIELDS) {
+      const problem = check(name, String(data.get(name) || ""));
+      if (problem) found[name] = problem;
+    }
+    setErrors(found);
+    const first = FIELDS.find((name) => found[name]);
+    if (first) {
+      e.preventDefault();
+      (form.elements.namedItem(first) as HTMLElement | null)?.focus();
+      return;
+    }
+
     const firstname = String(data.get("firstname") || "").trim();
     const lastname = String(data.get("lastname") || "").trim();
     const name = `${firstname} ${lastname}`.trim();
@@ -130,11 +179,34 @@ export function ContactForm() {
 
   const label = "block text-sm font-semibold text-ink";
   const field =
-    "mt-1.5 w-full rounded-xl border border-line bg-white px-4 py-3 text-sm font-normal text-ink outline-none placeholder:text-muted focus:border-accent focus:ring-2 focus:ring-accent/20";
+    "mt-1.5 w-full rounded-xl border border-line bg-white px-4 py-3 text-sm font-normal text-ink outline-none placeholder:text-muted focus:border-accent focus:ring-2 focus:ring-accent/20 aria-[invalid=true]:border-red-600";
+
+  // Une fois l'erreur affichée, elle disparaît dès que le champ est bien rempli.
+  const control = (name: FieldName) => ({
+    name,
+    required: true,
+    className: field,
+    "aria-invalid": errors[name] ? true : undefined,
+    "aria-describedby": errors[name] ? `erreur-${name}` : undefined,
+    onChange: (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
+      if (errors[name]) setErrors({ ...errors, [name]: check(name, e.target.value) });
+    },
+  });
+  const problem = (name: FieldName) =>
+    errors[name] && (
+      <span id={`erreur-${name}`} className="mt-1.5 block text-sm font-medium text-red-700">
+        {errors[name]}
+      </span>
+    );
 
   if (status === "success") {
     return (
-      <div className="flex h-full flex-col items-center justify-center gap-3 py-8 text-center">
+      <div
+        ref={doneRef}
+        tabIndex={-1}
+        role="status"
+        className="flex h-full scroll-mt-40 flex-col items-center justify-center gap-3 py-8 text-center outline-none"
+      >
         <span className="flex h-12 w-12 items-center justify-center rounded-full bg-accent/15 text-2xl text-accent">
           ✓
         </span>
@@ -151,7 +223,7 @@ export function ContactForm() {
   }
 
   return (
-    <form ref={formRef} onSubmit={onSubmit} className="grid gap-4">
+    <form ref={formRef} onSubmit={onSubmit} noValidate className="grid gap-4">
       {/* Honeypot anti-spam */}
       <input
         type="checkbox"
@@ -176,30 +248,33 @@ export function ContactForm() {
       <div className="grid gap-4 sm:grid-cols-2">
         <label className={label}>
           Prénom *
-          <input name="firstname" required autoComplete="given-name" className={field} />
+          <input {...control("firstname")} autoComplete="given-name" />
+          {problem("firstname")}
         </label>
         <label className={label}>
           Nom *
-          <input name="lastname" required autoComplete="family-name" className={field} />
+          <input {...control("lastname")} autoComplete="family-name" />
+          {problem("lastname")}
         </label>
         <label className={label}>
           Email *
-          <input name="email" type="email" required autoComplete="email" className={field} />
+          <input {...control("email")} type="email" autoComplete="email" />
+          {problem("email")}
         </label>
         <label className={label}>
           Téléphone *
-          <input name="phone" type="tel" required autoComplete="tel" className={field} />
+          <input {...control("phone")} type="tel" autoComplete="tel" />
+          {problem("phone")}
         </label>
       </div>
       <label className={label}>
         Votre projet *
         <textarea
-          name="message"
-          required
+          {...control("message")}
           rows={4}
           placeholder="Pièces à peindre, surface, délai souhaité…"
-          className={field}
         />
+        {problem("message")}
       </label>
       <button
         type="submit"
@@ -209,8 +284,9 @@ export function ContactForm() {
         {status === "loading" ? "Envoi…" : "Envoyer ma demande de devis"}
       </button>
       {status === "error" && (
-        <p className="text-xs text-red-600">
-          Une erreur est survenue. Réessayez ou appelez-moi au {site.phoneDisplay}.
+        <p role="alert" className="rounded-xl bg-red-50 p-3 text-sm font-medium text-red-700">
+          Votre demande n&apos;est pas partie. Vérifiez votre connexion et réessayez, ou appelez-moi
+          au {site.phoneDisplay}.
         </p>
       )}
       <p className="text-xs text-muted">

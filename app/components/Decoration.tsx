@@ -9,7 +9,7 @@ const STEPS = [
   {
     icon: SparkleIcon,
     title: "Conseil déco",
-    text: "Nous définissons ensemble votre projet : l'ambiance, les couleurs et l'esprit de chaque pièce.",
+    text: "Je définis avec vous votre projet : l'ambiance, les couleurs et l'esprit de chaque pièce.",
   },
   {
     icon: PaletteIcon,
@@ -40,8 +40,8 @@ export function Decoration() {
           </h2>
           <p className="mt-3 text-ink-soft">
             En plus de la peinture, je propose un accompagnement en décoration
-            d&apos;intérieur avec ma décoratrice : une seule équipe, de
-            l&apos;idée jusqu&apos;aux travaux.
+            d&apos;intérieur avec ma décoratrice : un seul interlocuteur,
+            de l&apos;idée jusqu&apos;aux travaux.
           </p>
         </div>
 
