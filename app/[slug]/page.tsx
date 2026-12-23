@@ -8,6 +8,7 @@ import { abs } from "../lib/seo";
 import { Header } from "../components/Header";
 import { Footer } from "../components/Footer";
 import { Contact } from "../components/Contact";
+import type { Travaux } from "../components/ContactForm";
 import { BookingButton } from "../components/BookingButton";
 import { WhatsAppButton } from "../components/WhatsAppButton";
 import { MobileStickyCta } from "../components/MobileStickyCta";
@@ -23,6 +24,16 @@ import { photosForPage } from "../lib/service-photos";
 import { variantsByService, variantPhotos } from "../lib/service-variants";
 import { ServiceVariants } from "../components/ServiceVariants";
 import { Partenaires } from "../components/Partenaires";
+
+// Prestation de la page, déjà cochée dans le formulaire de devis.
+const TRAVAUX_PAR_PRESTATION: Record<string, Travaux> = {
+  "mise-en-peinture": "Peinture",
+  "ratissage-poncage": "Ratissage",
+  "bandes-placo": "Bandes à placo",
+  "pose-de-sol": "Pose de sol",
+  "decoration-couleur": "Projet déco",
+  "peinture-exterieure": "Extérieur",
+};
 
 // Pages statiques : seules les adresses listées existent, le reste renvoie 404.
 export const dynamicParams = false;
@@ -126,7 +137,7 @@ export default async function LocalPageRoute({
         <section className="relative overflow-hidden bg-gradient-to-br from-accent via-[#406a37] to-[#2f4d29] text-white">
           <div aria-hidden className="pointer-events-none absolute -right-24 -top-24 h-96 w-96 rounded-full bg-white/5" />
           <div aria-hidden className="pointer-events-none absolute -bottom-32 -left-20 h-96 w-96 rounded-full bg-cta/10" />
-          <div className="relative mx-auto grid max-w-6xl items-center gap-10 px-4 py-14 sm:px-6 sm:py-20 lg:grid-cols-[1.15fr_1fr]">
+          <div className="relative mx-auto grid max-w-6xl items-center gap-8 px-4 py-9 sm:px-6 sm:py-20 lg:grid-cols-[1.15fr_1fr]">
             <div>
               <span className="inline-block rounded-full bg-cta px-4 py-1.5 text-xs font-extrabold uppercase tracking-wide text-ink shadow-md">
                 {service?.title ?? "Prestation"}
@@ -162,7 +173,7 @@ export default async function LocalPageRoute({
                   sizes="(min-width: 1152px) 500px, (min-width: 480px) 448px, 92vw"
                   ratio={4 / 5}
                   alt={cover.alt}
-                  className="aspect-[4/5] w-full rounded-[2rem] object-cover shadow-2xl shadow-black/30 ring-4 ring-white/20"
+                  className="aspect-[4/3] w-full rounded-[2rem] object-cover sm:aspect-[4/5] shadow-2xl shadow-black/30 ring-4 ring-white/20"
                 />
                 {second && (
                   <>
@@ -185,18 +196,18 @@ export default async function LocalPageRoute({
 
         {/* Avantages */}
         <section className="bg-bg pt-10 sm:pt-14">
-          <ul className="mx-auto grid max-w-6xl gap-4 px-4 sm:grid-cols-2 sm:px-6 lg:grid-cols-4">
+          <ul className="mx-auto grid max-w-6xl grid-cols-2 gap-3 px-4 sm:gap-4 sm:px-6 lg:grid-cols-4">
             {[
-              { emoji: "👤", title: "Un seul intervenant", text: "Le même peintre du devis à la finition." },
+              { emoji: "👤", title: "Un seul interlocuteur", text: "Le même peintre du devis à la finition." },
               { emoji: "🧹", title: "Chantier propre", text: "Sols et mobilier protégés, nettoyage en fin de chantier." },
               { emoji: "⚡", title: "Devis sous 24 h", text: "Clair, détaillé, gratuit et sans engagement." },
               { emoji: "🛡️", title: "Assuré RC Pro", text: "Vous êtes couvert pendant toute l'intervention." },
             ].map((a) => (
               <li
                 key={a.title}
-                className="flex items-start gap-4 rounded-3xl bg-white p-5 shadow-lg shadow-accent/10 ring-1 ring-accent/10"
+                className="flex flex-col items-start gap-2 rounded-3xl bg-white p-4 shadow-lg sm:flex-row sm:gap-4 sm:p-5 shadow-accent/10 ring-1 ring-accent/10"
               >
-                <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-sage-soft text-2xl">
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl bg-sage-soft text-xl sm:h-12 sm:w-12 sm:text-2xl">
                   {a.emoji}
                 </span>
                 <span>
@@ -218,7 +229,7 @@ export default async function LocalPageRoute({
               <span aria-hidden className="mt-4 block h-1 w-16 rounded-full bg-cta" />
               <div className="mt-6 space-y-5">
                 {page.intro.map((t, i) => (
-                  <p key={i} className="max-w-prose text-lg leading-8 text-ink/85">
+                  <p key={i} className="max-w-prose text-[17px] leading-7 text-ink/85 sm:text-lg sm:leading-8">
                     {t}
                   </p>
                 ))}
@@ -233,7 +244,7 @@ export default async function LocalPageRoute({
               </p>
               <div className="mt-5">
                 <BookingButton source={`local_${page.slug}_price`} action="form" variant="primary" withArrow className="w-full">
-                  Obtenir mon devis
+                  Demander un devis gratuit
                 </BookingButton>
               </div>
             </aside>
@@ -244,9 +255,9 @@ export default async function LocalPageRoute({
               Dans quels cas <span className="text-accent">faire appel à moi ?</span>
             </h2>
             <span aria-hidden className="mx-auto mt-4 block h-1 w-16 rounded-full bg-cta" />
-            <ul className="mt-10 grid gap-4 sm:grid-cols-2">
+            <ul className="mt-7 grid gap-2.5 sm:mt-10 sm:grid-cols-2 sm:gap-4">
               {page.forWho.map((t) => (
-                <li key={t} className="flex items-center gap-4 rounded-3xl bg-white p-5 shadow-lg shadow-accent/10 ring-1 ring-accent/10">
+                <li key={t} className="flex items-center gap-3 rounded-3xl bg-white p-3.5 shadow-lg sm:gap-4 sm:p-5 shadow-accent/10 ring-1 ring-accent/10">
                   <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-sage-soft text-accent">
                     <CheckIcon className="text-xl" />
                   </span>
@@ -259,7 +270,7 @@ export default async function LocalPageRoute({
 
         {/* Variantes : pastilles cliquables avec photos */}
         {variants.length > 0 && (
-          <section className="bg-sage-soft py-16 sm:py-20">
+          <section className="bg-sage-soft py-11 sm:py-20">
             <div className="mx-auto max-w-5xl px-4 sm:px-6">
               <h2 className="text-center font-serif text-3xl font-bold text-ink sm:text-4xl">
                 Choisissez <span className="text-accent">votre cas</span>
@@ -280,7 +291,7 @@ export default async function LocalPageRoute({
 
         {/* Déroulé */}
         {page.serviceId !== "decoration-couleur" && (
-          <section className="bg-sage-soft py-16 sm:py-20">
+          <section className="bg-sage-soft py-11 sm:py-20">
             <div className="mx-auto max-w-6xl px-4 sm:px-6">
               <h2 className="text-center font-serif text-3xl font-bold text-ink sm:text-4xl">
                 Comment se déroule <span className="text-accent">le chantier</span>
@@ -303,7 +314,7 @@ export default async function LocalPageRoute({
 
         {/* Vidéos de chantier en lien avec la prestation */}
         {clips.length > 0 && (
-          <section className="bg-sage-soft py-16 sm:py-20">
+          <section className="bg-sage-soft py-11 sm:py-20">
             <div className="mx-auto max-w-6xl px-4 sm:px-6">
               <h2 className="text-center font-serif text-3xl font-bold text-ink sm:text-4xl">
                 Le travail <span className="text-accent">en vidéo</span>
@@ -319,7 +330,7 @@ export default async function LocalPageRoute({
 
         {/* Chantiers réels */}
         {photos.length > 0 && (
-          <section className="bg-bg py-16 sm:py-20">
+          <section className="bg-bg py-11 sm:py-20">
             <div className="mx-auto max-w-6xl px-4 sm:px-6">
               <h2 className="text-center font-serif text-3xl font-bold text-ink sm:text-4xl">
                 Mes <span className="text-accent">chantiers</span>
@@ -340,15 +351,15 @@ export default async function LocalPageRoute({
 
         {/* Avant / après */}
         {transformations.length > 0 && (
-          <section className="bg-sage-soft py-16 sm:py-20">
+          <section className="bg-sage-soft py-11 sm:py-20">
             <div className="mx-auto max-w-6xl px-4 sm:px-6">
               <h2 className="text-center font-serif text-3xl font-bold text-ink sm:text-4xl">
                 La transformation, <span className="text-accent">en images</span>
               </h2>
               <span aria-hidden className="mx-auto mt-4 block h-1 w-16 rounded-full bg-cta" />
               <div className="mt-10 grid gap-8 md:grid-cols-2">
-                {transformations.map((t) => (
-                  <figure key={t.after}>
+                {transformations.map((t, i) => (
+                  <figure key={t.after} className={i > 1 ? "hidden md:block" : undefined}>
                     <div className="rounded-3xl bg-cta p-[3px] shadow-xl shadow-accent/15">
                       <div className="overflow-hidden rounded-[1.4rem]">
                         <BeforeAfterSlider before={t.before} after={t.after} beforeAlt={t.beforeAlt} afterAlt={t.afterAlt} />
@@ -358,6 +369,13 @@ export default async function LocalPageRoute({
                   </figure>
                 ))}
               </div>
+              {transformations.length > 2 && (
+                <p className="mt-8 text-center md:hidden">
+                  <Link href="/realisations/#avant-apres" className="font-bold text-accent underline underline-offset-4">
+                    Voir les autres avant/après
+                  </Link>
+                </p>
+              )}
             </div>
           </section>
         )}
@@ -369,7 +387,7 @@ export default async function LocalPageRoute({
         {page.serviceId === "mise-en-peinture" && <Partenaires />}
 
         {/* FAQ */}
-        <section className="bg-sage-soft py-16 sm:py-20">
+        <section className="bg-sage-soft py-11 sm:py-20">
           <div className="mx-auto max-w-3xl px-4 sm:px-6">
             <h2 className="text-center font-serif text-3xl font-bold text-ink sm:text-4xl">
               Questions <span className="text-accent">fréquentes</span>
@@ -405,31 +423,31 @@ export default async function LocalPageRoute({
         </section>
 
         {/* Autres prestations */}
-        <section className="bg-bg py-16 sm:py-20">
+        <section className="bg-bg py-11 sm:py-20">
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
             <h2 className="text-center font-serif text-3xl font-bold text-ink sm:text-4xl">
               Mes autres <span className="text-accent">prestations</span>
             </h2>
             <span aria-hidden className="mx-auto mt-4 block h-1 w-16 rounded-full bg-cta" />
-            <ul className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            <ul className="mt-8 grid grid-cols-2 gap-3 sm:mt-10 sm:gap-5 lg:grid-cols-3">
               {others.map((o) => {
                 const c = o.heroPhoto ?? photosForPage(o, 1)[0];
                 return (
                   <li key={o.slug}>
                     <Link
                       href={`/${o.slug}/`}
-                      className="group relative block aspect-[4/3] overflow-hidden rounded-[2rem] bg-accent shadow-xl shadow-accent/20 ring-4 ring-white transition-all duration-300 hover:-translate-y-1 hover:ring-cta"
+                      className="group relative block aspect-[4/5] overflow-hidden rounded-3xl sm:aspect-[4/3] sm:rounded-[2rem] bg-accent shadow-xl shadow-accent/20 ring-4 ring-white transition-all duration-300 hover:-translate-y-1 hover:ring-cta"
                     >
                       {c && (
                         <Photo src={c.src} sizes="(min-width: 1152px) 360px, (min-width: 640px) 46vw, 92vw" ratio={4 / 3} alt="" loading="lazy" className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" />
                       )}
                       <span aria-hidden className="absolute inset-0 bg-gradient-to-t from-[#1b3417]/80 via-transparent to-[#1b3417]/20" />
-                      <span className="absolute left-4 top-4 rounded-full bg-cta px-3.5 py-1.5 text-[11px] font-extrabold uppercase tracking-wide text-ink shadow-md">
+                      <span className="absolute left-2 top-2 rounded-full bg-white px-3 py-1 text-xs font-bold text-ink shadow-md sm:left-4 sm:top-4">
                         {o.price}
                       </span>
-                      <span className="absolute inset-x-3 bottom-3 flex items-center justify-between gap-3 rounded-2xl bg-white/95 py-2.5 pl-4 pr-2.5 shadow-lg backdrop-blur-sm">
-                        <span className="font-serif text-base font-bold leading-tight text-accent sm:text-lg">{o.title}</span>
-                        <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-cta font-bold text-ink transition-transform group-hover:translate-x-1">→</span>
+                      <span className="absolute inset-x-2 bottom-2 flex items-center justify-between gap-3 rounded-2xl bg-white/95 px-3 py-2.5 sm:inset-x-3 sm:bottom-3 sm:pl-4 sm:pr-2.5 shadow-lg backdrop-blur-sm">
+                        <span className="font-serif text-[15px] font-bold leading-tight text-accent sm:text-lg">{o.title}</span>
+                        <span className="hidden h-10 w-10 shrink-0 items-center justify-center rounded-full bg-accent font-bold text-white transition-transform sm:flex group-hover:translate-x-1">→</span>
                       </span>
                     </Link>
                   </li>
@@ -439,7 +457,7 @@ export default async function LocalPageRoute({
           </div>
         </section>
 
-        <Contact />
+        <Contact travaux={TRAVAUX_PAR_PRESTATION[page.serviceId]} />
       </main>
       <Footer />
       <WhatsAppButton />

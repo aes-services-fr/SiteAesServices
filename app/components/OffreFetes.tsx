@@ -46,7 +46,7 @@ export function OffreFetes() {
             </h2>
             <p className="mt-3 max-w-2xl text-base text-bg/90 sm:text-lg">
               Profitez des fêtes pour lancer votre projet : peinture intérieure, ratissage, bandes à placo,
-              pose de sol ou déco complète. Devis gratuit sous 24&nbsp;h, un seul intervenant du début à la fin.
+              pose de sol ou déco complète. Devis gratuit sous 24&nbsp;h, un seul interlocuteur du début à la fin.
             </p>
 
             <div className="mt-5 flex flex-col justify-center gap-3 sm:flex-row lg:justify-start">

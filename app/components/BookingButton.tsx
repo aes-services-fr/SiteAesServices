@@ -19,6 +19,7 @@ export function BookingButton({
   withArrow = false,
   className = "",
   onClick,
+  href = "#contact",
 }: {
   source: string;
   action?: Action;
@@ -28,6 +29,7 @@ export function BookingButton({
   withArrow?: boolean;
   className?: string;
   onClick?: () => void;
+  href?: string; // action « form » seulement
 }) {
   const styles: Record<Variant, string> = {
     primary:
@@ -38,7 +40,7 @@ export function BookingButton({
   };
 
   const base =
-    "group inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent";
+    "group inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-[15px] font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent";
 
   const cls = `${base} ${styles[variant]} ${className}`;
 
@@ -80,7 +82,7 @@ export function BookingButton({
   // action === "form": smooth-scroll to the contact section.
   return (
     <a
-      href="#contact"
+      href={href}
       className={cls}
       onClick={() => {
         trackEvent("cta_quote", { source });

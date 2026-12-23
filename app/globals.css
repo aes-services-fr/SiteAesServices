@@ -17,7 +17,7 @@
   --color-sage: #a8cd9e;
   --color-sage-soft: #d8e9d1;
   --color-cta: #f5a721; /* couleur des boutons d'appel à l'action */
-  --color-muted: #8b908a;
+  --color-muted: #686d67; /* lisible sur blanc (WCAG AA) */
   --color-line: #e3e8df;
 
   /* Police Helvetica (comme le logo) sur tout le site. */
@@ -32,7 +32,12 @@
 html {
   scroll-behavior: smooth;
   /* offset for sticky header when jumping to anchors */
-  scroll-padding-top: 7.5rem;
+  scroll-padding-top: 6.5rem;
+}
+@media (min-width: 64rem) {
+  html {
+    scroll-padding-top: 7.5rem;
+  }
 }
 
 body {

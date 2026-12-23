@@ -5,6 +5,7 @@ import Link from "next/link";
 import { services } from "../lib/site";
 import { pageSlugByService } from "../lib/pages-locales";
 import { asset } from "../lib/asset";
+import { trackEvent } from "../lib/analytics";
 import { BookingButton } from "./BookingButton";
 
 // Une pastille par prestation : vidéo de Sébastien au travail, ralentie pour bien voir le geste,
@@ -44,7 +45,7 @@ export function Services() {
   }, []);
 
   return (
-    <section id="prestations" className="mx-auto max-w-6xl px-4 py-20 sm:px-6">
+    <section id="prestations" className="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20">
       <div className="mb-12 text-center">
         <h2 className="font-serif text-3xl font-bold text-ink sm:text-5xl">
           Découvrez <span className="text-accent">mes prestations</span>
@@ -111,9 +112,18 @@ export function Services() {
         <p className="font-serif text-xl font-bold sm:text-2xl">
           Un projet en tête ? Recevez votre devis gratuit.
         </p>
-        <BookingButton source="services_top" action="form" variant="primary" withArrow>
-          Demander un devis
-        </BookingButton>
+        <div className="flex flex-col items-center gap-3 sm:flex-row">
+          <BookingButton source="services_top" action="form" variant="primary" withArrow>
+            Demander un devis gratuit
+          </BookingButton>
+          <Link
+            href="/estimation-devis/"
+            onClick={() => trackEvent("estimator_promo_click")}
+            className="inline-flex items-center justify-center rounded-full px-6 py-3 text-[15px] font-semibold text-white ring-1 ring-white/50 transition-colors hover:bg-white/10"
+          >
+            Estimer mon budget en 2 minutes
+          </Link>
+        </div>
       </div>
     </section>
   );

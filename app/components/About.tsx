@@ -13,7 +13,7 @@ export function About() {
   ];
 
   return (
-    <section id="a-propos" className="bg-white py-24">
+    <section id="a-propos" className="overflow-hidden bg-bg py-16 sm:py-24">
       <div className="mx-auto grid max-w-6xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
         {/* Portrait de face */}
         <div className="relative mx-auto w-full max-w-sm lg:max-w-md">
@@ -73,7 +73,7 @@ export function About() {
 
           <div className="mt-9">
             <BookingButton source="about" action="form" variant="primary" withArrow>
-              Discuter de mon projet
+              Demander un devis gratuit
             </BookingButton>
           </div>
         </div>

@@ -1,7 +1,6 @@
 import { site } from "../lib/site";
-import { ContactForm } from "./ContactForm";
+import { ContactForm, type Travaux } from "./ContactForm";
 import { GoogleRating } from "./GoogleRating";
-import { BookingButton } from "./BookingButton";
 import { TrackedPhoneLink } from "./TrackedPhoneLink";
 import { PhoneIcon, WhatsAppIcon, MailIcon, MapPinIcon, ClockIcon } from "./icons";
 
@@ -14,13 +13,14 @@ const iconBox =
   "flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-cta text-ink shadow-md";
 
 // Contact : grand bloc en deux volets (coordonnées sur fond vert, formulaire sur fond blanc).
-export function Contact() {
+// `travaux` : prestation déjà cochée dans le formulaire (pages prestations).
+export function Contact({ travaux }: { travaux?: Travaux } = {}) {
   const waHref = `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(PREFILLED)}`;
 
   return (
-    <section id="contact" className="scroll-mt-28 bg-bg py-24">
+    <section id="contact" className="-scroll-mt-4 bg-bg py-14 sm:py-24">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <div className="mb-12 text-center">
+        <div className="mb-8 text-center sm:mb-12">
           <h2 className="font-serif text-3xl font-bold text-ink sm:text-5xl">
             Contactez-moi
           </h2>
@@ -47,7 +47,7 @@ export function Contact() {
                 <PhoneIcon className="text-xl" />
               </span>
               <span>
-                <span className="block text-xs text-white/70">Par téléphone</span>
+                <span className="block text-sm text-white/80">Par téléphone</span>
                 <span className="block text-lg font-bold">{site.phoneDisplay}</span>
               </span>
             </TrackedPhoneLink>
@@ -61,7 +61,7 @@ export function Contact() {
                   <WhatsAppIcon className="text-xl" />
                 </span>
                 <span>
-                  <span className="block text-xs text-white/70">Sur WhatsApp</span>
+                  <span className="block text-sm text-white/80">Sur WhatsApp</span>
                   <span className="block text-lg font-bold">Message direct</span>
                 </span>
               </a>
@@ -72,7 +72,7 @@ export function Contact() {
                 <MailIcon className="text-xl" />
               </span>
               <span className="min-w-0">
-                <span className="block text-xs text-white/70">Par email</span>
+                <span className="block text-sm text-white/80">Par email</span>
                 <span className="block break-words text-lg font-bold">{site.email}</span>
               </span>
             </a>
@@ -82,7 +82,7 @@ export function Contact() {
                 <MapPinIcon className="text-xl" />
               </span>
               <span>
-                <span className="block text-xs text-white/70">Secteur</span>
+                <span className="block text-sm text-white/80">Secteur</span>
                 <span className="block text-lg font-bold">
                   {site.address.city} et {site.radiusKm} km autour
                 </span>
@@ -94,24 +94,18 @@ export function Contact() {
                 <ClockIcon className="text-xl" />
               </span>
               <span>
-                <span className="block text-xs text-white/70">Horaires</span>
+                <span className="block text-sm text-white/80">Horaires</span>
                 <span className="block text-lg font-bold">{site.hours.display}</span>
               </span>
-            </div>
-
-            <div className="relative mt-1 sm:hidden">
-              <BookingButton source="final_cta" action="phone" withIcon className="w-full">
-                Appeler maintenant : {site.phoneDisplay}
-              </BookingButton>
             </div>
           </div>
 
           {/* Formulaire */}
-          <div className="bg-white p-6 sm:p-10">
+          <div id="formulaire-devis" className="order-first bg-white p-5 sm:p-10 lg:order-none">
             <h3 className="mb-6 font-serif text-2xl font-bold text-ink">
               Demandez votre devis gratuit
             </h3>
-            <ContactForm />
+            <ContactForm travaux={travaux} />
           </div>
         </div>
       </div>

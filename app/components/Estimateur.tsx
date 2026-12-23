@@ -55,7 +55,7 @@ const fourchette = (a: number, b: number) => (eur(a) === eur(b) ? eur(a) : `${eu
 const txtM2 = (n: number) => `${Math.round(n * 10) / 10}`.replace(".", ",");
 
 const field =
-  "w-full rounded-xl border border-line bg-white px-3 py-2.5 text-sm text-ink placeholder:text-ink-soft/60 focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/25";
+  "w-full rounded-xl border border-line bg-white px-3 py-2.5 text-base text-ink placeholder:text-ink-soft/60 focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/25";
 
 type Line = { room: string; task: string; surface: number; min: number; max: number };
 
@@ -391,9 +391,9 @@ export function Estimateur() {
               onClick={goToForm}
               className="rounded-full bg-cta px-6 py-3 text-sm font-semibold text-ink transition-colors hover:bg-[color-mix(in_srgb,var(--color-cta)_88%,black)]"
             >
-              Recevoir mon devis officiel gratuit
+              Demander un devis gratuit
             </button>
-            <a href={`tel:${site.phone}`} onClick={() => trackEvent("cta_call", { source: "estimateur" })} className="text-sm font-semibold text-accent underline">
+            <a href={`tel:${site.phone}`} onClick={() => trackEvent("cta_call", { source: "estimateur" })} className="py-2 text-base font-semibold text-white underline underline-offset-4">
               ou appelez-moi : {site.phoneDisplay}
             </a>
           </div>

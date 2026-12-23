@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { site } from "../lib/site";
+import { Header } from "../components/Header";
+import { Footer } from "../components/Footer";
 import { GA_ID } from "../lib/analytics";
 
 export const metadata: Metadata = {
@@ -20,17 +21,12 @@ function Field({ label, value }: { label: string; value: string }) {
 
 export default function MentionsLegales() {
   return (
-    <main className="mx-auto max-w-3xl px-6 py-16">
-      <Link
-        href="/"
-        className="text-sm text-accent underline-offset-4 hover:underline"
-      >
-        ← Retour à l&apos;accueil
-      </Link>
+    <>
+    <Header home={false} contact="/#contact" />
+    <main className="mx-auto max-w-3xl px-6 py-14">
+      <h1 className=" text-3xl font-bold text-ink">Mentions légales</h1>
 
-      <h1 className="mt-6 text-3xl font-bold text-ink">Mentions légales</h1>
-
-      <section className="mt-8 space-y-2 text-sm leading-relaxed">
+      <section className="mt-8 space-y-2 text-base leading-relaxed">
         <h2 className="text-xl font-semibold text-ink">Éditeur du site</h2>
         <Field label="Dénomination" value={`${site.legalName}, ${site.name}`} />
         <Field label="Forme juridique" value={site.legal.forme} />
@@ -51,7 +47,7 @@ export default function MentionsLegales() {
         </p>
       </section>
 
-      <section className="mt-8 space-y-2 text-sm leading-relaxed">
+      <section className="mt-8 space-y-2 text-base leading-relaxed">
         <h2 className="text-xl font-semibold text-ink">Hébergement</h2>
         <p className="text-ink-soft">
           Ce site est hébergé par GitHub Pages, GitHub Inc., 88 Colin P. Kelly
@@ -59,7 +55,7 @@ export default function MentionsLegales() {
         </p>
       </section>
 
-      <section className="mt-8 space-y-2 text-sm leading-relaxed">
+      <section className="mt-8 space-y-2 text-base leading-relaxed">
         <h2 className="text-xl font-semibold text-ink">Propriété intellectuelle</h2>
         <p className="text-ink-soft">
           L&apos;ensemble des contenus (textes, images, logo) présents sur ce
@@ -69,7 +65,7 @@ export default function MentionsLegales() {
       </section>
 
       {GA_ID && (
-        <section id="cookies" className="mt-8 scroll-mt-24 space-y-2 text-sm leading-relaxed">
+        <section id="cookies" className="mt-8 scroll-mt-24 space-y-2 text-base leading-relaxed">
           <h2 className="text-xl font-semibold text-ink">Cookies</h2>
           <p className="text-ink-soft">
             Ce site utilise des cookies de mesure d&apos;audience (Google
@@ -83,5 +79,7 @@ export default function MentionsLegales() {
         </section>
       )}
     </main>
+    <Footer />
+    </>
   );
 }

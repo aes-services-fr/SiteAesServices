@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { faqs, site } from "../lib/site";
+import { BookingButton } from "./BookingButton";
 import { ChevronDownIcon } from "./icons";
 
 const ICONS = ["💶", "🏠", "📍", "⏱️", "🎨", "📅", "🛡️", "✨"];
@@ -41,7 +42,7 @@ export function Faq({
             type="search"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="Cherchez un mot : prix, délai, matériaux…"
+            placeholder="Cherchez : prix, délai…"
             className="w-full rounded-full bg-transparent py-3.5 pl-14 pr-5 text-base text-ink placeholder:text-ink-soft/60 focus:outline-none"
           />
         </div>
@@ -109,18 +110,12 @@ export function Faq({
             Appelez-moi ou demandez votre devis gratuit : je vous réponds rapidement.
           </p>
           <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
-            <a
-              href={`tel:${site.phone}`}
-              className="rounded-full bg-cta px-7 py-3.5 text-sm font-bold text-ink transition-transform hover:scale-105"
-            >
-              📞 Appeler le {site.phoneDisplay}
-            </a>
-            <a
-              href="#contact"
-              className="rounded-full bg-white/10 px-7 py-3.5 text-sm font-bold text-white ring-1 ring-white/40 transition-colors hover:bg-white/20"
-            >
+            <BookingButton source="faq" action="form" withArrow>
               Demander un devis gratuit
-            </a>
+            </BookingButton>
+            <BookingButton source="faq" action="phone" variant="ghost" withIcon className="!text-white !ring-white/40 hover:!bg-white/10">
+              Appeler le {site.phoneDisplay}
+            </BookingButton>
           </div>
         </div>
         )}

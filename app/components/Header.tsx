@@ -20,7 +20,8 @@ const NAV = [
 const linkTo = (href: string, pre: string) =>
   href === "#contact" ? href : href.startsWith("/") ? asset(href) : `${pre}${href}`;
 
-export function Header({ home = true }: { home?: boolean } = {}) {
+// `contact` : où mène « Devis gratuit » sur une page sans formulaire.
+export function Header({ home = true, contact = "#contact" }: { home?: boolean; contact?: string } = {}) {
   const pre = home ? "" : "/";
   const [open, setOpen] = useState(false);
 
@@ -36,10 +37,10 @@ export function Header({ home = true }: { home?: boolean } = {}) {
     <div className="sticky top-0 z-50">
     {/* Liseré supérieur : adresse et horaires, toujours visible (fixé en haut avec l'en-tête) */}
     <div className="bg-gradient-to-r from-[#2f4d29] via-accent to-[#2f4d29] text-white">
-      <div className="mx-auto flex max-w-6xl items-center justify-between gap-x-6 gap-y-1 px-4 py-1.5 text-[11px] font-medium sm:px-6 sm:text-xs">
+      <div className="mx-auto flex max-w-6xl items-center justify-between gap-x-3 whitespace-nowrap px-4 py-1.5 text-[11px] font-medium sm:px-6 sm:text-xs">
         <span className="inline-flex items-center gap-1.5">
           <MapPinIcon className="text-sm text-cta" />
-          {site.address.postalCode} {site.address.city}
+          <span className="hidden sm:inline">{site.address.postalCode}</span> {site.address.city}
         </span>
         <span className="inline-flex items-center gap-1.5">
           <ClockIcon className="text-sm text-cta" />
@@ -49,13 +50,13 @@ export function Header({ home = true }: { home?: boolean } = {}) {
     </div>
     <header className="bg-white">
       {/* Hauteur fixe : un menu qui rétrécit au défilement décale la page et la fait trembler. */}
-      <div className="mx-auto flex h-[5.5rem] max-w-6xl items-center justify-between px-4 sm:px-6">
+      <div className="mx-auto flex h-16 lg:h-[5.5rem] max-w-6xl items-center justify-between px-4 sm:px-6">
         <a href={home ? "#top" : "/"} aria-label={`${site.name}, accueil`} className="flex items-center">
           <Photo
             src="/images/logo.png"
             sizes="170px"
             alt={`${site.name}, travaux de peinture à ${site.city}`}
-            className="h-[4.5rem] w-auto"
+            className="h-[3.25rem] w-auto lg:h-[4.5rem]"
           />
         </a>
 
@@ -80,8 +81,8 @@ export function Header({ home = true }: { home?: boolean } = {}) {
             <PhoneIcon className="text-base text-accent" />
             {site.phoneDisplay}
           </a>
-          <BookingButton source="header" action="form" withArrow>
-            Demander un devis
+          <BookingButton source="header" action="form" href={contact} withArrow>
+            Devis gratuit
           </BookingButton>
         </div>
 
@@ -90,7 +91,7 @@ export function Header({ home = true }: { home?: boolean } = {}) {
           href={`tel:${site.phone}`}
           onClick={() => trackEvent("cta_call", { source: "header_mobile" })}
           aria-label={`Appeler ${site.phoneDisplay}`}
-          className="flex h-10 items-center gap-1.5 rounded-full bg-cta px-3.5 text-sm font-semibold text-ink"
+          className="flex h-11 items-center gap-1.5 rounded-full px-3.5 text-sm font-semibold text-ink ring-2 ring-accent"
         >
           <PhoneIcon className="text-base" />
           Appeler
@@ -100,7 +101,7 @@ export function Header({ home = true }: { home?: boolean } = {}) {
           aria-label={open ? "Fermer le menu" : "Ouvrir le menu"}
           aria-expanded={open}
           onClick={() => setOpen((v) => !v)}
-          className="flex h-10 w-10 items-center justify-center rounded-lg text-ink"
+          className="flex h-11 w-11 items-center justify-center rounded-lg text-ink"
         >
           {open ? <CloseIcon className="text-2xl" /> : <MenuIcon className="text-2xl" />}
         </button>
@@ -122,16 +123,11 @@ export function Header({ home = true }: { home?: boolean } = {}) {
               </a>
             ))}
             <div className="flex flex-col gap-2 py-4">
-              <BookingButton
-                source="mobile_menu"
-                action="phone"
-                withIcon
-                variant="primary"
-              >
-                Appeler le {site.phoneDisplay}
+              <BookingButton source="mobile_menu" action="form" href={contact} onClick={() => setOpen(false)}>
+                Demander un devis gratuit
               </BookingButton>
-              <BookingButton source="mobile_menu" action="form" variant="ghost">
-                Demander un devis
+              <BookingButton source="mobile_menu" action="phone" withIcon variant="ghost">
+                Appeler le {site.phoneDisplay}
               </BookingButton>
             </div>
           </nav>
