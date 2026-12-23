@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { site, services } from "../../lib/site";
 import { pageSlugByService } from "../../lib/pages-locales";
-import { asset } from "../../lib/asset";
+import { Photo } from "../../components/Photo";
 import { abs } from "../../lib/seo";
 import { formatDate, getCategory, getPost, getPosts } from "../../lib/blog";
 import { Header } from "../../components/Header";
@@ -111,9 +111,9 @@ export default async function BlogPostPage({
       <main>
         {/* En-tête : photo plein cadre sous un voile vert */}
         <section className="relative isolate overflow-hidden bg-[#2f4d29] text-white">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src={asset(post.image)}
+          <Photo
+            src={post.image}
+            sizes="100vw"
             alt=""
             aria-hidden
             className="absolute inset-0 -z-20 h-full w-full object-cover"
