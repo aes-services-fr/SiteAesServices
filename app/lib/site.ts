@@ -156,10 +156,12 @@ export const site = {
   domain: "https://aes-services.fr",
 
   // --- Formulaire de devis ---------------------------------------------------
-  // Clé d'accès Web3Forms (publique). Vide => repli sur mailto.
+  // Clé d'accès Web3Forms (publique) : envoi de secours, utilisé seulement si Make ne répond pas.
+  // Vide => repli sur mailto.
   // À générer gratuitement sur https://web3forms.com (reçu par email).
   formAccessKey: "b3ab4d53-8446-45d7-8aa3-936a81b38ece",
-  // Webhook Make : reçoit chaque demande de devis pour envoyer le mail de confirmation au client
+  // Webhook Make : reçoit chaque demande de devis en premier (tableur, mail qui me prévient,
+  // confirmation au client).
   formWebhookUrl: "https://hook.eu2.make.com/e7bixse3fq5vwl6ngu0mm2st4ydhpm9c",
 
   // --- Analytics -------------------------------------------------------------
