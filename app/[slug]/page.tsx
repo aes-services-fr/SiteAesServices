@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { site, beforeAfter, services, chantierVideos } from "../lib/site";
 import { localPages } from "../lib/pages-locales";
-import { asset } from "../lib/asset";
+import { Photo } from "../components/Photo";
 import { abs } from "../lib/seo";
 import { Header } from "../components/Header";
 import { Footer } from "../components/Footer";
@@ -157,17 +157,19 @@ export default async function LocalPageRoute({
             </div>
             {cover && (
               <div className="relative mx-auto w-full max-w-md lg:max-w-none">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src={asset(cover.src)}
+                <Photo
+                  src={cover.src}
+                  sizes="(min-width: 1152px) 500px, (min-width: 480px) 448px, 92vw"
+                  ratio={4 / 5}
                   alt={cover.alt}
                   className="aspect-[4/5] w-full rounded-[2rem] object-cover shadow-2xl shadow-black/30 ring-4 ring-white/20"
                 />
                 {second && (
                   <>
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img
-                      src={asset(second.src)}
+                    <Photo
+                      src={second.src}
+                      sizes="144px"
+                      ratio={1}
                       alt={second.alt}
                       className="absolute -bottom-6 -left-4 hidden aspect-square w-36 rounded-3xl border-4 border-white object-cover shadow-xl sm:block"
                     />
@@ -211,7 +213,7 @@ export default async function LocalPageRoute({
           <div className="mx-auto grid max-w-6xl gap-10 px-4 sm:px-6 lg:grid-cols-[1.4fr_1fr]">
             <div>
               <h2 className="font-serif text-3xl font-bold text-ink sm:text-4xl">
-                Notre <span className="text-accent">savoir-faire</span>
+                Mon <span className="text-accent">savoir-faire</span>
               </h2>
               <span aria-hidden className="mt-4 block h-1 w-16 rounded-full bg-cta" />
               <div className="mt-6 space-y-5">
@@ -239,7 +241,7 @@ export default async function LocalPageRoute({
 
           <div className="mx-auto mt-16 max-w-6xl px-4 sm:px-6">
             <h2 className="text-center font-serif text-3xl font-bold text-ink sm:text-4xl">
-              Dans quels cas <span className="text-accent">faire appel à nous ?</span>
+              Dans quels cas <span className="text-accent">faire appel à moi ?</span>
             </h2>
             <span aria-hidden className="mx-auto mt-4 block h-1 w-16 rounded-full bg-cta" />
             <ul className="mt-10 grid gap-4 sm:grid-cols-2">
@@ -320,7 +322,7 @@ export default async function LocalPageRoute({
           <section className="bg-bg py-16 sm:py-20">
             <div className="mx-auto max-w-6xl px-4 sm:px-6">
               <h2 className="text-center font-serif text-3xl font-bold text-ink sm:text-4xl">
-                Nos <span className="text-accent">chantiers</span>
+                Mes <span className="text-accent">chantiers</span>
               </h2>
               <span aria-hidden className="mx-auto mt-4 block h-1 w-16 rounded-full bg-cta" />
               <p className="mx-auto mt-4 max-w-xl text-center text-ink-soft">Faites glisser les photos sur le côté, cliquez pour agrandir.</p>
@@ -329,7 +331,7 @@ export default async function LocalPageRoute({
               </div>
               <div className="mt-10 text-center">
                 <Link href="/realisations/" className="inline-block rounded-full bg-accent px-7 py-3.5 text-sm font-bold text-white shadow-md shadow-accent/30 transition-transform hover:scale-105">
-                  Voir toutes nos réalisations →
+                  Voir toutes mes réalisations →
                 </Link>
               </div>
             </div>
@@ -387,7 +389,7 @@ export default async function LocalPageRoute({
             </h2>
             <span aria-hidden className="mx-auto mt-4 block h-1 w-16 rounded-full bg-cta" />
             <p className="mx-auto mt-5 max-w-2xl text-lg text-white/90">
-              Basés à {site.address.city}, nous intervenons à {site.city} et dans un rayon de {site.radiusKm} km.
+              Installé à {site.address.city}, j'interviens à {site.city} et dans un rayon de {site.radiusKm} km.
             </p>
             <ul className="mt-8 flex flex-wrap justify-center gap-2.5">
               {site.areas.map((a) => (
@@ -397,7 +399,7 @@ export default async function LocalPageRoute({
               ))}
             </ul>
             <p className="mt-6 text-sm text-white/75">
-              Votre commune n&apos;est pas dans la liste ? Contactez-nous, nous étudions chaque demande.
+              Votre commune n&apos;est pas dans la liste ? Contactez-moi, j'étudie chaque demande.
             </p>
           </div>
         </section>
@@ -406,7 +408,7 @@ export default async function LocalPageRoute({
         <section className="bg-bg py-16 sm:py-20">
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
             <h2 className="text-center font-serif text-3xl font-bold text-ink sm:text-4xl">
-              Nos autres <span className="text-accent">prestations</span>
+              Mes autres <span className="text-accent">prestations</span>
             </h2>
             <span aria-hidden className="mx-auto mt-4 block h-1 w-16 rounded-full bg-cta" />
             <ul className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
@@ -419,8 +421,7 @@ export default async function LocalPageRoute({
                       className="group relative block aspect-[4/3] overflow-hidden rounded-[2rem] bg-accent shadow-xl shadow-accent/20 ring-4 ring-white transition-all duration-300 hover:-translate-y-1 hover:ring-cta"
                     >
                       {c && (
-                        // eslint-disable-next-line @next/next/no-img-element
-                        <img src={asset(c.src)} alt="" loading="lazy" className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" />
+                        <Photo src={c.src} sizes="(min-width: 1152px) 360px, (min-width: 640px) 46vw, 92vw" ratio={4 / 3} alt="" loading="lazy" className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" />
                       )}
                       <span aria-hidden className="absolute inset-0 bg-gradient-to-t from-[#1b3417]/80 via-transparent to-[#1b3417]/20" />
                       <span className="absolute left-4 top-4 rounded-full bg-cta px-3.5 py-1.5 text-[11px] font-extrabold uppercase tracking-wide text-ink shadow-md">
