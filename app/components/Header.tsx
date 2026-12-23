@@ -147,8 +147,7 @@ export function Header({ home = true }: { home?: boolean } = {}) {
           </nav>
         </div>
       )}
-      {/* Trait fin puis petit liseré blanc avant la bannière */}
-      <div aria-hidden className="h-px w-full bg-accent/40" />
+      {/* Petit liseré blanc avant la bannière */}
       <div aria-hidden className="h-3 w-full bg-white" />
     </header>
     </div>
