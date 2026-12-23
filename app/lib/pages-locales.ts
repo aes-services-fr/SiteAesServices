@@ -334,7 +334,7 @@ export const localPages: LocalPage[] = [
         text: "Contrôle final de la pièce, avec une cohérence entre le sol et la peinture des murs.",
       },
     ],
-    price: "Sur devis",
+    price: "À partir de 50 €/m²",
     photos: ["r46.jpg", "r51.jpg", "r54.jpg", "r49.jpg"],
     beforeAfter: ["ba-escalier-apres", "ba-porte-apres"],
     reviewAuthors: [],
