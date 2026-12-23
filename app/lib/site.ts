@@ -9,6 +9,7 @@ import googleRating from "./google-rating.json";
 import galleryData from "../../content/realisations.json";
 import beforeAfterData from "../../content/transformations.json";
 import reviewsData from "../../content/avis.json";
+import googleReviewsData from "../../content/avis-google.json";
 
 
 export type Service = {
@@ -50,6 +51,8 @@ export type Review = {
   rating: number;
   text: string;
 };
+
+export type GoogleReview = Review & { date: string }; // AAAA-MM-JJ
 
 
 
@@ -123,8 +126,8 @@ export const site = {
 
   // --- Widget d'avis Trustindex ---------------------------------------------
   // Identifiant du widget (voir trustindex.io > Widgets > Intégrer). Tant qu'il est
-  // vide, la section Avis affiche les avis de content/avis.json.
-  trustindex: { widgetId: "ea143d587f9e977bab369474f0a" },
+  // vide, la section Avis affiche les avis de content/avis-google.json.
+  trustindex: { widgetId: "" },
 
   // --- Certifications / assurances -------------------------------------------
   certifications: ["Assurance RC Pro"] as string[], // assurances à afficher
@@ -411,3 +414,7 @@ export const faqs: Faq[] = [
 
 // Contenu éditable par le client via le CMS → content/avis.json
 export const reviews: Review[] = reviewsData as Review[];
+
+// Avis affichés aux visiteurs, textes exacts de Google, du plus récent au plus ancien.
+// `reviews` ci-dessus reste réservé aux données lues par Google (JsonLd).
+export const googleReviews: GoogleReview[] = googleReviewsData;
