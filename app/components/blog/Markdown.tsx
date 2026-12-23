@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import Link from "next/link";
 import { Photo } from "../Photo";
+import { typo } from "../../lib/typo";
 
 // Rendu minimal du Markdown des articles : titres (##, ###), paragraphes,
 // listes (- ou 1.), citations (>), images (![alt](/chemin)), gras, italique et
@@ -25,7 +26,8 @@ export function extractHeadings(source: string): { id: string; text: string }[] 
     .map((m) => ({ id: slugify(m[1]), text: m[1].replace(/\*+/g, "").trim() }));
 }
 
-function inline(text: string, keyBase: string): ReactNode[] {
+function inline(brut: string, keyBase: string): ReactNode[] {
+  const text = typo(brut);
   const out: ReactNode[] = [];
   const re = /(\*\*[^*]+\*\*|\*[^*\s][^*]*\*|\[[^\]]+\]\([^)\s]+\))/g;
   let last = 0;
@@ -89,12 +91,12 @@ export function Markdown({ source }: { source: string }) {
           <h2
             key={k++}
             id={slugify(text)}
-            className="mt-14 scroll-mt-24 border-l-[6px] border-cta pl-4 font-serif text-2xl font-bold leading-snug text-accent sm:text-3xl"
+            className="mt-16 scroll-mt-24 text-3xl font-bold leading-[1.12] text-ink sm:text-4xl"
           >
             {inline(text, `h${k}`)}
           </h2>
         ) : (
-          <h3 key={k++} className="mt-9 font-serif text-xl font-bold leading-snug text-ink sm:text-2xl">
+          <h3 key={k++} className="mt-10 text-2xl font-bold leading-snug text-ink">
             {inline(text, `h${k}`)}
           </h3>
         ),
@@ -109,16 +111,16 @@ export function Markdown({ source }: { source: string }) {
       blocks.push(
         <figure
           key={k++}
-          className="mx-auto my-10 w-fit max-w-full overflow-hidden rounded-3xl bg-white shadow-xl shadow-accent/15 ring-1 ring-accent/10"
+          className="mx-auto my-12 w-fit max-w-full"
         >
           <Photo
             src={img[2]}
             sizes="(min-width: 768px) 700px, 92vw"
             alt={img[1]}
             loading="lazy"
-            className="max-h-[32rem] w-auto max-w-full"
+            className="max-h-[38rem] w-auto max-w-full rounded-3xl"
           />
-          {img[1] && <figcaption className="w-0 min-w-full bg-sage-soft px-5 py-3 text-sm text-ink-soft">{img[1]}</figcaption>}
+          {img[1] && <figcaption className="mt-3 w-0 min-w-full text-center text-base text-ink-soft">{img[1]}</figcaption>}
         </figure>,
       );
       i++;
@@ -140,7 +142,7 @@ export function Markdown({ source }: { source: string }) {
       blocks.push(
         <Tag
           key={k++}
-          className={`my-6 space-y-3 rounded-3xl bg-sage-soft/60 py-5 pl-10 pr-6 text-[1.0625rem] leading-8 text-ink ${
+          className={`my-6 space-y-3 pl-6 text-lg leading-relaxed text-ink-soft sm:text-xl sm:leading-relaxed ${
             ordered ? "list-decimal" : "list-disc"
           } marker:font-bold marker:text-accent`}
         >
@@ -164,7 +166,7 @@ export function Markdown({ source }: { source: string }) {
       blocks.push(
         <aside
           key={k++}
-          className="my-10 rounded-3xl border-l-8 border-cta bg-gradient-to-br from-sage-soft to-white px-6 py-5 text-lg font-medium leading-8 text-ink shadow-md shadow-accent/10"
+          className="my-12 rounded-3xl bg-bg p-6 text-xl font-medium leading-snug text-ink sm:p-9 sm:text-2xl sm:leading-snug"
         >
           {inline(quote.join(" "), `q${k}`)}
         </aside>,
@@ -186,11 +188,11 @@ export function Markdown({ source }: { source: string }) {
       i++;
     }
     blocks.push(
-      <p key={k++} className="my-6 text-[1.0625rem] leading-8 text-ink/85 sm:text-lg sm:leading-9">
+      <p key={k++} className="my-6 text-lg leading-relaxed text-ink-soft sm:text-xl sm:leading-relaxed">
         {inline(para.join(" "), `p${k}`)}
       </p>,
     );
   }
 
-  return <div>{blocks}</div>;
+  return <div className="mt-12">{blocks}</div>;
 }

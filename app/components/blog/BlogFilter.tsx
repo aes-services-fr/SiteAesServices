@@ -7,7 +7,7 @@ import { ChevronDownIcon } from "../icons";
 type Item = { id: string; label: string; count: number };
 
 // Menu du blog : « Toutes les prestations » + une entrée par prestation.
-// Grand écran : pastilles cliquables. Mobile : liste déroulante.
+// Grand écran : boutons. Mobile : liste déroulante.
 export function BlogFilter({
   categories,
   total,
@@ -20,19 +20,9 @@ export function BlogFilter({
   const router = useRouter();
   const href = (id?: string) => (id ? `/blog/categorie/${id}/` : "/blog/");
 
-  const icons: Record<string, string> = {
-    "mise-en-peinture": "🎨",
-    "ratissage-poncage": "🧱",
-    "bandes-a-placo": "📐",
-    "projet-deco-complet": "✨",
-    "pose-de-sol": "🪵",
-    "facade-et-volets": "🏡",
-  };
   const chip = (isActive: boolean) =>
-    `inline-flex items-center gap-2 rounded-full px-5 py-3 text-sm font-bold transition-all duration-300 ${
-      isActive
-        ? "-translate-y-0.5 scale-105 bg-gradient-to-r from-accent to-[#5d8a4f] text-white shadow-xl shadow-accent/35 ring-2 ring-cta"
-        : "bg-white text-ink shadow-md shadow-accent/10 ring-1 ring-accent/20 hover:-translate-y-1 hover:bg-sage-soft hover:shadow-lg"
+    `inline-flex min-h-12 items-center rounded-full px-6 text-base font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent ${
+      isActive ? "bg-accent text-white" : "bg-bg text-ink hover:bg-accent-soft"
     }`;
 
   return (
@@ -46,7 +36,7 @@ export function BlogFilter({
           id="blog-prestation"
           value={active ?? ""}
           onChange={(e) => router.push(href(e.target.value || undefined))}
-          className="w-full appearance-none rounded-xl border border-line bg-white px-4 py-3 pr-10 text-sm font-semibold text-ink"
+          className="min-h-14 w-full appearance-none rounded-full border border-[#aab3a5] bg-white px-6 pr-12 text-lg font-semibold text-ink focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/20"
         >
           <option value="">Toutes les prestations ({total})</option>
           {categories.map((c) => (
@@ -55,13 +45,12 @@ export function BlogFilter({
             </option>
           ))}
         </select>
-        <ChevronDownIcon className="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-ink-soft" />
+        <ChevronDownIcon className="pointer-events-none absolute right-5 top-1/2 -translate-y-1/2 text-xl text-accent" />
       </div>
 
       {/* Grand écran : pastilles */}
       <nav aria-label="Prestations" className="hidden flex-wrap justify-center gap-3 sm:flex">
         <Link href={href()} className={chip(!active)} aria-current={!active ? "page" : undefined}>
-          <span aria-hidden className="text-lg">📚</span>
           Toutes les prestations
         </Link>
         {categories.map((c) => (
@@ -71,15 +60,7 @@ export function BlogFilter({
             className={chip(active === c.id)}
             aria-current={active === c.id ? "page" : undefined}
           >
-            <span aria-hidden className="text-lg">{icons[c.id] ?? "🖌️"}</span>
-            {c.label}
-            <span
-              className={`flex h-6 min-w-6 items-center justify-center rounded-full px-1.5 text-xs font-extrabold ${
-                active === c.id ? "bg-cta text-ink" : "bg-sage-soft text-accent"
-              }`}
-            >
-              {c.count}
-            </span>
+            {c.label} ({c.count})
           </Link>
         ))}
       </nav>
