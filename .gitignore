@@ -34,3 +34,6 @@ next-env.d.ts
 # python cache from skills
 __pycache__/
 *.pyc
+
+# versions légères des photos, produites à chaque construction du site
+/public/images/_web/
