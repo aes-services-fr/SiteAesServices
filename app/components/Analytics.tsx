@@ -60,29 +60,29 @@ export function Analytics() {
   if (!visible) return null;
 
   return (
-    <div className="fixed inset-x-2 bottom-2 z-50 mx-auto max-w-xl rounded-2xl border border-line bg-white p-3 shadow-xl sm:inset-x-auto sm:bottom-4 sm:left-1/2 sm:-translate-x-1/2 sm:p-4 max-lg:bottom-[calc(5rem+env(safe-area-inset-bottom))]">
-      <p className="text-xs text-ink sm:text-sm">
+    <div className="fixed inset-x-2 bottom-2 z-50 mx-auto max-w-xl rounded-3xl bg-white p-5 shadow-[0_8px_40px_rgba(44,46,48,0.16)] sm:inset-x-auto sm:bottom-4 sm:left-1/2 sm:-translate-x-1/2 sm:p-6 max-lg:bottom-[calc(5rem+env(safe-area-inset-bottom))]">
+      <p className="text-base leading-snug text-ink">
         Cookies de mesure d&apos;audience (Google Analytics) pour améliorer le
         site.{" "}
         <Link
           href="/mentions-legales/#cookies"
-          className="text-muted underline underline-offset-2"
+          className="font-semibold text-accent underline-offset-4 hover:underline"
         >
           En savoir plus
         </Link>
       </p>
-      <div className="mt-2 flex gap-2 sm:justify-end">
+      <div className="mt-4 flex gap-2 sm:justify-end">
         <button
           type="button"
           onClick={() => choose("denied")}
-          className="flex-1 rounded-full px-4 py-2 text-sm font-semibold text-ink ring-1 ring-line hover:bg-bg-soft sm:flex-none sm:px-5"
+          className="min-h-12 flex-1 rounded-full bg-bg px-4 text-base font-semibold text-ink hover:bg-accent-soft sm:flex-none sm:px-5"
         >
           Refuser
         </button>
         <button
           type="button"
           onClick={() => choose("granted")}
-          className="flex-1 rounded-full bg-accent px-4 py-2 text-sm font-semibold text-white hover:bg-[color-mix(in_srgb,var(--color-accent)_88%,black)] sm:flex-none sm:px-5"
+          className="min-h-12 flex-1 rounded-full bg-accent px-4 text-base font-semibold text-white hover:bg-[color-mix(in_srgb,var(--color-accent)_88%,black)] sm:flex-none sm:px-5"
         >
           Accepter
         </button>

@@ -34,7 +34,7 @@ export function EstimatorPromo() {
       <Link
         href="/estimation-devis/"
         onClick={() => trackEvent("estimator_promo_click")}
-        className="relative mt-5 inline-flex items-center gap-2 rounded-full bg-cta px-5 py-2.5 text-sm font-semibold text-ink transition-colors hover:bg-[color-mix(in_srgb,var(--color-cta)_88%,black)]"
+        className="relative mt-5 inline-flex items-center gap-2 rounded-full bg-cta px-5 py-2.5 text-sm font-semibold text-noir transition-colors hover:bg-[color-mix(in_srgb,var(--color-cta)_88%,black)]"
       >
         Estimer mon devis
         <span aria-hidden>→</span>

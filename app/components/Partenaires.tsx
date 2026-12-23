@@ -1,6 +1,7 @@
 import { asset } from "../lib/asset";
+import { Bloc } from "./Bloc";
 
-// Fournisseurs partenaires : pastilles avec logo (ou nom de marque en attendant le fichier logo).
+// Fournisseurs partenaires : grande vignette avec logo (ou nom de marque en attendant le fichier logo).
 type Partenaire = {
   nom: string;
   logo?: string; // s'affiche à la place du nom stylisé
@@ -32,47 +33,29 @@ const partenaires: Partenaire[] = [
 
 export function Partenaires() {
   return (
-    <section className="border-y border-accent/10 bg-white py-11 sm:py-20">
-      <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <h2 className="text-center font-serif text-3xl font-bold text-ink sm:text-4xl">
-          Mes fournisseurs <span className="text-accent">partenaires</span>
-        </h2>
-        <span aria-hidden className="mx-auto mt-4 block h-1 w-16 rounded-full bg-cta" />
-        <p className="mx-auto mt-4 max-w-xl text-center text-ink-soft">
-          Des peintures professionnelles de fabricants français, choisies pour leur tenue dans le temps.
-        </p>
-        <ul className="mt-8 grid gap-4 sm:mt-10 sm:gap-6 md:grid-cols-2">
-          {partenaires.map((p) => (
-            <li
-              key={p.nom}
-              className="flex flex-col rounded-[2rem] bg-gradient-to-br from-sage-soft to-white p-5 sm:p-7 shadow-lg shadow-accent/10 ring-1 ring-accent/15"
-            >
-              <div className="flex flex-wrap items-center gap-4">
-                <span className={`flex h-20 min-w-[11rem] sm:h-28 sm:min-w-[14rem] items-center justify-center rounded-3xl px-8 shadow-xl shadow-accent/25 ring-4 ring-cta ${p.sombre ? "bg-[#2b2d2a]" : "bg-white"}`}>
-                  {p.logo ? (
-                    // eslint-disable-next-line @next/next/no-img-element
-                    <img src={asset(p.logo)} alt={p.nom} className="max-h-14 w-auto max-w-[11.5rem]" />
-                  ) : (
-                    <span className="font-serif text-3xl font-bold uppercase tracking-wide text-accent">{p.nom}</span>
-                  )}
-                </span>
-                <span className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-accent to-[#2f4d29] px-5 py-3 text-sm font-extrabold text-white shadow-lg shadow-accent/30 ring-2 ring-cta">
-                  <span aria-hidden className="text-base text-cta">★</span>
-                  {p.repere}
-                </span>
-              </div>
-              <p className="mt-5 hidden text-base leading-7 text-ink/85 sm:block">{p.texte}</p>
-              <ul className="mt-5 flex flex-wrap gap-2">
-                {p.points.map((t) => (
-                  <li key={t} className="rounded-full bg-white px-3.5 py-1.5 text-xs font-semibold text-accent ring-1 ring-accent/20">
-                    ✓ {t}
-                  </li>
-                ))}
-              </ul>
-            </li>
-          ))}
-        </ul>
-      </div>
-    </section>
+    <Bloc
+      titre="Mes fournisseurs"
+      accent="partenaires"
+      sous="Des peintures professionnelles de fabricants français, choisies pour leur tenue dans le temps."
+    >
+      <ul className="grid gap-12 md:grid-cols-2 md:gap-6">
+        {partenaires.map((p) => (
+          <li key={p.nom}>
+            <span className={`flex h-44 items-center justify-center rounded-3xl sm:h-56 ${p.sombre ? "bg-[#2b2d2a]" : "bg-white ring-1 ring-ink/[0.08]"}`}>
+              {p.logo ? (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img src={asset(p.logo)} alt={p.nom} className="max-h-16 w-auto max-w-[13rem]" />
+              ) : (
+                <span className="text-3xl font-bold text-ink">{p.nom}</span>
+              )}
+            </span>
+            <h3 className="mt-6 text-2xl font-bold text-ink">{p.nom}</h3>
+            <p className="mt-1 text-base font-semibold text-accent">{p.repere}</p>
+            <p className="mt-3 text-lg leading-snug text-ink-soft">{p.texte}</p>
+            <p className="mt-3 text-base text-ink">{p.points.join(", ")}.</p>
+          </li>
+        ))}
+      </ul>
+    </Bloc>
   );
 }

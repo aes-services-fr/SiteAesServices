@@ -38,7 +38,7 @@ export function MobileStickyCta({ assistant = false }: { assistant?: boolean }) 
     <nav
       aria-label="Me contacter"
       inert={cachee}
-      className={`fixed inset-x-0 bottom-0 z-40 flex items-center gap-1 border-t border-line bg-white px-2 pt-2 pb-[calc(0.5rem+env(safe-area-inset-bottom))] shadow-[0_-6px_20px_rgba(44,46,48,0.08)] transition-transform duration-200 lg:hidden ${
+      className={`fixed inset-x-0 bottom-0 z-40 flex items-center gap-1 border-t border-line bg-white px-2 pt-2 pb-[calc(0.5rem+env(safe-area-inset-bottom))] transition-transform duration-200 lg:hidden ${
         cachee ? "translate-y-full" : ""
       }`}
     >
@@ -71,7 +71,7 @@ export function MobileStickyCta({ assistant = false }: { assistant?: boolean }) 
       <a
         href="#contact"
         onClick={() => trackEvent("cta_quote", { source: "mobile_sticky" })}
-        className="ml-1 flex h-[3.25rem] flex-1 items-center justify-center rounded-full bg-cta px-3 text-base font-bold text-ink"
+        className="ml-1 flex h-[3.25rem] flex-1 items-center justify-center rounded-full bg-cta px-3 text-lg font-semibold text-noir"
       >
         Devis gratuit
       </a>

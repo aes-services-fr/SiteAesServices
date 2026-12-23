@@ -1,11 +1,10 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { faqs, site } from "../lib/site";
-import { BookingButton } from "./BookingButton";
+import { faqs } from "../lib/site";
+import { Boutons } from "./Boutons";
+import { typo } from "../lib/typo";
 import { ChevronDownIcon } from "./icons";
-
-const ICONS = ["💶", "🏠", "📍", "⏱️", "🎨", "📅", "🛡️", "✨"];
 
 const norm = (s: string) =>
   s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
@@ -29,97 +28,72 @@ export function Faq({
   const shown = items.filter((x) => !x.hidden).length;
 
   return (
-    <section id={embedded ? undefined : "faq"} className={embedded ? "py-2" : "bg-bg-soft py-20"}>
-      <div className="mx-auto max-w-3xl px-4 sm:px-6">
-        {/* Recherche */}
-        <div className={`relative mb-10 rounded-full ${embedded ? "hidden" : "-mt-14"} bg-white p-2 shadow-xl shadow-accent/20 ring-1 ring-accent/15`}>
-          <label htmlFor="faq-search" className="sr-only">
-            Rechercher dans les questions
-          </label>
-          <span aria-hidden className="pointer-events-none absolute left-6 top-1/2 -translate-y-1/2 text-xl">🔎</span>
-          <input
-            id="faq-search"
-            type="search"
-            value={query}
-            onChange={(e) => setQuery(e.target.value)}
-            placeholder="Cherchez : prix, délai…"
-            className="w-full rounded-full bg-transparent py-3.5 pl-14 pr-5 text-base text-ink placeholder:text-ink-soft/60 focus:outline-none"
-          />
-        </div>
+    <>
+    <section id={embedded ? undefined : "faq"} className={embedded ? undefined : "bg-white px-5 py-14 sm:px-6 sm:py-24"}>
+      <div className="mx-auto max-w-3xl">
+        {!embedded && (
+          <div className="mb-10">
+            <label htmlFor="faq-search" className="sr-only">
+              Rechercher dans les questions
+            </label>
+            <input
+              id="faq-search"
+              type="search"
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              placeholder="Cherchez : prix, délai…"
+              className="min-h-14 w-full rounded-full border border-[#aab3a5] bg-white px-6 text-lg text-ink placeholder:text-muted focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/20"
+            />
+          </div>
+        )}
 
-        <div className="space-y-4">
+        <div className="divide-y divide-line border-y border-line">
           {items.map((f) => {
             if (f.hidden) return null;
             const isOpen = open === f.i || (query.trim() !== "" && shown <= 2);
             return (
-              <div
-                key={f.i}
-                className={`overflow-hidden rounded-3xl bg-white shadow-lg shadow-accent/10 transition-all duration-300 ${
-                  isOpen ? "scale-[1.015] ring-2 ring-accent" : "ring-1 ring-accent/10 hover:-translate-y-0.5 hover:shadow-xl"
-                }`}
-              >
+              <div key={f.i}>
                 <h3>
                   <button
                     type="button"
                     onClick={() => setOpen(open === f.i ? null : f.i)}
                     aria-expanded={isOpen}
-                    className="flex w-full items-center gap-4 px-5 py-5 text-left sm:px-6"
+                    className="flex w-full items-center gap-5 py-6 text-left hover:text-accent focus-visible:outline-2 focus-visible:outline-accent"
                   >
-                    <span
-                      aria-hidden
-                      className={`flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl text-2xl transition-colors ${
-                        isOpen ? "bg-cta shadow-md" : "bg-sage-soft"
-                      }`}
-                    >
-                      {ICONS[f.i % ICONS.length]}
-                    </span>
-                    <span className="flex-1 text-base font-bold text-ink sm:text-lg">{f.q}</span>
-                    <span
-                      className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-full transition-all ${
-                        isOpen ? "rotate-180 bg-accent text-white" : "bg-sage-soft text-accent"
-                      }`}
-                    >
-                      <ChevronDownIcon />
-                    </span>
+                    <span className="flex-1 text-xl font-bold leading-snug sm:text-2xl">{typo(f.q)}</span>
+                    <ChevronDownIcon
+                      className={`shrink-0 text-2xl text-accent transition-transform duration-300 ${isOpen ? "rotate-180" : ""}`}
+                    />
                   </button>
                 </h3>
                 <div className="faq-grid" data-open={isOpen}>
                   <div>
-                    <p className="mx-5 mb-5 rounded-2xl bg-sage-soft px-5 py-4 text-base leading-relaxed text-ink sm:mx-6">
-                      {f.a}
-                    </p>
+                    <p className="pb-7 pr-6 text-lg leading-relaxed text-ink-soft sm:pr-12">{typo(f.a)}</p>
                   </div>
                 </div>
               </div>
             );
           })}
           {shown === 0 && (
-            <p className="rounded-3xl bg-white p-8 text-center text-ink-soft shadow-lg">
+            <p className="py-8 text-center text-lg text-ink-soft">
               Aucune question ne correspond. Appelez-moi, je vous réponds directement.
             </p>
           )}
         </div>
 
-        {/* Autre question */}
-        {!embedded && (
-        <div className="mt-12 rounded-3xl bg-gradient-to-br from-accent via-[#406a37] to-[#2f4d29] p-8 text-center text-white shadow-2xl shadow-accent/25">
-          <p className="font-serif text-2xl font-bold sm:text-3xl">
-            Une autre <span className="text-cta">question ?</span>
-          </p>
-          <p className="mx-auto mt-2 max-w-md text-white/85">
-            Appelez-moi ou demandez votre devis gratuit : je vous réponds rapidement.
-          </p>
-          <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
-            <BookingButton source="faq" action="form" withArrow>
-              Demander un devis gratuit
-            </BookingButton>
-            <BookingButton source="faq" action="phone" variant="ghost" withIcon className="!text-white !ring-white/40 hover:!bg-white/10">
-              Appeler le {site.phoneDisplay}
-            </BookingButton>
-          </div>
-        </div>
-        )}
       </div>
     </section>
+    {!embedded && (
+      <section className="fond-vert px-5 py-16 text-center sm:px-6 sm:py-28">
+        <p className="titre font-bold text-ink">
+          Une autre <span className="text-accent">question ?</span>
+        </p>
+        <p className="sous-titre mx-auto mt-5 max-w-xl text-ink-soft">
+          Appelez-moi ou demandez votre devis gratuit : je vous réponds rapidement.
+        </p>
+        <Boutons source="faq" className="mt-8" />
+      </section>
+    )}
+    </>
   );
 }

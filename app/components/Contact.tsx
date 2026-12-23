@@ -1,111 +1,73 @@
+import type { ReactNode } from "react";
 import { site } from "../lib/site";
 import { ContactForm, type Travaux } from "./ContactForm";
 import { GoogleRating } from "./GoogleRating";
 import { TrackedPhoneLink } from "./TrackedPhoneLink";
-import { PhoneIcon, WhatsAppIcon, MailIcon, MapPinIcon, ClockIcon } from "./icons";
+import { ClockIcon, MailIcon, MapPinIcon, PhoneIcon, WhatsAppIcon } from "./icons";
 
 const PREFILLED = `Bonjour ${site.name}, je souhaite un devis gratuit pour des travaux de peinture.`;
 
-const row =
-  "group flex items-center gap-4 rounded-2xl bg-white/10 p-4 ring-1 ring-white/15 backdrop-blur-sm transition-all duration-200";
-const rowLink = `${row} hover:-translate-y-0.5 hover:bg-white/20 hover:ring-white/40`;
-const iconBox =
-  "flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-cta text-ink shadow-md";
+const valeur = "mt-0.5 block break-words text-lg font-bold leading-snug text-ink sm:text-xl";
 
-// Contact : grand bloc en deux volets (coordonnées sur fond vert, formulaire sur fond blanc).
+// Une coordonnée : pastille ronde, libellé, valeur.
+function Ligne({ Icone, label, children }: { Icone: (p: { className?: string }) => ReactNode; label: string; children: ReactNode }) {
+  return (
+    <span className="flex items-center gap-4 py-3">
+      <span aria-hidden className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-cta text-xl text-noir">
+        <Icone />
+      </span>
+      <span className="min-w-0 text-base text-ink-soft">
+        {label}
+        <span className={`${valeur} group-hover:underline group-hover:underline-offset-4`}>{children}</span>
+      </span>
+    </span>
+  );
+}
+
+// Contact : le formulaire sur une carte blanche, les coordonnées sur une carte verte.
 // `travaux` : prestation déjà cochée dans le formulaire (pages prestations).
 export function Contact({ travaux }: { travaux?: Travaux } = {}) {
   const waHref = `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(PREFILLED)}`;
 
   return (
-    <section id="contact" className="-scroll-mt-4 bg-bg py-14 sm:py-24">
-      <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <div className="mb-8 text-center sm:mb-12">
-          <h2 className="font-serif text-3xl font-bold text-ink sm:text-5xl">
-            Contactez-moi
+    <section id="contact" className="bg-accent-soft px-3 py-16 sm:px-6 sm:py-28">
+      <div className="mx-auto max-w-6xl">
+        <div className="px-2 text-center">
+          <h2 className="titre text-ink">
+            Contactez-<span className="text-accent">moi</span>
           </h2>
-          <span aria-hidden className="mx-auto mt-4 block h-1 w-16 rounded-full bg-cta" />
-          <p className="mx-auto mt-5 max-w-xl text-lg text-ink-soft">
-            Parlez-moi de votre projet : je reviens vers vous rapidement avec
-            un devis gratuit, clair et sans engagement.
+          <p className="sous-titre mx-auto mt-5 max-w-3xl text-ink-soft">
+            Parlez-moi de votre projet : je reviens vers vous rapidement avec un devis gratuit, clair
+            et sans engagement.
           </p>
         </div>
 
-        <div className="grid overflow-hidden rounded-[2rem] shadow-2xl shadow-accent/25 ring-1 ring-accent/15 lg:grid-cols-[0.9fr_1.1fr]">
-          {/* Coordonnées */}
-          <div className="relative flex flex-col gap-3 overflow-hidden bg-gradient-to-br from-accent via-[#406a37] to-[#2f4d29] p-6 text-white sm:p-9">
-            <div aria-hidden className="pointer-events-none absolute -right-16 -top-16 h-56 w-56 rounded-full bg-white/5" />
-            <div aria-hidden className="pointer-events-none absolute -bottom-20 -left-16 h-64 w-64 rounded-full bg-cta/10" />
-
-            <h3 className="relative font-serif text-2xl font-bold">Parlons de votre projet</h3>
-            <div className="relative mb-2">
-              <GoogleRating variant="dark" />
-            </div>
-
-            <TrackedPhoneLink source="contact_section" className={`relative ${rowLink}`}>
-              <span className={iconBox}>
-                <PhoneIcon className="text-xl" />
-              </span>
-              <span>
-                <span className="block text-sm text-white/80">Par téléphone</span>
-                <span className="block text-lg font-bold">{site.phoneDisplay}</span>
-              </span>
-            </TrackedPhoneLink>
-
-            {site.whatsappEnabled && (
-              <a href={waHref} target="_blank" rel="noopener noreferrer" className={`relative ${rowLink}`}>
-                <span
-                  className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl text-white shadow-md"
-                  style={{ backgroundColor: "#25d366" }}
-                >
-                  <WhatsAppIcon className="text-xl" />
-                </span>
-                <span>
-                  <span className="block text-sm text-white/80">Sur WhatsApp</span>
-                  <span className="block text-lg font-bold">Message direct</span>
-                </span>
-              </a>
-            )}
-
-            <a href={`mailto:${site.email}`} className={`relative ${rowLink}`}>
-              <span className={iconBox}>
-                <MailIcon className="text-xl" />
-              </span>
-              <span className="min-w-0">
-                <span className="block text-sm text-white/80">Par email</span>
-                <span className="block break-words text-lg font-bold">{site.email}</span>
-              </span>
-            </a>
-
-            <div className={`relative ${row}`}>
-              <span className={iconBox}>
-                <MapPinIcon className="text-xl" />
-              </span>
-              <span>
-                <span className="block text-sm text-white/80">Secteur</span>
-                <span className="block text-lg font-bold">
-                  {site.address.city} et {site.radiusKm} km autour
-                </span>
-              </span>
-            </div>
-
-            <div className={`relative ${row}`}>
-              <span className={iconBox}>
-                <ClockIcon className="text-xl" />
-              </span>
-              <span>
-                <span className="block text-sm text-white/80">Horaires</span>
-                <span className="block text-lg font-bold">{site.hours.display}</span>
-              </span>
-            </div>
+        <div className="mt-10 grid gap-4 sm:mt-16 sm:gap-6 lg:grid-cols-[1.35fr_1fr]">
+          <div id="formulaire-devis" className="rounded-3xl bg-white p-5 sm:rounded-[2rem] sm:p-10">
+            <h3 className="mb-6 text-2xl font-bold text-ink">Demandez votre devis gratuit</h3>
+            <ContactForm travaux={travaux} />
           </div>
 
-          {/* Formulaire */}
-          <div id="formulaire-devis" className="order-first bg-white p-5 sm:p-10 lg:order-none">
-            <h3 className="mb-6 font-serif text-2xl font-bold text-ink">
-              Demandez votre devis gratuit
-            </h3>
-            <ContactForm travaux={travaux} />
+          <div className="fond-vert flex flex-col rounded-3xl p-6 sm:rounded-[2rem] sm:p-10">
+            <h3 className="text-2xl font-bold text-ink">Parlons de votre projet</h3>
+            <GoogleRating className="mt-2 min-h-11" />
+            <div className="mt-3 flex flex-1 flex-col justify-between">
+              <TrackedPhoneLink source="contact_section" className="group block">
+                <Ligne Icone={PhoneIcon} label="Par téléphone">{site.phoneDisplay}</Ligne>
+              </TrackedPhoneLink>
+              {site.whatsappEnabled && (
+                <a href={waHref} target="_blank" rel="noopener noreferrer" className="group block">
+                  <Ligne Icone={WhatsAppIcon} label="Sur WhatsApp">Message direct</Ligne>
+                </a>
+              )}
+              <a href={`mailto:${site.email}`} className="group block">
+                <Ligne Icone={MailIcon} label="Par email">{site.email}</Ligne>
+              </a>
+              <Ligne Icone={MapPinIcon} label="Secteur">
+                {site.address.city} et {site.radiusKm}&nbsp;km autour
+              </Ligne>
+              <Ligne Icone={ClockIcon} label="Horaires">{site.hours.display}</Ligne>
+            </div>
           </div>
         </div>
       </div>
