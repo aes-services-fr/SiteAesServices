@@ -121,11 +121,32 @@ export function ContactForm({ travaux: coche }: { travaux?: Travaux } = {}) {
     const message = offre ? `[${OFFRE_LABEL}, via le bouton de l'offre]\n${rawMessage}` : rawMessage;
     const subjectTag = offre ? "[OFFRE -10 %] " : "";
 
-    if (useApi) {
-      e.preventDefault();
-      if (data.get("botcheck")) return; // honeypot
-      setStatus("loading");
-      trackEvent("quote_submit", offre ? { source: "contact_form", offre: OFFRE_ID } : { source: "contact_form" });
+    // Pas d'en-tête personnalisé : le navigateur exigerait une autorisation préalable de Make.
+    // Sans réponse en 8 secondes, la demande passe par le secours.
+    const envoyerMake = async () => {
+      if (!site.formWebhookUrl) return false;
+      try {
+        const res = await fetch(site.formWebhookUrl, {
+          method: "POST",
+          keepalive: true,
+          signal: AbortSignal.timeout(8000),
+          body: new URLSearchParams({
+            name,
+            firstname,
+            lastname,
+            phone,
+            email,
+            message,
+            offre: offre ? OFFRE_ID : "",
+            page: window.location.pathname,
+          }),
+        });
+        return res.ok;
+      } catch {
+        return false;
+      }
+    };
+    const envoyerWeb3Forms = async () => {
       try {
         const res = await fetch("https://api.web3forms.com/submit", {
           method: "POST",
@@ -143,36 +164,24 @@ export function ContactForm({ travaux: coche }: { travaux?: Travaux } = {}) {
             offre: offre ? OFFRE_ID : "aucune",
           }),
         });
-        setStatus(res.ok ? "success" : "error");
-        if (res.ok) {
-          // Prévient Make pour le mail de confirmation au client. Envoi discret :
-          // une erreur ici ne doit jamais bloquer la demande de devis.
-          if (site.formWebhookUrl) {
-            try {
-              void fetch(site.formWebhookUrl, {
-                method: "POST",
-                mode: "no-cors",
-                keepalive: true,
-                body: new URLSearchParams({
-                  name,
-                  firstname,
-                  lastname,
-                  phone,
-                  email,
-                  message,
-                  offre: offre ? OFFRE_ID : "",
-                  page: window.location.pathname,
-                }),
-              }).catch(() => {});
-            } catch {
-              /* ignoré */
-            }
-          }
-          form.reset();
-          setOffre(false);
-        }
+        return res.ok;
       } catch {
-        setStatus("error");
+        return false;
+      }
+    };
+
+    if (useApi) {
+      e.preventDefault();
+      if (data.get("botcheck")) return; // honeypot
+      setStatus("loading");
+      trackEvent("quote_submit", offre ? { source: "contact_form", offre: OFFRE_ID } : { source: "contact_form" });
+      // Make d'abord : il enregistre la demande, me prévient et confirme au client.
+      // Web3Forms ne sert que de secours, pour ne pas recevoir chaque demande deux fois.
+      const recue = (await envoyerMake()) || (await envoyerWeb3Forms());
+      setStatus(recue ? "success" : "error");
+      if (recue) {
+        form.reset();
+        setOffre(false);
       }
       return;
     }
