@@ -199,9 +199,9 @@ export default async function BlogPostPage({
         </div>
 
         {related.length > 0 && (
-          <div className="bg-white">
+          <div className="bg-bg">
             <Bloc titre="À lire" accent="aussi">
-              <div className="grid gap-x-6 gap-y-14 sm:grid-cols-2 lg:grid-cols-3 lg:gap-x-8">
+              <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 lg:gap-8">
                 {related.map((p) => (
                   <PostCard key={p.slug} post={p} />
                 ))}
