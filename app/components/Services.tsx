@@ -12,7 +12,7 @@ import { BookingButton } from "./BookingButton";
 // vitesse que « AES SERVICES à l'œuvre » (chantierVideos). Un clic ouvre la page de la prestation.
 // Cartes étroites, au format des vidéos (720 px de large) : l'image reste nette, sans agrandissement.
 const ORDRE: { id: string; video: string; cadrage: string }[] = [
-  { id: "mise-en-peinture", video: "/videos/peinture-porte.mp4", cadrage: "object-[50%_30%]" },
+  { id: "mise-en-peinture", video: "/videos/mise-en-couleur.mp4", cadrage: "object-[50%_60%]" },
   { id: "ratissage-poncage", video: "/videos/ratissage.mp4", cadrage: "object-[50%_60%]" },
   { id: "bandes-placo", video: "/videos/jointage.mp4", cadrage: "object-[50%_70%]" },
   { id: "pose-de-sol", video: "/videos/pose-sol-couloir.mp4", cadrage: "object-[50%_80%]" },

@@ -22,7 +22,7 @@ export function BlogFilter({
 
   const chip = (isActive: boolean) =>
     `inline-flex min-h-12 items-center rounded-full px-6 text-base font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent ${
-      isActive ? "bg-accent text-white" : "bg-bg text-ink hover:bg-accent-soft"
+      isActive ? "bg-accent text-white" : "bg-white text-ink hover:bg-accent-soft"
     }`;
 
   return (

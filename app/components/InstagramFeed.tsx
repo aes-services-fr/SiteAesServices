@@ -4,6 +4,7 @@ import { useEffect } from "react";
 import { site, gallery } from "../lib/site";
 import { Photo } from "./Photo";
 import { trackEvent } from "../lib/analytics";
+import { brand } from "../lib/brand";
 import { InstagramIcon } from "./icons";
 
 // Section Instagram de l'accueil. Si un flux Behold est renseigné (site.instagramFeed),
@@ -18,6 +19,9 @@ const TILES = [
 ];
 
 const HANDLE = "@aesservices____";
+
+// Dégradé d'Instagram, sans les tons clairs : le texte reste lisible sur blanc.
+const TEXTE_INSTAGRAM = "linear-gradient(90deg,#c13584 0%,#a12d96 45%,#5b51d8 100%)";
 
 function Live({ id }: { id: string }) {
   useEffect(() => {
@@ -98,9 +102,18 @@ export function InstagramFeed() {
           target="_blank"
           rel="noopener noreferrer"
           onClick={() => click("footer")}
-          className="mt-10 inline-flex min-h-14 items-center gap-2.5 rounded-full bg-white px-7 text-lg font-bold text-foret transition-colors hover:bg-accent-soft focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+          className="group mt-10 inline-flex min-h-16 items-center gap-3 rounded-full bg-white py-2 pl-2 pr-6 text-lg font-bold text-noir focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white sm:pr-8 sm:text-xl"
         >
-          <InstagramIcon className="text-2xl" /> Suivre {HANDLE}&nbsp;›
+          <span
+            aria-hidden
+            className="flex h-13 w-13 shrink-0 items-center justify-center rounded-full text-3xl text-white transition-transform duration-300 group-hover:scale-105"
+            style={{ background: brand.instagram.button }}
+          >
+            <InstagramIcon />
+          </span>
+          <span className="bg-clip-text text-transparent" style={{ backgroundImage: TEXTE_INSTAGRAM }}>
+            Suivre {HANDLE}
+          </span>
         </a>
       </div>
     </section>
