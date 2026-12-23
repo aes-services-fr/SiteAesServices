@@ -7,6 +7,7 @@ import { BeforeAfter } from "./components/BeforeAfter";
 import { About } from "./components/About";
 import { ChantierVideos } from "./components/ChantierVideos";
 import { InstagramFeed } from "./components/InstagramFeed";
+import { UnSeulInterlocuteur } from "./components/UnSeulInterlocuteur";
 import { Reviews } from "./components/Reviews";
 import { ServiceArea } from "./components/ServiceArea";
 import { Contact } from "./components/Contact";
@@ -26,18 +27,19 @@ export default function Home() {
         <Hero />
         {offreEnCours() && <OffreFetes />}
         <Reveal><Services /></Reveal>
+        <Reveal><UnSeulInterlocuteur /></Reveal>
         <Reveal><Reviews /></Reveal>
         <Reveal><BeforeAfter /></Reveal>
         <Reveal><ServiceArea /></Reveal>
         <Reveal><About /></Reveal>
         <div className="bg-bg-soft"><Reveal><ChantierVideos /></Reveal></div>
         <Reveal><InstagramFeed /></Reveal>
-        <Reveal><Contact /></Reveal>
+        <Contact />
       </main>
       <Footer />
       <ChatWidget />
       <WhatsAppButton />
-      <MobileStickyCta />
+      <MobileStickyCta assistant />
     </>
   );
 }
