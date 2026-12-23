@@ -74,7 +74,7 @@ export const site = {
     forme: "Entrepreneur individuel (micro-entreprise)",
     tva: "FR12 948 744 875",
   },
-  artisanName: "Sébastien Joaquim", // artisan principal
+  nomDirigeant: "Sébastien Joaquim", // nom affiché sur le site
   city: "Bourges",
   radiusKm: "30",
   experienceYears: "3", // affiché « plus de 3 ans »
@@ -417,4 +417,6 @@ export const reviews: Review[] = reviewsData as Review[];
 
 // Avis affichés aux visiteurs, textes exacts de Google, du plus récent au plus ancien.
 // `reviews` ci-dessus reste réservé aux données lues par Google (JsonLd).
-export const googleReviews: GoogleReview[] = googleReviewsData;
+// Choix du propriétaire : le mot « artisan » n'apparaît nulle part sur le site. Le texte d'un avis
+// ne se modifie pas, donc un avis qui le contient n'est simplement pas affiché.
+export const googleReviews: GoogleReview[] = googleReviewsData.filter((r) => !/artisan/i.test(r.text));

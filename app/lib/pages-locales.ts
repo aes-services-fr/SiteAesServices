@@ -30,7 +30,7 @@ export const localPages: LocalPage[] = [
     h1: "Ratissage de murs et plafonds à Bourges",
     intro: [
       "Le ratissage consiste à appliquer un enduit en une à deux couches sur un mur ou un plafond, puis à le poncer, pour obtenir une surface parfaitement lisse. C'est l'étape qui décide du rendu final : une peinture, même de qualité, ne cache ni les fissures, ni les anciens enduits abîmés, ni les traces de papier peint.",
-      "AES SERVICES réalise vos travaux de ratissage à Bourges et dans un rayon de 30 km, pour des pièces isolées comme pour des logements entiers.",
+      "Je réalise vos travaux de ratissage à Bourges et dans un rayon de 30 km, pour des pièces isolées comme pour des logements entiers.",
     ],
     forWho: [
       "Après la dépose d'un papier peint ou d'un ancien revêtement",
@@ -93,7 +93,7 @@ export const localPages: LocalPage[] = [
     h1: "Peinture intérieure à Bourges et 30 km autour",
     intro: [
       "Une belle peinture intérieure se joue d'abord dans la préparation : impression, révision de l'enduit, deux couches de finition. C'est ce qui rend des murs et des plafonds nets et durables.",
-      "AES SERVICES intervient chez les particuliers et les professionnels à Bourges et dans un rayon de 30 km, pour une chambre, un séjour ou un logement complet. Le chantier est protégé, rangé chaque jour et nettoyé à la fin.",
+      "J'interviens chez les particuliers et les professionnels à Bourges et dans un rayon de 30 km, pour une chambre, un séjour ou un logement complet. Le chantier est protégé, rangé chaque jour et nettoyé à la fin.",
     ],
     forWho: [
       "Rafraîchir une pièce ou un logement entier",
@@ -147,7 +147,7 @@ export const localPages: LocalPage[] = [
     h1: "Pose de bandes à placo à Bourges",
     intro: [
       "Sur une cloison ou un plafond en plaques de plâtre, les joints entre les plaques doivent être traités avant toute peinture : collage de la bande, enduit, ponçage. Un joint bien fait disparaît complètement sous la peinture.",
-      "AES SERVICES réalise ce travail à Bourges et dans un rayon de 30 km, pour des pièces neuves, des étages entiers ou des reprises ponctuelles.",
+      "Je réalise ce travail à Bourges et dans un rayon de 30 km, pour des pièces neuves, des étages entiers ou des reprises ponctuelles.",
     ],
     forWho: [
       "Cloisons et plafonds en plaques de plâtre neufs",
@@ -197,7 +197,7 @@ export const localPages: LocalPage[] = [
     h1: "Peinture extérieure à Bourges : volets, portes, rambardes et façades",
     intro: [
       "Volets, porte d'entrée, rambarde, clôture : les éléments extérieurs subissent la pluie, le soleil et le gel. Une peinture qui tient demande un support propre : nettoyage, traitement anti-mousse si besoin, puis une peinture extérieure adaptée.",
-      "AES SERVICES intervient à Bourges et dans un rayon de 30 km sur les éléments accessibles sans échafaudage, et sur les façades en bon état (crépi sain, sans reprise d'enduit) : nettoyage haute pression, anti-mousse et mise en peinture. Pas de ravalement de façade ni de travaux en hauteur. Chaque chantier est chiffré sur devis gratuit.",
+      "J'interviens à Bourges et dans un rayon de 30 km sur les éléments accessibles sans échafaudage, et sur les façades en bon état (crépi sain, sans reprise d'enduit) : nettoyage haute pression, anti-mousse et mise en peinture. Pas de ravalement de façade ni de travaux en hauteur. Chaque chantier est chiffré sur devis gratuit.",
     ],
     forWho: [
       "Volets, porte d'entrée et menuiseries extérieures accessibles",
@@ -311,7 +311,7 @@ export const localPages: LocalPage[] = [
       "Pose de parquet stratifié et de lames PVC clipsables à Bourges et 30 km autour, en complément de vos travaux de peinture. Devis gratuit sous 24h.",
     h1: "Pose de sol à Bourges",
     intro: [
-      "Après la peinture, le sol donne le ton final d'une pièce. AES SERVICES pose parquet stratifié et lames PVC clipsables, pour un résultat net et durable.",
+      "Après la peinture, le sol donne le ton final d'une pièce. Je pose parquet stratifié et lames PVC clipsables, pour un résultat net et durable.",
       "Le gros avantage : un seul intervenant pour les murs et le sol. Vous gagnez du temps et vous évitez de coordonner plusieurs intervenants. J'interviens à Bourges et dans un rayon de 30 km.",
     ],
     forWho: [
