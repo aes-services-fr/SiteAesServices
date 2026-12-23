@@ -32,7 +32,7 @@ const partenaires: Partenaire[] = [
 
 export function Partenaires() {
   return (
-    <section className="border-y border-accent/10 bg-white py-16 sm:py-20">
+    <section className="border-y border-accent/10 bg-white py-11 sm:py-20">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <h2 className="text-center font-serif text-3xl font-bold text-ink sm:text-4xl">
           Mes fournisseurs <span className="text-accent">partenaires</span>
@@ -41,14 +41,14 @@ export function Partenaires() {
         <p className="mx-auto mt-4 max-w-xl text-center text-ink-soft">
           Des peintures professionnelles de fabricants français, choisies pour leur tenue dans le temps.
         </p>
-        <ul className="mt-10 grid gap-6 md:grid-cols-2">
+        <ul className="mt-8 grid gap-4 sm:mt-10 sm:gap-6 md:grid-cols-2">
           {partenaires.map((p) => (
             <li
               key={p.nom}
-              className="flex flex-col rounded-[2rem] bg-gradient-to-br from-sage-soft to-white p-7 shadow-lg shadow-accent/10 ring-1 ring-accent/15"
+              className="flex flex-col rounded-[2rem] bg-gradient-to-br from-sage-soft to-white p-5 sm:p-7 shadow-lg shadow-accent/10 ring-1 ring-accent/15"
             >
               <div className="flex flex-wrap items-center gap-4">
-                <span className={`flex h-28 min-w-[14rem] items-center justify-center rounded-3xl px-8 shadow-xl shadow-accent/25 ring-4 ring-cta ${p.sombre ? "bg-[#2b2d2a]" : "bg-white"}`}>
+                <span className={`flex h-20 min-w-[11rem] sm:h-28 sm:min-w-[14rem] items-center justify-center rounded-3xl px-8 shadow-xl shadow-accent/25 ring-4 ring-cta ${p.sombre ? "bg-[#2b2d2a]" : "bg-white"}`}>
                   {p.logo ? (
                     // eslint-disable-next-line @next/next/no-img-element
                     <img src={asset(p.logo)} alt={p.nom} className="max-h-14 w-auto max-w-[11.5rem]" />
@@ -61,7 +61,7 @@ export function Partenaires() {
                   {p.repere}
                 </span>
               </div>
-              <p className="mt-5 text-base leading-7 text-ink/85">{p.texte}</p>
+              <p className="mt-5 hidden text-base leading-7 text-ink/85 sm:block">{p.texte}</p>
               <ul className="mt-5 flex flex-wrap gap-2">
                 {p.points.map((t) => (
                   <li key={t} className="rounded-full bg-white px-3.5 py-1.5 text-xs font-semibold text-accent ring-1 ring-accent/20">

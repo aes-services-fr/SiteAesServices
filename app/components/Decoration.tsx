@@ -85,7 +85,7 @@ export function Decoration() {
 
         <div className="mt-10">
           <BookingButton source="decoration" action="form" variant="primary" withArrow>
-            Parler de mon projet déco
+            Demander un devis gratuit
           </BookingButton>
         </div>
       </div>

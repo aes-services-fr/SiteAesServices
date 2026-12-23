@@ -56,7 +56,7 @@ export function ServiceVariants({ variants, source }: { variants: V[]; source: s
             </div>
           </div>
           <BookingButton source={`${source}_${cur.title}`} action="form" variant="primary" withArrow>
-            Un devis pour ça
+            Demander un devis gratuit
           </BookingButton>
         </div>
         {cur.photos.length > 0 && (

@@ -9,6 +9,9 @@ import { WhatsAppIcon, PhoneIcon, CloseIcon, RobotIcon } from "./icons";
 const WA_PREFILL = `Bonjour ${site.name}, je souhaite un devis gratuit pour des travaux de peinture.`;
 const waHref = `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(WA_PREFILL)}`;
 
+// Envoyé par la barre du téléphone (MobileStickyCta) pour ouvrir l'assistant.
+export const OPEN_CHAT_EVENT = "aes-ouvrir-assistant";
+
 type Action =
   | { kind: "tel" }
   | { kind: "whatsapp" }
@@ -58,7 +61,7 @@ const intents: Intent[] = [
     reply: () => ({
       text: `Découvrez les chantiers de Sébastien (avant/après inclus) et les avis de ses clients (${site.google.rating} ★ sur Google).`,
       actions: [
-        { kind: "scroll", label: "Voir les réalisations", target: "realisations" },
+        { kind: "scroll", label: "Voir les réalisations", target: "avant-apres" },
         { kind: "scroll", label: "Voir les avis", target: "avis" },
       ],
     }),
@@ -127,6 +130,15 @@ export function ChatWidget() {
   useEffect(() => {
     scrollRef.current?.scrollTo({ top: scrollRef.current.scrollHeight, behavior: "smooth" });
   }, [messages, typing, open]);
+
+  useEffect(() => {
+    const ouvrir = () => {
+      setOpen(true);
+      trackEvent("chat_open", { source: "chat" });
+    };
+    window.addEventListener(OPEN_CHAT_EVENT, ouvrir);
+    return () => window.removeEventListener(OPEN_CHAT_EVENT, ouvrir);
+  }, []);
 
   const pushBot = (m: Omit<Msg, "from">) =>
     setMessages((prev) => [...prev, { from: "bot", ...m }]);
@@ -227,7 +239,7 @@ export function ChatWidget() {
           setOpen((v) => !v);
           if (!open) trackEvent("chat_open", { source: "chat" });
         }}
-        className="fixed left-4 bottom-24 z-40 flex h-14 w-14 items-center justify-center rounded-full bg-ink text-bg shadow-lg transition-transform hover:scale-105 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent md:left-6 md:bottom-6"
+        className="fixed left-6 bottom-6 z-40 hidden h-14 w-14 items-center justify-center rounded-full bg-ink text-bg shadow-lg transition-transform hover:scale-105 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent lg:flex"
       >
         {open ? (
           <CloseIcon className="text-2xl" />
@@ -244,7 +256,7 @@ export function ChatWidget() {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={reduce ? { opacity: 0 } : { opacity: 0, y: 20, scale: 0.98 }}
             transition={{ duration: 0.2 }}
-            className="fixed inset-x-3 bottom-3 z-50 flex max-h-[78vh] flex-col overflow-hidden rounded-2xl border border-line bg-bg shadow-2xl sm:inset-x-auto sm:left-6 sm:bottom-6 sm:w-[22rem]"
+            className="fixed inset-x-3 bottom-[calc(5rem+env(safe-area-inset-bottom))] z-50 flex max-h-[72vh] flex-col overflow-hidden rounded-2xl border border-line bg-bg shadow-2xl sm:inset-x-auto sm:left-6 sm:w-[22rem] lg:bottom-6"
           >
             {/* Header */}
             <div className="flex items-center justify-between bg-ink px-4 py-3 text-bg">
@@ -329,7 +341,7 @@ export function ChatWidget() {
                 value={input}
                 onChange={(e) => setInput(e.target.value)}
                 placeholder="Votre question…"
-                className="min-w-0 flex-1 rounded-full border border-line bg-white px-3 py-2 text-sm text-ink outline-none placeholder:text-muted focus:border-accent"
+                className="min-w-0 flex-1 rounded-full border border-line bg-white px-3 py-2 text-base text-ink outline-none placeholder:text-muted sm:text-sm focus:border-accent"
               />
               <button
                 type="submit"

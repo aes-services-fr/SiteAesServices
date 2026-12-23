@@ -60,7 +60,7 @@ export function Analytics() {
   if (!visible) return null;
 
   return (
-    <div className="fixed inset-x-2 bottom-2 z-50 mx-auto max-w-xl rounded-2xl border border-line bg-white p-3 shadow-xl sm:inset-x-auto sm:bottom-4 sm:left-1/2 sm:-translate-x-1/2 sm:p-4 max-md:bottom-[calc(4.5rem+env(safe-area-inset-bottom))]">
+    <div className="fixed inset-x-2 bottom-2 z-50 mx-auto max-w-xl rounded-2xl border border-line bg-white p-3 shadow-xl sm:inset-x-auto sm:bottom-4 sm:left-1/2 sm:-translate-x-1/2 sm:p-4 max-lg:bottom-[calc(5rem+env(safe-area-inset-bottom))]">
       <p className="text-xs text-ink sm:text-sm">
         Cookies de mesure d&apos;audience (Google Analytics) pour améliorer le
         site.{" "}
@@ -98,7 +98,7 @@ export function ManageCookiesButton() {
     <button
       type="button"
       onClick={() => window.dispatchEvent(new Event(REOPEN_EVENT))}
-      className="hover:text-bg"
+      className="hover:text-accent"
     >
       Gérer les cookies
     </button>

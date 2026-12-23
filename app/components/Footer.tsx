@@ -103,7 +103,7 @@ export function Footer() {
       </div>
 
       <div className="border-t border-accent/15">
-        <div className="mx-auto flex max-w-6xl flex-col gap-2 px-4 py-5 text-xs text-ink-soft sm:flex-row sm:items-center sm:justify-between sm:px-6">
+        <div className="mx-auto flex max-w-6xl flex-col gap-2 px-4 pt-5 pb-28 text-xs text-ink-soft sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:pb-5">
           <span>
             © {year} {site.name}. Tous droits réservés.
           </span>

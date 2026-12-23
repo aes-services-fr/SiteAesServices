@@ -2,15 +2,20 @@
 
 import { useEffect, useRef, useState } from "react";
 import { site } from "../lib/site";
+import { Photo } from "./Photo";
 import { trackEvent } from "../lib/analytics";
 import { OFFRE_EVENT, OFFRE_ID, OFFRE_LABEL, hasOffre, setOffre } from "../lib/offre";
 
 type Status = "idle" | "loading" | "success" | "error";
 
+// Travaux à cocher : le client n'a plus à tout écrire.
+const TRAVAUX = ["Peinture", "Ratissage", "Bandes à placo", "Pose de sol", "Projet déco", "Extérieur"] as const;
+export type Travaux = (typeof TRAVAUX)[number];
+
 // Un message par champ : dit quoi corriger, affiché juste sous le champ concerné.
-const FIELDS = ["firstname", "lastname", "email", "phone", "message"] as const;
+const FIELDS = ["firstname", "lastname", "phone", "email", "message"] as const;
 type FieldName = (typeof FIELDS)[number];
-type Errors = Partial<Record<FieldName, string>>;
+type Errors = Partial<Record<FieldName | "travaux", string>>;
 
 function check(name: FieldName, value: string): string | undefined {
   const v = value.trim();
@@ -28,14 +33,16 @@ function check(name: FieldName, value: string): string | undefined {
         ? undefined
         : "Indiquez un numéro de téléphone complet, par exemple 06 12 34 56 78.";
     case "message":
-      return v ? undefined : "Décrivez votre projet en quelques mots.";
+      return undefined; // facultatif dès que des travaux sont cochés, voir onSubmit
   }
 }
 
 // Quote form. If a Web3Forms access key is configured, submissions are sent
 // straight to the painter's inbox via fetch (no mail app needed). Otherwise it
 // falls back to a mailto: link, both work on a static export.
-export function ContactForm() {
+export function ContactForm({ travaux: coche }: { travaux?: Travaux } = {}) {
+  const [travaux, setTravaux] = useState<Travaux[]>(coche ? [coche] : []);
+  const travauxRef = useRef<HTMLFieldSetElement>(null);
   const [status, setStatus] = useState<Status>("idle");
   const [offre, setOffreState] = useState(false);
   const [errors, setErrors] = useState<Errors>({});
@@ -68,7 +75,7 @@ export function ContactForm() {
         const area = formRef.current?.elements.namedItem("message") as HTMLTextAreaElement | null;
         if (txt && area) {
           area.value = txt;
-          setErrors((prev) => ({ ...prev, message: undefined }));
+          setErrors((prev) => ({ ...prev, travaux: undefined }));
         }
       } catch {}
     };
@@ -86,7 +93,16 @@ export function ContactForm() {
       const problem = check(name, String(data.get(name) || ""));
       if (problem) found[name] = problem;
     }
+    const precisions = String(data.get("message") || "").trim();
+    if (!travaux.length && !precisions) {
+      found.travaux = "Touchez au moins un type de travaux, ou décrivez votre projet plus bas.";
+    }
     setErrors(found);
+    if (found.travaux) {
+      e.preventDefault();
+      travauxRef.current?.querySelector("button")?.focus();
+      return;
+    }
     const first = FIELDS.find((name) => found[name]);
     if (first) {
       e.preventDefault();
@@ -99,7 +115,9 @@ export function ContactForm() {
     const name = `${firstname} ${lastname}`.trim();
     const phone = String(data.get("phone") || "");
     const email = String(data.get("email") || "");
-    const rawMessage = String(data.get("message") || "");
+    const rawMessage = [travaux.length ? `Travaux : ${travaux.join(", ")}` : "", precisions]
+      .filter(Boolean)
+      .join("\n");
     const message = offre ? `[${OFFRE_LABEL}, via le bouton de l'offre]\n${rawMessage}` : rawMessage;
     const subjectTag = offre ? "[OFFRE -10 %] " : "";
 
@@ -177,22 +195,28 @@ export function ContactForm() {
     )}&body=${encodeURIComponent(body)}`;
   };
 
-  const label = "block text-sm font-semibold text-ink";
+  const label = "block text-[15px] font-semibold text-ink";
   const field =
-    "mt-1.5 w-full rounded-xl border border-line bg-white px-4 py-3 text-sm font-normal text-ink outline-none placeholder:text-muted focus:border-accent focus:ring-2 focus:ring-accent/20 aria-[invalid=true]:border-red-600";
+    "mt-1.5 w-full rounded-xl border border-[#aab3a5] bg-white px-4 py-3 text-base font-normal text-ink outline-none placeholder:text-muted focus:border-accent focus:ring-2 focus:ring-accent/20 aria-[invalid=true]:border-red-600";
 
   // Une fois l'erreur affichée, elle disparaît dès que le champ est bien rempli.
   const control = (name: FieldName) => ({
     name,
-    required: true,
+    required: name !== "message",
     className: field,
     "aria-invalid": errors[name] ? true : undefined,
     "aria-describedby": errors[name] ? `erreur-${name}` : undefined,
     onChange: (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
       if (errors[name]) setErrors({ ...errors, [name]: check(name, e.target.value) });
+      if (name === "message" && errors.travaux && e.target.value.trim())
+        setErrors({ ...errors, travaux: undefined });
     },
   });
-  const problem = (name: FieldName) =>
+  const basculer = (t: Travaux) => {
+    setTravaux((prev) => (prev.includes(t) ? prev.filter((x) => x !== t) : [...prev, t]));
+    if (errors.travaux) setErrors({ ...errors, travaux: undefined });
+  };
+  const problem = (name: FieldName | "travaux") =>
     errors[name] && (
       <span id={`erreur-${name}`} className="mt-1.5 block text-sm font-medium text-red-700">
         {errors[name]}
@@ -245,7 +269,43 @@ export function ContactForm() {
           </button>
         </div>
       )}
-      <div className="grid gap-4 sm:grid-cols-2">
+      <div className="flex items-center gap-3 rounded-2xl bg-bg-soft p-3">
+        <Photo
+          src="/images/portrait.jpg"
+          sizes="56px"
+          ratio={1}
+          alt=""
+          loading="lazy"
+          className="h-14 w-14 shrink-0 rounded-full object-cover object-[50%_25%] ring-2 ring-cta"
+        />
+        <p className="text-[15px] leading-snug text-ink">
+          <b>Un seul interlocuteur&nbsp;: moi, Sébastien.</b> De votre demande à la dernière finition,
+          c&apos;est moi qui m&apos;occupe de votre chantier.
+        </p>
+      </div>
+      <fieldset ref={travauxRef} aria-describedby={errors.travaux ? "erreur-travaux" : undefined}>
+        <legend className={label}>Vos travaux *</legend>
+        <div className="mt-2 flex flex-wrap gap-2">
+          {TRAVAUX.map((t) => {
+            const on = travaux.includes(t);
+            return (
+              <button
+                key={t}
+                type="button"
+                aria-pressed={on}
+                onClick={() => basculer(t)}
+                className={`min-h-11 rounded-full px-4 text-[15px] font-semibold ring-1 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent ${
+                  on ? "bg-accent text-white ring-accent" : "bg-white text-ink ring-[#aab3a5] hover:bg-sage-soft"
+                }`}
+              >
+                {t}
+              </button>
+            );
+          })}
+        </div>
+        {problem("travaux")}
+      </fieldset>
+      <div className="grid grid-cols-2 gap-x-3 gap-y-4 sm:gap-x-4">
         <label className={label}>
           Prénom *
           <input {...control("firstname")} autoComplete="given-name" />
@@ -256,30 +316,29 @@ export function ContactForm() {
           <input {...control("lastname")} autoComplete="family-name" />
           {problem("lastname")}
         </label>
-        <label className={label}>
-          Email *
-          <input {...control("email")} type="email" autoComplete="email" />
-          {problem("email")}
-        </label>
-        <label className={label}>
+        <label className={`${label} col-span-2 sm:col-span-1`}>
           Téléphone *
           <input {...control("phone")} type="tel" autoComplete="tel" />
           {problem("phone")}
         </label>
+        <label className={`${label} col-span-2 sm:col-span-1`}>
+          Email *
+          <input {...control("email")} type="email" autoComplete="email" />
+          {problem("email")}
+        </label>
       </div>
       <label className={label}>
-        Votre projet *
+        Quelques précisions (facultatif)
         <textarea
           {...control("message")}
-          rows={4}
-          placeholder="Pièces à peindre, surface, délai souhaité…"
+          rows={3}
+          placeholder="Pièces, surface, délai souhaité…"
         />
-        {problem("message")}
       </label>
       <button
         type="submit"
         disabled={status === "loading"}
-        className="inline-flex items-center justify-center rounded-full bg-cta px-6 py-3 text-sm font-semibold text-ink transition-colors hover:bg-[color-mix(in_srgb,var(--color-cta)_88%,black)] disabled:opacity-60"
+        className="inline-flex items-center justify-center rounded-full bg-cta px-6 py-3.5 text-base font-bold text-ink transition-colors hover:bg-[color-mix(in_srgb,var(--color-cta)_88%,black)] disabled:opacity-60"
       >
         {status === "loading" ? "Envoi…" : "Envoyer ma demande de devis"}
       </button>
@@ -289,8 +348,9 @@ export function ContactForm() {
           au {site.phoneDisplay}.
         </p>
       )}
-      <p className="text-xs text-muted">
-        Champs marqués d&apos;un * obligatoires. Je vous recontacte sous 24h.
+      <p className="text-sm text-ink-soft">
+        Gratuit et sans engagement. Je vous recontacte sous 24&nbsp;h. Les champs marqués d&apos;un * sont
+        obligatoires.
       </p>
     </form>
   );

@@ -8,9 +8,9 @@ import { CheckIcon } from "./icons";
 // JavaScript : l'entrée animée (.animate-rise, en CSS) ne fait que le déplacer.
 export function Hero() {
   const valueProps = [
+    "Un seul interlocuteur",
     "Devis gratuit",
     "Assuré RC Pro",
-    "Entreprise locale de confiance",
   ];
 
   return (
@@ -20,9 +20,9 @@ export function Hero() {
       <div className="relative md:absolute md:inset-0">
         <Photo
           src="/images/hero-bandeau-vert.jpg"
-          sizes="100vw"
+          sizes="(min-width: 1024px) 135vw, 100vw"
           alt="Peintre AES SERVICES de dos avec son rouleau devant un mur vert"
-          className="mx-auto block h-auto w-full md:h-full md:object-cover md:object-center"
+          className="mx-auto block h-auto w-full md:h-full md:object-cover md:object-center lg:mx-0 lg:w-[135%] lg:max-w-none lg:object-left-top"
           fetchPriority="high"
         />
         <div
@@ -32,10 +32,10 @@ export function Hero() {
         />
       </div>
 
-      <div aria-hidden className="absolute inset-0 hidden bg-[#1f3a1b]/45 md:block" />
+      <div aria-hidden className="absolute inset-0 hidden bg-[#1f3a1b]/45 md:block lg:bg-transparent lg:bg-gradient-to-r lg:from-[#1f3a1b]/85 lg:via-[#1f3a1b]/55 lg:to-transparent" />
 
       <div
-        className="mx-auto flex max-w-4xl flex-col items-center gap-5 px-4 pb-12 pt-4 md:relative md:gap-4 md:pb-20 md:pt-14 lg:pb-24 lg:pt-16 text-center [text-shadow:0_1px_14px_rgba(0,0,0,0.5)] sm:px-6"
+        className="mx-auto flex max-w-4xl flex-col items-center lg:max-w-6xl lg:items-start lg:text-left gap-5 px-4 pb-12 pt-4 md:relative md:gap-4 md:pb-20 md:pt-14 lg:pb-24 lg:pt-16 text-center [text-shadow:0_1px_14px_rgba(0,0,0,0.5)] sm:px-6"
       >
         {site.google.hasReviews && (
           <div
@@ -46,7 +46,7 @@ export function Hero() {
         )}
 
         <h1
-          className="animate-rise font-serif text-4xl font-bold leading-[1.05] sm:text-5xl lg:text-6xl"
+          className="animate-rise font-serif text-4xl font-bold leading-[1.05] sm:text-5xl lg:max-w-[11.5em] lg:text-[3.4rem]"
         >
           Votre{" "}
           <span className="relative inline-block text-cta [text-shadow:0_2px_16px_rgba(0,0,0,0.35)]">
@@ -61,13 +61,13 @@ export function Hero() {
           <span className="text-accent-soft"> et {site.radiusKm} km autour</span>
         </h1>
 
-        <p className="animate-rise max-w-2xl text-lg text-bg/90">
+        <p className="animate-rise max-w-2xl text-lg lg:max-w-xl text-bg/90">
           Peinture intérieure et ratissage, pose de bandes à placo, pose de sol et projet
           déco complet. Un travail propre, des délais tenus et un devis gratuit sans
           engagement.
         </p>
 
-        <ul className="animate-rise flex flex-wrap justify-center gap-x-6 gap-y-2">
+        <ul className="animate-rise flex flex-wrap justify-center gap-x-6 lg:justify-start gap-y-2">
           {valueProps.map((vp) => (
             <li key={vp} className="flex items-center gap-2 text-sm text-bg/90">
               <CheckIcon className="text-base text-accent-soft" />

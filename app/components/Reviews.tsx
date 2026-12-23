@@ -4,8 +4,6 @@ import { TrustindexWidget } from "./TrustindexWidget";
 import { StarIcon } from "./icons";
 import type { Review } from "../lib/site";
 
-const VISIBLE = 6;
-
 function Card({ r }: { r: Review }) {
   const initial = r.author.trim().charAt(0).toUpperCase();
   return (
@@ -41,6 +39,23 @@ function Card({ r }: { r: Review }) {
   );
 }
 
+// Avis enregistrés dans content/avis.json, affichés quand Trustindex ne répond pas.
+function SavedReviews() {
+  if (reviews.length === 0) return null;
+  return (
+    <>
+      <ul className="-mx-4 mt-10 flex snap-x snap-mandatory items-start gap-4 overflow-x-auto px-4 pb-5 text-left sm:-mx-6 sm:px-6">
+        {reviews.map((r, i) => (
+          <li key={i} className="w-[84%] shrink-0 snap-center sm:w-[46%] lg:w-[31%]">
+            <Card r={r} />
+          </li>
+        ))}
+      </ul>
+      <p className="mt-1 text-sm text-ink-soft">Faites défiler pour lire les {reviews.length} avis</p>
+    </>
+  );
+}
+
 // Reviews section on a full-width charcoal band (marks a section change), with
 // white review cards.
 export function Reviews({ bg = "bg-sage-soft" }: { bg?: string } = {}) {
@@ -62,27 +77,11 @@ export function Reviews({ bg = "bg-sage-soft" }: { bg?: string } = {}) {
         </p>
 
         {site.trustindex.widgetId ? (
-          <TrustindexWidget widgetId={site.trustindex.widgetId} />
-        ) : reviews.length > 0 && (
-          <>
-            <div className="mt-10 grid gap-5 text-left sm:grid-cols-2 lg:grid-cols-3">
-              {reviews.slice(0, VISIBLE).map((r, i) => (
-                <Card key={i} r={r} />
-              ))}
-            </div>
-            {reviews.length > VISIBLE && (
-              <details className="group mt-5">
-                <summary className="mx-auto inline-flex cursor-pointer list-none items-center gap-2 rounded-full px-6 py-3 text-sm font-semibold text-ink ring-1 ring-accent/40 transition-colors hover:bg-white/60 group-open:hidden bg-white/50">
-                  Voir plus d&apos;avis ({reviews.length - VISIBLE})
-                </summary>
-                <div className="grid gap-5 text-left sm:grid-cols-2 lg:grid-cols-3">
-                  {reviews.slice(VISIBLE).map((r, i) => (
-                    <Card key={i} r={r} />
-                  ))}
-                </div>
-              </details>
-            )}
-          </>
+          <TrustindexWidget widgetId={site.trustindex.widgetId}>
+            <SavedReviews />
+          </TrustindexWidget>
+        ) : (
+          <SavedReviews />
         )}
 
         <div className="mt-10 flex flex-wrap items-center justify-center gap-3">
@@ -91,7 +90,7 @@ export function Reviews({ bg = "bg-sage-soft" }: { bg?: string } = {}) {
               href={site.google.writeReviewUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-full bg-cta px-6 py-3 text-sm font-semibold text-ink transition-colors hover:bg-[color-mix(in_srgb,var(--color-cta)_88%,black)]"
+              className="inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-semibold text-ink ring-1 ring-accent/40 transition-colors hover:bg-white/60"
             >
               Laisser un avis sur Google
             </a>
