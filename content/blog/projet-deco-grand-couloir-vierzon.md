@@ -26,7 +26,7 @@ Dans un couloir étroit, un plafond coloré peut sembler risqué. Bien pensé, c
 
 ## Les étapes du chantier
 
-1. **Le conseil déco.** On choisit ensemble la teinte, les zones à colorer et celles à garder claires, en tenant compte de la lumière et du mobilier.
+1. **Le conseil déco.** Je choisis avec vous la teinte, les zones à colorer et celles à garder claires, en tenant compte de la lumière et du mobilier.
 2. **La protection du chantier.** Sols en carrelage, plinthes, interrupteurs et encadrements sont protégés avant toute intervention.
 3. **Le ratissage.** Murs et plafonds sont [ratissés](/blog/ratissage-marmagne/) pour obtenir une surface parfaitement lisse. C'est indispensable avec une teinte soutenue : la couleur révèle le moindre défaut.
 4. **La peinture des portes.** Les portes à moulures et leurs encadrements sont poncés, puis repeints. Ce détail change tout dans un couloir où les portes sont nombreuses.
@@ -79,4 +79,4 @@ Je réalise des projets de décoration et de peinture intérieure à Vierzon et 
 
 ## Un projet déco à Vierzon ?
 
-Contactez-moi pour un devis gratuit : je viens voir votre couloir ou votre pièce, nous échangeons sur vos envies et je vous réponds sous 24 h. Pour en savoir plus, consultez la page [projet déco complet](/decoration-peinture-bourges/).
+Contactez-moi pour un devis gratuit : je viens voir votre couloir ou votre pièce, j'échange avec vous sur vos envies et je vous réponds sous 24 h. Pour en savoir plus, consultez la page [projet déco complet](/decoration-peinture-bourges/).

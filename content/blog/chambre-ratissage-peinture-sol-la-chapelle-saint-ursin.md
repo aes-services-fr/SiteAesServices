@@ -1,6 +1,6 @@
 ---
 title: "Refaire une chambre à La Chapelle-Saint-Ursin : ratissage, peinture et pose de sol"
-description: "Ratissage des murs, mise en peinture et pose de sol dans une chambre à La Chapelle-Saint-Ursin : ordre des travaux, durée, prix à partir de 25 €/m² et 40 €/m², un seul intervenant."
+description: "Ratissage des murs, mise en peinture et pose de sol dans une chambre à La Chapelle-Saint-Ursin : ordre des travaux, durée, prix à partir de 25 €/m² et 50 €/m², un seul intervenant."
 date: 2026-11-30
 category: mise-en-peinture
 city: La Chapelle-Saint-Ursin
@@ -14,23 +14,23 @@ La Chapelle-Saint-Ursin est toute proche de Bourges et fait partie de ma zone d'
 
 ## Pourquoi l'ordre des travaux compte
 
-Chaque étape salit ou abîme la précédente si elle est faite dans le mauvais sens. Le ponçage d'un ratissage produit une poussière très fine, la peinture peut laisser des gouttes, et un sol neuf se raye ou se tache facilement. L'ordre qui fonctionne est toujours le même : on travaille de haut en bas, et le sol vient en dernier.
+Chaque étape salit ou abîme la précédente si elle est faite dans le mauvais sens. Le ponçage d'un ratissage produit une poussière très fine, la peinture peut laisser des gouttes, et un sol neuf se raye ou se tache facilement. L'ordre qui fonctionne est toujours le même : je travaille de haut en bas, et le sol vient en dernier.
 
 ## Les étapes d'une chambre rénovée de A à Z
 
 1. **Visite et devis.** Je regarde l'état des murs, du plafond et du sol, je prends les surfaces et je vous dis ce qui est vraiment nécessaire. Le devis détaille chaque prestation.
 2. **Protection et préparation.** Mobilier retiré ou regroupé et protégé, fenêtres et prises masquées, sol protégé tant qu'il est en place.
-3. **Ratissage (si besoin).** Une fine couche d'enduit sur les murs pour obtenir une surface lisse : papier peint retiré, murs fissurés ou irréguliers, ancienne peinture en mauvais état. Voir mon article sur le [ratissage de murs](/blog/ratissage-marmagne/). Sur du placo neuf, on commence par les [bandes à placo](/blog/bandes-placo-bourges/).
+3. **Ratissage (si besoin).** Une fine couche d'enduit sur les murs pour obtenir une surface lisse : papier peint retiré, murs fissurés ou irréguliers, ancienne peinture en mauvais état. Voir mon article sur le [ratissage de murs](/blog/ratissage-marmagne/). Sur du placo neuf, je commence par les [bandes à placo](/blog/bandes-placo-bourges/).
 4. **Ponçage et dépoussiérage.** Les murs sont poncés, puis nettoyés avant de peindre.
 5. **Mise en peinture.** Sous-couche, puis deux couches de finition sur le plafond et les murs. Voir mon article sur la [mise en peinture](/blog/mise-en-peinture-bourges/).
-6. **Pose du sol.** Une fois la peinture sèche, on retire l'ancien revêtement si nécessaire, on prépare le support, on pose la sous-couche puis les lames, parquet stratifié ou lames PVC clipsables. Voir mon article sur la [pose de parquet à La Chapelle-Saint-Ursin](/blog/pose-parquet-la-chapelle-saint-ursin/).
+6. **Pose du sol.** Une fois la peinture sèche, je retire l'ancien revêtement si nécessaire, je prépare le support, je pose la sous-couche puis les lames, parquet stratifié ou lames PVC clipsables. Voir mon article sur la [pose de parquet à La Chapelle-Saint-Ursin](/blog/pose-parquet-la-chapelle-saint-ursin/).
 7. **Finitions.** Plinthes, seuils et retouches, puis nettoyage complet de la pièce.
 
 ![Chambre aux murs rose poudré et au parquet clair, après peinture](/images/realisations/r36.jpg)
 
 ## Pourquoi poser le sol en dernier ?
 
-Parce qu'un sol neuf n'aime pas les chantiers : poussière de ponçage, projections de peinture, passages d'échelle. En posant les lames une fois les murs et le plafond terminés, vous obtenez un sol parfaitement propre, sans avoir à le protéger pendant toute la durée des travaux. Si votre sol est déjà posé, je le protège soigneusement avant de peindre : nous voyons cela ensemble lors de la visite.
+Parce qu'un sol neuf n'aime pas les chantiers : poussière de ponçage, projections de peinture, passages d'échelle. En posant les lames une fois les murs et le plafond terminés, vous obtenez un sol parfaitement propre, sans avoir à le protéger pendant toute la durée des travaux. Si votre sol est déjà posé, je le protège soigneusement avant de peindre : je regarde cela avec vous lors de la visite.
 
 ## Combien de temps faut-il pour une chambre ?
 
@@ -38,7 +38,7 @@ Cela dépend de la surface, de l'état de départ et du temps de séchage entre 
 
 ## Combien coûte la rénovation d'une chambre ?
 
-Chez AES SERVICES, les prix démarrent **à partir de 25 €/m²** pour la mise en peinture et pour le ratissage, et **à partir de 40 €/m²** pour la pose de sol (pose seule). Pour une chambre de 12 m², cela représente à titre indicatif environ 1 050 € pour la peinture des murs et du plafond (environ 42 m²) et 480 € pour la pose du sol, ratissage en plus si vos murs en ont besoin. Ces chiffres restent indicatifs et sous réserve d'un rendez-vous sur place : le prix final dépend de l'état des supports et de la complexité du chantier.
+Chez AES SERVICES, les prix démarrent **à partir de 25 €/m²** pour la mise en peinture et pour le ratissage, et **à partir de 50 €/m²** pour la pose de sol (pose seule). Pour une chambre de 12 m², cela représente à titre indicatif environ 1 050 € pour la peinture des murs et du plafond (environ 42 m²) et 600 € pour la pose du sol, ratissage en plus si vos murs en ont besoin. Ces chiffres restent indicatifs et sous réserve d'un rendez-vous sur place : le prix final dépend de l'état des supports et de la complexité du chantier.
 
 Le prix dépend aussi :
 

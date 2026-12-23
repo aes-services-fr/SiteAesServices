@@ -30,7 +30,7 @@ Les bandes assurent trois choses :
 
 ## Les étapes d'un traitement de joints
 
-1. **Contrôle des plaques.** Je vérifie la pose, les vis et l'état des chants. Si une plaque est mal fixée, on le signale avant de commencer.
+1. **Contrôle des plaques.** Je vérifie la pose, les vis et l'état des chants. Si une plaque est mal fixée, je le signale avant de commencer.
 2. **Enduit de collage et bande.** L'enduit est appliqué dans le joint, la bande est posée et marouflée pour chasser l'air.
 3. **Passes de finition.** Une ou plusieurs passes d'enduit, plus larges à chaque fois, pour noyer la jonction dans le mur.
 4. **Séchage.** Chaque passe doit être sèche avant la suivante. Le temps dépend de l'épaisseur et de la pièce.
@@ -39,9 +39,9 @@ Les bandes assurent trois choses :
 
 ## Bandes seules ou bandes et ratissage ?
 
-Tout dépend du rendu que vous attendez. Sur des plaques neuves, les bandes suffisent pour obtenir une base propre. Si vous voulez un mur parfaitement lisse sur toute sa surface, par exemple avant une peinture mate ou une couleur soutenue, on ajoute un [ratissage](/blog/ratissage-marmagne/) : une fine couche d'enduit sur l'ensemble du placo.
+Tout dépend du rendu que vous attendez. Sur des plaques neuves, les bandes suffisent pour obtenir une base propre. Si vous voulez un mur parfaitement lisse sur toute sa surface, par exemple avant une peinture mate ou une couleur soutenue, j'ajoute un [ratissage](/blog/ratissage-marmagne/) : une fine couche d'enduit sur l'ensemble du placo.
 
-Sur des plaques neuves, le ratissage se fait directement, sans primaire d'accrochage : le support est neuf et sain. C'est un point que nous voyons ensemble lors de la visite, selon l'état de départ et votre exigence de finition.
+Sur des plaques neuves, le ratissage se fait directement, sans primaire d'accrochage : le support est neuf et sain. C'est un point que je vois avec vous lors de la visite, selon l'état de départ et votre exigence de finition.
 
 ![Couloir de maison aux murs lisses après bandes et ratissage, avant peinture](/images/realisations/IMG_2068.jpeg)
 
