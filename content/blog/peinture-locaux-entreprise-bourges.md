@@ -8,7 +8,7 @@ image: /images/realisations/r49.jpg
 imageAlt: "Locaux d'entreprise repeints en blanc à Bourges, plafond à dalles, poutres métalliques bleues et parquet gris"
 ---
 
-Des murs qui jaunissent, des traces de passage, des teintes datées : un local professionnel vieillit vite, et c'est la première chose que voient vos clients, vos partenaires et vos équipes. À Bourges, nous avons repeint des locaux d'entreprise en blanc : un chantier qui redonne de la lumière et un aspect net, sans toucher à ce qui fait le caractère des lieux.
+Des murs qui jaunissent, des traces de passage, des teintes datées : un local professionnel vieillit vite, et c'est la première chose que voient vos clients, vos partenaires et vos équipes. À Bourges, j'ai repeint des locaux d'entreprise en blanc : un chantier qui redonne de la lumière et un aspect net, sans toucher à ce qui fait le caractère des lieux.
 
 ## Le projet : des locaux remis à neuf, tout en blanc
 
@@ -27,10 +27,10 @@ Le blanc est un choix très courant en local professionnel, et pour de bonnes ra
 
 ## Les étapes du chantier
 
-1. **La visite et le devis.** Nous venons voir les lieux, mesurons les surfaces et notons les points particuliers : hauteurs sous plafond, éléments à protéger, accès. Le devis est gratuit et détaillé.
-2. **La planification.** Nous choisissons avec vous les jours d'intervention, pour gêner le moins possible votre activité.
+1. **La visite et le devis.** Je viens voir les lieux, je mesure les surfaces et je note les points particuliers : hauteurs sous plafond, éléments à protéger, accès. Le devis est gratuit et détaillé.
+2. **La planification.** Je choisis avec vous les jours d'intervention, pour gêner le moins possible votre activité.
 3. **La protection du chantier.** Sol, mobilier, plafond à dalles, luminaires, prises et menuiseries sont protégés avant de commencer. Un parquet ou un sol neuf ne doit jamais prendre une éclaboussure.
-4. **La préparation des murs.** Lessivage, rebouchage des trous et des fissures, ponçage et dépoussiérage. Sur des murs marqués par les années, une [reprise d'enduit](/ratissage-bourges/) peut être nécessaire : nous vous le disons lors du devis.
+4. **La préparation des murs.** Lessivage, rebouchage des trous et des fissures, ponçage et dépoussiérage. Sur des murs marqués par les années, une [reprise d'enduit](/ratissage-bourges/) peut être nécessaire : je vous le dis lors du devis.
 5. **L'impression et deux couches de finition.** Une sous-couche pour uniformiser le support, puis deux couches de finition croisées, avec des angles et des raccords nets.
 6. **Le nettoyage.** Les protections sont retirées, le chantier est nettoyé, et les locaux sont prêts à être utilisés.
 
@@ -42,7 +42,7 @@ Le choix dépend de l'usage de la pièce :
 - **Satiné** pour les zones de passage, les couloirs et les pièces où l'on frotte les murs : plus facile à nettoyer.
 - **Une peinture lessivable**, adaptée aux lieux très fréquentés.
 
-Nous vous conseillons lors de la visite selon l'usage de chaque pièce. Pour mieux comprendre les finitions, voir notre article sur la [mise en peinture à Bourges](/blog/mise-en-peinture-bourges/).
+Je vous conseille lors de la visite selon l'usage de chaque pièce. Pour mieux comprendre les finitions, voir mon article sur la [mise en peinture à Bourges](/blog/mise-en-peinture-bourges/).
 
 ## Combien coûte la peinture d'un local professionnel ?
 
@@ -54,30 +54,30 @@ Chez AES SERVICES, la mise en peinture démarre **à partir de 25 €/m²**. Le 
 - les éléments à protéger ou à contourner : plafond à dalles, poutres, menuiseries, mobilier ;
 - les contraintes de planning (jours ou horaires imposés).
 
-Le devis est gratuit, sans engagement, avec le détail ligne par ligne. Pour une première idée, vous pouvez utiliser notre [estimateur de devis](/estimation-devis/).
+Le devis est gratuit, sans engagement, avec le détail ligne par ligne. Pour une première idée, vous pouvez utiliser mon [estimateur de devis](/estimation-devis/).
 
 ## Questions fréquentes
 
 ### Peut-on repeindre des locaux sans arrêter l'activité ?
 
-Cela dépend de la configuration. Nous planifions le chantier avec vous, pièce par pièce si besoin, pour limiter la gêne. Parlez-nous de vos contraintes lors de la visite.
+Cela dépend de la configuration. Je planifie le chantier avec vous, pièce par pièce si besoin, pour limiter la gêne. Parlez-moi de vos contraintes lors de la visite.
 
 ### Peignez-vous aussi les plafonds à dalles ?
 
-Nous peignons les murs, les plafonds et les boiseries. Pour un plafond à dalles, nous vérifions d'abord le type de dalles avant de conseiller de les peindre ou non : certaines dalles techniques ne s'y prêtent pas.
+Je peins les murs, les plafonds et les boiseries. Pour un plafond à dalles, je vérifie d'abord le type de dalles avant de conseiller de les peindre ou non : certaines dalles techniques ne s'y prêtent pas.
 
 ### Quelle teinte choisir pour un local professionnel ?
 
-Le blanc reste le plus utilisé, car il éclaire et convient à tous les usages. Vous pouvez aussi garder un mur d'accent à la couleur de votre entreprise : voir notre page [projet déco complet](/decoration-peinture-bourges/).
+Le blanc reste le plus utilisé, car il éclaire et convient à tous les usages. Vous pouvez aussi garder un mur d'accent à la couleur de votre entreprise : voir la page [projet déco complet](/decoration-peinture-bourges/).
 
 ### Intervenez-vous à Bourges et autour ?
 
-Oui. Nous intervenons à Bourges et dans un rayon de 30 km, de Saint-Doulchard à Mehun-sur-Yèvre et de Trouy à Marmagne.
+Oui. J'interviens à Bourges et dans un rayon de 30 km, de Saint-Doulchard à Mehun-sur-Yèvre et de Trouy à Marmagne.
 
 ## Peinture de locaux à Bourges et dans le Cher
 
-Nous peignons des locaux professionnels à Bourges et dans les communes proches : La Chapelle-Saint-Ursin, Saint-Doulchard, Asnières-lès-Bourges, Morthomiers, Saint-Germain-du-Puy, Trouy, Marmagne, Plaimpied-Givaudins et Saint-Florent-sur-Cher. Dites-nous où se trouvent vos locaux : nous confirmons le déplacement et le devis sous 24 h.
+Je peins des locaux professionnels à Bourges et dans les communes proches : La Chapelle-Saint-Ursin, Saint-Doulchard, Asnières-lès-Bourges, Morthomiers, Saint-Germain-du-Puy, Trouy, Marmagne, Plaimpied-Givaudins et Saint-Florent-sur-Cher. Dites-moi où se trouvent vos locaux : je confirme le déplacement et le devis sous 24 h.
 
 ## Des locaux à repeindre à Bourges ?
 
-Contactez-nous pour un devis gratuit : nous venons voir vos locaux, nous échangeons sur vos besoins et nous vous répondons sous 24 h. Pour en savoir plus, consultez notre page [peinture intérieure](/peinture-interieure-bourges/).
+Contactez-moi pour un devis gratuit : je viens voir vos locaux, nous échangeons sur vos besoins et je vous réponds sous 24 h. Pour en savoir plus, consultez la page [peinture intérieure](/peinture-interieure-bourges/).

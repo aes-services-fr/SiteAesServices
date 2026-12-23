@@ -10,7 +10,7 @@ imageAlt: "Chambre en cours de rénovation à La Chapelle-Saint-Ursin : murs en 
 
 Vous habitez La Chapelle-Saint-Ursin et vous voulez changer le sol de votre salon, de votre chambre ou de tout votre logement ? Parquet stratifié ou lames clipsables : la pose est rapide quand elle est bien préparée, et elle change complètement l'allure d'une pièce. Voici comment se déroule une pose de parquet, ce qui fait varier le prix et les points à surveiller.
 
-La Chapelle-Saint-Ursin est toute proche de Bourges et fait partie de notre zone d'intervention : nous nous déplaçons gratuitement pour voir votre sol, prendre les mesures et établir le devis.
+La Chapelle-Saint-Ursin est toute proche de Bourges et fait partie de ma zone d'intervention : je me déplace gratuitement pour voir votre sol, prendre les mesures et établir le devis.
 
 ## Parquet stratifié ou lames clipsables : de quoi parle-t-on ?
 
@@ -25,7 +25,7 @@ Dans les deux cas, le rendu est net et le chantier va vite : on peut généralem
 
 ## Les étapes d'une pose de parquet
 
-1. **Visite et relevé des mesures.** Nous regardons l'état du sol, les seuils, les portes et les plinthes, et nous calculons la surface avec une marge pour les chutes de coupe.
+1. **Visite et relevé des mesures.** Je regarde l'état du sol, les seuils, les portes et les plinthes, et je calcule la surface avec une marge pour les chutes de coupe.
 2. **Préparation du support.** Le sol doit être propre, sec, plan et solide. Les petites irrégularités sont rattrapées : un parquet flottant posé sur un support bosselé finit par craquer ou par se déformer.
 3. **Sous-couche.** Elle isole du bruit et de l'humidité, et compense les petits défauts du support.
 4. **Pose des lames.** Elles sont clipsées rang par rang, avec des découpes propres autour des encadrements de portes, des tuyaux et des angles.
@@ -34,15 +34,15 @@ Dans les deux cas, le rendu est net et le chantier va vite : on peut généralem
 
 ## Peindre avant ou après la pose du sol ?
 
-C'est la question que l'on nous pose le plus souvent, et la réponse est simple : **les peintures d'abord, le sol ensuite** quand c'est possible. On peut ainsi travailler librement, sans protéger un sol neuf, et le parquet arrive sur des murs terminés.
+C'est la question que l'on me pose le plus souvent, et la réponse est simple : **les peintures d'abord, le sol ensuite** quand c'est possible. On peut ainsi travailler librement, sans protéger un sol neuf, et le parquet arrive sur des murs terminés.
 
 Si vous gardez vos plinthes, la finition au joint acrylique permet de raccorder proprement le sol au mur, sans les déposer. C'est l'un des avantages de confier la peinture et la pose de sol au même intervenant : tout s'enchaîne dans le bon ordre, avec un seul interlocuteur.
 
 ## Quels sols peut-on recouvrir ?
 
-Le parquet clipsable se pose sur la plupart des sols existants, à condition qu'ils soient sains et plans : carrelage, ancien parquet, dalle, chape. Nous vérifions cela lors de la visite et nous vous disons honnêtement si une préparation supplémentaire est nécessaire.
+Le parquet clipsable se pose sur la plupart des sols existants, à condition qu'ils soient sains et plans : carrelage, ancien parquet, dalle, chape. Je vérifie cela lors de la visite et je vous dis honnêtement si une préparation supplémentaire est nécessaire.
 
-Nous ne posons ni moquette ni lino, mais nous pouvons vous conseiller un revêtement clipsable adapté à votre pièce.
+Je ne pose ni moquette ni lino, mais je peux vous conseiller un revêtement clipsable adapté à votre pièce.
 
 ## Combien coûte une pose de parquet à La Chapelle-Saint-Ursin ?
 
@@ -53,7 +53,7 @@ Chez AES SERVICES, la pose de sol démarre **à partir de 40 €/m²**. Ce tarif
 - du nombre de découpes (pièces avec beaucoup d'angles, d'encadrements, de seuils) ;
 - des finitions : plinthes, barres de seuil, joint acrylique.
 
-La fourniture des lames est chiffrée à part, sur une ligne distincte de votre devis. Nous pouvons nous en charger, avec un nuancier de plusieurs coloris à vous présenter, ou vous pouvez choisir vos lames chez le fournisseur de votre choix : nous posons alors celles que vous avez sélectionnées.
+La fourniture des lames est chiffrée à part, sur une ligne distincte de votre devis. Je peux m'en charger, avec un nuancier de plusieurs coloris à vous présenter, ou vous pouvez choisir vos lames chez le fournisseur de votre choix : je pose alors celles que vous avez sélectionnées.
 
 Pour vous donner une idée : une chambre de 12 m² représente environ 480 € de pose au tarif de départ, hors fourniture des lames. Ce chiffre reste indicatif et sous réserve d'un rendez-vous sur place : le prix final dépend du support. Il figure ensuite ligne par ligne sur votre devis, gratuit et sans engagement.
 
@@ -65,11 +65,11 @@ Beaucoup de rénovations regroupent plusieurs travaux : [ratissage](/blog/ratiss
 
 ### Peut-on poser un parquet clipsable sur du carrelage ?
 
-Oui, si le carrelage est bien fixé et plan. Les joints trop creux sont rattrapés avant la pose. Nous évaluons cela lors de la visite.
+Oui, si le carrelage est bien fixé et plan. Les joints trop creux sont rattrapés avant la pose. J'évalue cela lors de la visite.
 
 ### Combien de temps dure la pose ?
 
-Pour une pièce, la pose se fait en général en une journée. Pour un logement entier, comptez davantage de temps selon la surface : nous vous donnons un délai précis sur le devis.
+Pour une pièce, la pose se fait en général en une journée. Pour un logement entier, comptez davantage de temps selon la surface : je vous donne un délai précis sur le devis.
 
 ### Peut-on marcher dessus tout de suite ?
 
@@ -77,20 +77,20 @@ Oui. Un parquet clipsable ne demande ni colle ni séchage : le sol est utilisabl
 
 ### Faut-il retirer les plinthes ?
 
-Pas forcément. Si vos plinthes sont en bon état, nous les conservons et nous posons un joint acrylique au ras du sol. Si elles sont abîmées ou si vous voulez les changer, nous les remplaçons.
+Pas forcément. Si vos plinthes sont en bon état, je les conserve et je pose un joint acrylique au ras du sol. Si elles sont abîmées ou si vous voulez les changer, je les remplace.
 
 ### Le parquet stratifié supporte-t-il l'humidité ?
 
-Il craint l'eau stagnante. Pour une entrée, une cuisine ou toute pièce exposée à l'eau, nous vous conseillons plutôt des lames PVC clipsables, résistantes à l'eau.
+Il craint l'eau stagnante. Pour une entrée, une cuisine ou toute pièce exposée à l'eau, je vous conseille plutôt des lames PVC clipsables, résistantes à l'eau.
 
 ### Intervenez-vous à La Chapelle-Saint-Ursin ?
 
-Oui. La Chapelle-Saint-Ursin est dans notre zone d'intervention, comme Bourges et les communes situées dans un rayon de 30 km.
+Oui. La Chapelle-Saint-Ursin est dans ma zone d'intervention, comme Bourges et les communes situées dans un rayon de 30 km.
 
 ## Pose de sol à La Chapelle-Saint-Ursin, Bourges et dans le Cher
 
-Nous posons parquet stratifié et lames clipsables à La Chapelle-Saint-Ursin, à Bourges et dans les communes voisines : Saint-Doulchard, Marmagne, Trouy, Saint-Germain-du-Puy, Plaimpied-Givaudins, Mehun-sur-Yèvre, Saint-Florent-sur-Cher et jusqu'à 30 km autour de Bourges. Dites-nous où se trouve votre logement : nous confirmons le déplacement et le devis sous 24 h.
+Je pose parquet stratifié et lames clipsables à La Chapelle-Saint-Ursin, à Bourges et dans les communes voisines : Saint-Doulchard, Marmagne, Trouy, Saint-Germain-du-Puy, Plaimpied-Givaudins, Mehun-sur-Yèvre, Saint-Florent-sur-Cher et jusqu'à 30 km autour de Bourges. Dites-moi où se trouve votre logement : je confirme le déplacement et le devis sous 24 h.
 
 ## Un sol à refaire à La Chapelle-Saint-Ursin ?
 
-Contactez-nous pour un devis gratuit : nous venons voir votre sol, nous vous conseillons le revêtement adapté à votre pièce et nous vous répondons sous 24 h. Pour en savoir plus, consultez notre page [pose de sol à Bourges](/pose-de-sol-bourges/).
+Contactez-moi pour un devis gratuit : je viens voir votre sol, je vous conseille le revêtement adapté à votre pièce et je vous réponds sous 24 h. Pour en savoir plus, consultez la page [pose de sol à Bourges](/pose-de-sol-bourges/).

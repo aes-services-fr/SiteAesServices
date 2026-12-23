@@ -8,7 +8,7 @@ image: /images/realisations/vierzon-couloir-terracotta-banc-poutre.jpg
 imageAlt: "Grand couloir à Vierzon avec plafond et mur du fond terracotta, poutre peinte, suspension en rotin et portes à moulures"
 ---
 
-Un grand couloir est souvent la pièce qu'on néglige : on le traverse, on ne s'y arrête pas. C'est pourtant la première chose que l'on voit en entrant, et celle qui relie toutes les pièces. À Vierzon, nous avons pris ce parti : transformer un long couloir en vraie pièce de caractère, avec un projet déco complet, du conseil couleur jusqu'aux finitions.
+Un grand couloir est souvent la pièce qu'on néglige : on le traverse, on ne s'y arrête pas. C'est pourtant la première chose que l'on voit en entrant, et celle qui relie toutes les pièces. À Vierzon, j'ai pris ce parti : transformer un long couloir en vraie pièce de caractère, avec un projet déco complet, du conseil couleur jusqu'aux finitions.
 
 ## Le projet : un couloir qui a du caractère
 
@@ -36,7 +36,7 @@ Dans un couloir étroit, un plafond coloré peut sembler risqué. Bien pensé, c
 
 ## Les portes : le détail qui finit le projet
 
-Dans un couloir, les portes occupent une grande partie du regard. Des portes à moulures abîmées ou jaunies gâchent le plus beau mur. Les repeindre dans une teinte claire, avec une finition adaptée, redonne du relief aux moulures et fait ressortir la couleur du mur voisin. Pour le choix de la finition, voir notre article sur la [mise en peinture à Bourges](/blog/mise-en-peinture-bourges/) : mat, velours, satiné ou brillant.
+Dans un couloir, les portes occupent une grande partie du regard. Des portes à moulures abîmées ou jaunies gâchent le plus beau mur. Les repeindre dans une teinte claire, avec une finition adaptée, redonne du relief aux moulures et fait ressortir la couleur du mur voisin. Pour le choix de la finition, voir mon article sur la [mise en peinture à Bourges](/blog/mise-en-peinture-bourges/) : mat, velours, satiné ou brillant.
 
 ![Placard à portes moulurées repeintes et mur terracotta dans un couloir à Vierzon](/images/realisations/vierzon-couloir-placard-portes-moulurees.jpg)
 
@@ -53,13 +53,13 @@ Un projet de décoration se fait **sur devis**. Le prix dépend :
 - du nombre de portes et d'encadrements à repeindre ;
 - des éléments particuliers : poutre, trappe, placards, plinthes.
 
-Le devis est gratuit, sans engagement et détaillé. Pour une première idée du coût d'une peinture classique, vous pouvez utiliser notre [estimateur de devis](/estimation-devis/).
+Le devis est gratuit, sans engagement et détaillé. Pour une première idée du coût d'une peinture classique, vous pouvez utiliser mon [estimateur de devis](/estimation-devis/).
 
 ## Questions fréquentes
 
 ### Peut-on peindre un plafond en terracotta dans un petit couloir ?
 
-Oui, à condition de bien doser : plafond et un seul mur en couleur, le reste clair. Nous vous conseillons lors de la visite selon la lumière et les proportions du couloir.
+Oui, à condition de bien doser : plafond et un seul mur en couleur, le reste clair. Je vous conseille lors de la visite selon la lumière et les proportions du couloir.
 
 ### Faut-il ratisser avant de peindre en couleur foncée ?
 
@@ -71,12 +71,12 @@ Oui. Ponçage, sous-couche et finition sont compris dans le devis, avec la finit
 
 ### Intervenez-vous à Vierzon ?
 
-Oui. Nous intervenons à Bourges et à Vierzon, ainsi que dans les communes alentour.
+Oui. J'interviens à Bourges et à Vierzon, ainsi que dans les communes alentour.
 
 ## Peintre à Vierzon et dans le Cher
 
-Nous réalisons des projets de décoration et de peinture intérieure à Vierzon et autour : Mehun-sur-Yèvre, Foëcy, Méreau, Vignoux-sur-Barangeon, Saint-Hilaire-de-Court, ainsi qu'à Bourges et dans les communes voisines. Dites-nous où se trouve votre logement : nous confirmons le déplacement et le devis sous 24 h.
+Je réalise des projets de décoration et de peinture intérieure à Vierzon et autour : Mehun-sur-Yèvre, Foëcy, Méreau, Vignoux-sur-Barangeon, Saint-Hilaire-de-Court, ainsi qu'à Bourges et dans les communes voisines. Dites-moi où se trouve votre logement : je confirme le déplacement et le devis sous 24 h.
 
 ## Un projet déco à Vierzon ?
 
-Contactez-nous pour un devis gratuit : nous venons voir votre couloir ou votre pièce, nous échangeons sur vos envies et nous vous répondons sous 24 h. Pour en savoir plus, consultez notre page [projet déco complet](/decoration-peinture-bourges/).
+Contactez-moi pour un devis gratuit : je viens voir votre couloir ou votre pièce, nous échangeons sur vos envies et je vous réponds sous 24 h. Pour en savoir plus, consultez la page [projet déco complet](/decoration-peinture-bourges/).
