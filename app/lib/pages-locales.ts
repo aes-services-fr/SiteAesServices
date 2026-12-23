@@ -251,10 +251,10 @@ export const localPages: LocalPage[] = [
     serviceId: "decoration-couleur",
     title: "Projet déco complet à Bourges : conseil, planche visuelle et chantier",
     description:
-      "Décoration d'intérieur à Bourges et 30 km autour : conseil déco, planche visuelle et chantier de peinture et mise en couleur, avec une seule équipe. Devis gratuit sous 24h.",
+      "Décoration d'intérieur à Bourges et 30 km autour : conseil déco, planche visuelle et chantier de peinture et mise en couleur, avec un seul interlocuteur. Devis gratuit sous 24h.",
     h1: "Projet déco complet à Bourges : du conseil au chantier",
     intro: [
-      "Choisir les couleurs, imaginer l'ambiance d'une pièce, puis trouver quelqu'un pour tout réaliser : c'est souvent là que les projets de décoration s'enlisent. Avec le projet déco complet, tout se fait avec la même équipe, de l'idée jusqu'aux travaux.",
+      "Choisir les couleurs, imaginer l'ambiance d'une pièce, puis trouver quelqu'un pour tout réaliser : c'est souvent là que les projets de décoration s'enlisent. Avec le projet déco complet, vous gardez un seul interlocuteur, de l'idée jusqu'aux travaux.",
       "Je propose cet accompagnement avec ma décoratrice : elle vous conseille sur l'ambiance, les couleurs et l'esprit de chaque pièce, puis je réalise les travaux de peinture et de mise en couleur à Bourges et dans un rayon de 30 km. Vous retrouvez ci-dessous des chantiers réels : vert olive, terracotta, bleu, taupe.",
     ],
     forWho: [
@@ -266,7 +266,7 @@ export const localPages: LocalPage[] = [
     steps: [
       {
         title: "Conseil déco",
-        text: "Nous définissons ensemble votre projet : l'ambiance, les couleurs et l'esprit de chaque pièce.",
+        text: "Je définis avec vous votre projet : l'ambiance, les couleurs et l'esprit de chaque pièce.",
       },
       {
         title: "Planche visuelle déco",
@@ -291,7 +291,7 @@ export const localPages: LocalPage[] = [
     faqs: [
       {
         q: "En quoi consiste le projet déco complet ?",
-        a: "Un conseil déco pour définir l'ambiance et les couleurs, une planche visuelle pour voir le résultat prévu, puis le chantier de peinture et de mise en couleur. Une seule équipe, de l'idée aux travaux.",
+        a: "Un conseil déco pour définir l'ambiance et les couleurs, une planche visuelle pour voir le résultat prévu, puis le chantier de peinture et de mise en couleur. Un seul interlocuteur, de l'idée aux travaux.",
       },
       {
         q: "Puis-je ne faire que les travaux de peinture ?",
@@ -323,7 +323,7 @@ export const localPages: LocalPage[] = [
     steps: [
       {
         title: "Devis gratuit",
-        text: "On échange sur votre projet, la pièce et le type de sol qui vous convient. Réponse sous 24h.",
+        text: "J'échange avec vous sur votre projet, la pièce et le type de sol qui vous convient. Réponse sous 24h.",
       },
       {
         title: "Pose du sol",
