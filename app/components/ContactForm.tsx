@@ -17,10 +17,15 @@ export function ContactForm() {
 
   // Offre de fin d'année : activée par le clic sur le bouton du bandeau de l'offre.
   useEffect(() => {
+    // hasOffre() répond non dès que l'offre est terminée : la mention s'efface alors toute seule.
     const sync = () => setOffreState(hasOffre());
     sync();
     window.addEventListener(OFFRE_EVENT, sync);
-    return () => window.removeEventListener(OFFRE_EVENT, sync);
+    const t = setInterval(sync, 30_000);
+    return () => {
+      window.removeEventListener(OFFRE_EVENT, sync);
+      clearInterval(t);
+    };
   }, []);
 
   // Pré-remplit le message avec l'estimation faite sur /estimation-devis/.
@@ -123,8 +128,9 @@ export function ContactForm() {
     )}&body=${encodeURIComponent(body)}`;
   };
 
+  const label = "block text-sm font-semibold text-ink";
   const field =
-    "w-full rounded-xl border border-line bg-white px-4 py-3 text-sm text-ink outline-none placeholder:text-muted focus:border-accent focus:ring-2 focus:ring-accent/20";
+    "mt-1.5 w-full rounded-xl border border-line bg-white px-4 py-3 text-sm font-normal text-ink outline-none placeholder:text-muted focus:border-accent focus:ring-2 focus:ring-accent/20";
 
   if (status === "success") {
     return (
@@ -135,8 +141,8 @@ export function ContactForm() {
         <p className="font-serif text-lg font-bold text-ink">Demande envoyée !</p>
         <p className="max-w-xs text-sm text-ink-soft">
           {useApi
-            ? "Merci, nous avons bien reçu votre demande et vous recontactons sous 24h."
-            : "Votre logiciel de messagerie va s'ouvrir. Si rien ne se passe, écrivez-nous à " +
+            ? "Merci, j'ai bien reçu votre demande et je vous recontacte sous 24h."
+            : "Votre logiciel de messagerie va s'ouvrir. Si rien ne se passe, écrivez-moi à " +
               site.email +
               "."}
         </p>
@@ -145,7 +151,7 @@ export function ContactForm() {
   }
 
   return (
-    <form ref={formRef} onSubmit={onSubmit} className="grid gap-3">
+    <form ref={formRef} onSubmit={onSubmit} className="grid gap-4">
       {/* Honeypot anti-spam */}
       <input
         type="checkbox"
@@ -167,28 +173,34 @@ export function ContactForm() {
           </button>
         </div>
       )}
-      <div className="grid gap-3 sm:grid-cols-2">
-        <input name="firstname" required autoComplete="given-name" placeholder="Prénom *" className={field} />
-        <input name="lastname" required autoComplete="family-name" placeholder="Nom *" className={field} />
+      <div className="grid gap-4 sm:grid-cols-2">
+        <label className={label}>
+          Prénom *
+          <input name="firstname" required autoComplete="given-name" className={field} />
+        </label>
+        <label className={label}>
+          Nom *
+          <input name="lastname" required autoComplete="family-name" className={field} />
+        </label>
+        <label className={label}>
+          Email *
+          <input name="email" type="email" required autoComplete="email" className={field} />
+        </label>
+        <label className={label}>
+          Téléphone *
+          <input name="phone" type="tel" required autoComplete="tel" className={field} />
+        </label>
       </div>
-      <div className="grid gap-3 sm:grid-cols-2">
-        <input name="email" type="email" required autoComplete="email" placeholder="Email *" className={field} />
-        <input
-          name="phone"
-          type="tel"
+      <label className={label}>
+        Votre projet *
+        <textarea
+          name="message"
           required
-          autoComplete="tel"
-          placeholder="Téléphone *"
+          rows={4}
+          placeholder="Pièces à peindre, surface, délai souhaité…"
           className={field}
         />
-      </div>
-      <textarea
-        name="message"
-        required
-        rows={4}
-        placeholder="Décrivez votre projet (pièces, surface, délais…) *"
-        className={field}
-      />
+      </label>
       <button
         type="submit"
         disabled={status === "loading"}
@@ -198,11 +210,11 @@ export function ContactForm() {
       </button>
       {status === "error" && (
         <p className="text-xs text-red-600">
-          Une erreur est survenue. Réessayez ou appelez-nous au {site.phoneDisplay}.
+          Une erreur est survenue. Réessayez ou appelez-moi au {site.phoneDisplay}.
         </p>
       )}
       <p className="text-xs text-muted">
-        Champs marqués d&apos;un * obligatoires. Nous vous recontactons sous 24h.
+        Champs marqués d&apos;un * obligatoires. Je vous recontacte sous 24h.
       </p>
     </form>
   );

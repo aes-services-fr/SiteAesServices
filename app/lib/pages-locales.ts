@@ -72,7 +72,7 @@ export const localPages: LocalPage[] = [
     faqs: [
       {
         q: "Le ratissage est-il toujours nécessaire avant de peindre ?",
-        a: "Non. Sur un support sain et régulier, une révision d'enduit et une sous-couche suffisent. Le ratissage devient utile quand les murs sont abîmés, fissurés ou marqués par un ancien revêtement. Lors du devis gratuit, on vous dit ce dont vos murs ont réellement besoin.",
+        a: "Non. Sur un support sain et régulier, une révision d'enduit et une sous-couche suffisent. Le ratissage devient utile quand les murs sont abîmés, fissurés ou marqués par un ancien revêtement. Lors du devis gratuit, je vous dis ce dont vos murs ont réellement besoin.",
       },
       {
         q: "Peut-on ratisser et peindre dans la même intervention ?",
@@ -126,7 +126,7 @@ export const localPages: LocalPage[] = [
     faqs: [
       {
         q: "Fournissez-vous la peinture ?",
-        a: "Oui, nous fournissons des produits professionnels adaptés à chaque support. Nous pouvons aussi travailler avec vos produits si vous le souhaitez.",
+        a: "Oui, je fournis des produits professionnels adaptés à chaque support. Je peux aussi travailler avec vos produits si vous le souhaitez.",
       },
       {
         q: "Combien de temps dure le chantier ?",
@@ -134,7 +134,7 @@ export const localPages: LocalPage[] = [
       },
       {
         q: "Dois-je vider la pièce ?",
-        a: "Pas forcément. Le mobilier est déplacé et protégé. Pour un chantier complet, on vous indique à l'avance ce qu'il vaut mieux dégager.",
+        a: "Pas forcément. Le mobilier est déplacé et protégé. Pour un chantier complet, je vous indique à l'avance ce qu'il vaut mieux dégager.",
       },
     ],
   },
@@ -180,7 +180,7 @@ export const localPages: LocalPage[] = [
       },
       {
         q: "Intervenez-vous pour une simple reprise de joints ?",
-        a: "Oui, pour une reprise ponctuelle comme pour un étage entier. Décrivez-nous le chantier pour obtenir un devis gratuit.",
+        a: "Oui, pour une reprise ponctuelle comme pour un étage entier. Décrivez-moi le chantier pour obtenir un devis gratuit.",
       },
       {
         q: "Combien coûte la pose de bandes à placo ?",
@@ -226,7 +226,7 @@ export const localPages: LocalPage[] = [
     faqs: [
       {
         q: "Faites-vous des ravalements de façade ?",
-        a: "Non. Nous peignons les façades en bon état, après un nettoyage haute pression et un traitement anti-mousse. Si votre façade demande une reprise d'enduit ou un ravalement complet, il vous faudra un façadier. Envoyez-nous des photos : nous vous disons si votre support convient.",
+        a: "Non. Je peins les façades en bon état, après un nettoyage haute pression et un traitement anti-mousse. Si votre façade demande une reprise d'enduit ou un ravalement complet, il vous faudra un façadier. Envoyez-moi des photos : je vous dis si votre support convient.",
       },
       {
         q: "Peut-on repeindre uniquement les volets ou la porte d'entrée ?",
@@ -234,7 +234,7 @@ export const localPages: LocalPage[] = [
       },
       {
         q: "Intervenez-vous en hauteur ?",
-        a: "Non. Nous intervenons sur ce qui est accessible sans échafaudage. Les lucarnes, hublots et façades hautes ne font pas partie de nos prestations.",
+        a: "Non. J'interviens sur ce qui est accessible sans échafaudage. Les lucarnes, hublots et façades hautes ne font pas partie de mes prestations.",
       },
       {
         q: "Pourquoi un devis sur mesure pour l'extérieur ?",
@@ -242,7 +242,7 @@ export const localPages: LocalPage[] = [
       },
       {
         q: "Intervenez-vous dans tout le Cher ?",
-        a: "Nous intervenons à Bourges et dans un rayon d'environ 30 km. Si votre commune n'est pas listée, contactez-nous : nous étudions chaque demande.",
+        a: "J'interviens à Bourges et dans un rayon d'environ 30 km. Si votre commune n'est pas listée, contactez-moi : j'étudie chaque demande.",
       },
     ],
   },
@@ -266,7 +266,7 @@ export const localPages: LocalPage[] = [
     steps: [
       {
         title: "Conseil déco",
-        text: "On définit ensemble votre projet : l'ambiance, les couleurs et l'esprit de chaque pièce.",
+        text: "Nous définissons ensemble votre projet : l'ambiance, les couleurs et l'esprit de chaque pièce.",
       },
       {
         title: "Planche visuelle déco",
@@ -312,7 +312,7 @@ export const localPages: LocalPage[] = [
     h1: "Pose de sol à Bourges",
     intro: [
       "Après la peinture, le sol donne le ton final d'une pièce. AES SERVICES pose parquet stratifié et lames PVC clipsables, pour un résultat net et durable.",
-      "Le gros avantage : un seul intervenant pour les murs et le sol. Vous gagnez du temps et vous évitez de coordonner plusieurs intervenants. Nous intervenons à Bourges et dans un rayon de 30 km.",
+      "Le gros avantage : un seul intervenant pour les murs et le sol. Vous gagnez du temps et vous évitez de coordonner plusieurs intervenants. J'interviens à Bourges et dans un rayon de 30 km.",
     ],
     forWho: [
       "Rénover le sol d'une chambre, d'un salon, d'un couloir ou d'une entrée",
@@ -341,7 +341,7 @@ export const localPages: LocalPage[] = [
     faqs: [
       {
         q: "Quels types de sol posez-vous ?",
-        a: "Du parquet stratifié et des lames PVC clipsables. Nous ne posons ni moquette ni lino, mais nous pouvons vous conseiller un revêtement clipsable qui répond à votre besoin.",
+        a: "Du parquet stratifié et des lames PVC clipsables. Je ne pose ni moquette ni lino, mais je peux vous conseiller un revêtement clipsable qui répond à votre besoin.",
       },
       {
         q: "Puis-je combiner peinture et pose de sol ?",
@@ -353,7 +353,7 @@ export const localPages: LocalPage[] = [
       },
       {
         q: "Intervenez-vous près de chez moi ?",
-        a: "Nous intervenons à Bourges et dans un rayon de 30 km.",
+        a: "J'interviens à Bourges et dans un rayon de 30 km.",
       },
     ],
   },

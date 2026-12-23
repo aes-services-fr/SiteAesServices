@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import Link from "next/link";
-import { asset } from "../../lib/asset";
+import { Photo } from "../Photo";
 
 // Rendu minimal du Markdown des articles : titres (##, ###), paragraphes,
 // listes (- ou 1.), citations (>), images (![alt](/chemin)), gras, italique et
@@ -111,9 +111,9 @@ export function Markdown({ source }: { source: string }) {
           key={k++}
           className="mx-auto my-10 w-fit max-w-full overflow-hidden rounded-3xl bg-white shadow-xl shadow-accent/15 ring-1 ring-accent/10"
         >
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src={asset(img[2])}
+          <Photo
+            src={img[2]}
+            sizes="(min-width: 768px) 700px, 92vw"
             alt={img[1]}
             loading="lazy"
             className="max-h-[32rem] w-auto max-w-full"

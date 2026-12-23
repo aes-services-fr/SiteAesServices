@@ -1,4 +1,4 @@
-import { asset } from "../lib/asset";
+import { Photo } from "./Photo";
 import { BookingButton } from "./BookingButton";
 import { PaletteIcon, SparkleIcon, RollerIcon } from "./icons";
 import photos from "../../content/decoration.json";
@@ -9,7 +9,7 @@ const STEPS = [
   {
     icon: SparkleIcon,
     title: "Conseil déco",
-    text: "On définit ensemble votre projet : l'ambiance, les couleurs et l'esprit de chaque pièce.",
+    text: "Nous définissons ensemble votre projet : l'ambiance, les couleurs et l'esprit de chaque pièce.",
   },
   {
     icon: PaletteIcon,
@@ -23,10 +23,10 @@ const STEPS = [
   },
 ];
 
-type Photo = { src: string; alt: string };
+type DecoPhoto = { src: string; alt: string };
 
 export function Decoration() {
-  const list = photos as Photo[];
+  const list = photos as DecoPhoto[];
 
   return (
     <section id="decoration" className="bg-bg-soft py-14 sm:py-20">
@@ -67,10 +67,11 @@ export function Decoration() {
         {list.length > 0 && (<>
           <div className="-mx-4 mt-8 flex snap-x snap-mandatory gap-3 overflow-x-auto px-4 pb-3 [scrollbar-width:none] sm:mx-0 sm:mt-10 sm:grid sm:grid-cols-2 sm:gap-4 sm:overflow-visible sm:px-0 sm:pb-0 lg:grid-cols-4 [&::-webkit-scrollbar]:hidden">
             {list.map((p) => (
-              // eslint-disable-next-line @next/next/no-img-element
-              <img
+              <Photo
                 key={p.src}
-                src={asset(p.src)}
+                src={p.src}
+                sizes="(min-width: 1152px) 270px, (min-width: 640px) 46vw, 62vw"
+                ratio={3 / 4}
                 alt={p.alt}
                 loading="lazy"
                 className="aspect-[3/4] w-[62%] shrink-0 snap-center rounded-xl object-cover sm:w-full"

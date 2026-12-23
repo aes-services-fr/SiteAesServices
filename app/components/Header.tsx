@@ -5,6 +5,7 @@ import { site } from "../lib/site";
 import { asset } from "../lib/asset";
 import { trackEvent } from "../lib/analytics";
 import { BookingButton } from "./BookingButton";
+import { Photo } from "./Photo";
 import { MenuIcon, CloseIcon, PhoneIcon, MapPinIcon, ClockIcon } from "./icons";
 
 const NAV = [
@@ -21,15 +22,7 @@ const linkTo = (href: string, pre: string) =>
 
 export function Header({ home = true }: { home?: boolean } = {}) {
   const pre = home ? "" : "/";
-  const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
-
-  useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 8);
-    onScroll();
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
-  }, []);
 
   // Lock body scroll when the mobile menu is open.
   useEffect(() => {
@@ -55,17 +48,14 @@ export function Header({ home = true }: { home?: boolean } = {}) {
       </div>
     </div>
     <header className="bg-white">
-      <div
-        className={`mx-auto flex max-w-6xl items-center justify-between px-4 transition-all duration-300 sm:px-6 ${
-          scrolled ? "h-[4.5rem]" : "h-[5.5rem]"
-        }`}
-      >
+      {/* Hauteur fixe : un menu qui rétrécit au défilement décale la page et la fait trembler. */}
+      <div className="mx-auto flex h-[5.5rem] max-w-6xl items-center justify-between px-4 sm:px-6">
         <a href={home ? "#top" : "/"} aria-label={`${site.name}, accueil`} className="flex items-center">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src={asset("/images/logo.png")}
+          <Photo
+            src="/images/logo.png"
+            sizes="170px"
             alt={`${site.name}, travaux de peinture à ${site.city}`}
-            className={`w-auto transition-all duration-300 ${scrolled ? "h-14" : "h-[4.5rem]"}`}
+            className="h-[4.5rem] w-auto"
           />
         </a>
 
@@ -147,8 +137,6 @@ export function Header({ home = true }: { home?: boolean } = {}) {
           </nav>
         </div>
       )}
-      {/* Petit liseré blanc avant la bannière */}
-      <div aria-hidden className="h-3 w-full bg-white" />
     </header>
     </div>
   );

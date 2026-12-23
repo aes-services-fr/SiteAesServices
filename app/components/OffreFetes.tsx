@@ -1,13 +1,26 @@
 "use client";
 
+import { useEffect, useState } from "react";
 import { site } from "../lib/site";
 import { BookingButton } from "./BookingButton";
-import { setOffre } from "../lib/offre";
+import { OFFRE_FIN, setOffre } from "../lib/offre";
 import { SparkleIcon, CheckIcon } from "./icons";
 
 // Offre commerciale de fin d'année, juste sous la bannière principale.
-// À retirer (ou à modifier ici) après le 31 décembre 2026.
+// Se retire toute seule à la date OFFRE_FIN (app/lib/offre.ts) : la page d'accueil ne
+// l'inclut plus, et ce minuteur la masque pour les visiteurs déjà sur le site.
 export function OffreFetes() {
+  const [finie, setFinie] = useState(false);
+
+  useEffect(() => {
+    const verifier = () => setFinie(Date.now() >= OFFRE_FIN);
+    verifier();
+    const t = setInterval(verifier, 30_000);
+    return () => clearInterval(t);
+  }, []);
+
+  if (finie) return null;
+
   return (
     <section id="offre-fetes" className="bg-bg-soft px-4 py-10 sm:px-6 sm:py-14">
       <div className="relative mx-auto max-w-6xl overflow-hidden rounded-[2rem] bg-gradient-to-br from-accent via-[#406a37] to-[#2f4d29] px-6 py-8 text-bg shadow-xl shadow-accent/25 ring-4 ring-cta sm:px-10 sm:py-10">

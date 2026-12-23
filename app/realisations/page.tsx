@@ -13,7 +13,7 @@ import { MobileStickyCta } from "../components/MobileStickyCta";
 const description = `Photos de chantiers réalisés par ${site.name} à ${site.city} et dans le Cher : peinture, ratissage, bandes à placo, pose de sol. Avant/après et réalisations par pièce.`;
 
 export const metadata: Metadata = {
-  title: "Nos réalisations : chantiers de peinture à Bourges et dans le Cher",
+  title: "Mes réalisations : chantiers de peinture à Bourges et dans le Cher",
   description,
   alternates: { canonical: "/realisations/" },
 };
@@ -29,12 +29,12 @@ export default function RealisationsPage() {
           <div aria-hidden className="pointer-events-none absolute -bottom-32 -left-20 h-96 w-96 rounded-full bg-cta/10" />
           <div className="relative mx-auto max-w-3xl px-4 sm:px-6">
             <h1 className="font-serif text-4xl font-bold leading-tight sm:text-6xl">
-              Nos <span className="text-cta">réalisations</span>
+              Mes <span className="text-cta">réalisations</span>
             </h1>
             <span aria-hidden className="mx-auto mt-4 block h-1 w-20 rounded-full bg-cta" />
             <p className="mx-auto mt-4 max-w-2xl text-lg text-white/90 sm:text-xl">
               Salon, cuisine, chambre, couloir, cage d&apos;escalier, locaux professionnels, façade et volets :
-              découvrez en images les chantiers de peinture que nous réalisons à {site.address.city},
+              découvrez en images les chantiers de peinture que je réalise à {site.address.city},
               Bourges et dans tout le Cher.
             </p>
             <p className="mx-auto mt-2 max-w-2xl text-base text-white/75 sm:text-lg">

@@ -17,7 +17,7 @@ export function ServiceArea() {
           </h2>
           <span aria-hidden className="mx-auto mt-4 block h-1 w-16 rounded-full bg-cta" />
           <p className="mx-auto mt-5 max-w-2xl text-lg text-white/85">
-            Basés à {site.address.city}, nous intervenons dans un rayon de{" "}
+            Installé à {site.address.city}, j'interviens dans un rayon de{" "}
             {site.radiusKm} km autour, dont Bourges, et dans tout le département du Cher.
           </p>
         </div>
@@ -38,9 +38,9 @@ export function ServiceArea() {
             <p className="mt-7 text-center text-sm text-white/80 lg:text-left">
               Votre commune n&apos;est pas dans la liste ?{" "}
               <a href="#contact" className="font-bold text-cta underline-offset-4 hover:underline">
-                Contactez-nous
+                Contactez-moi
               </a>
-              , nous étudions chaque demande.
+              , j'étudie chaque demande.
             </p>
           </div>
 

@@ -1,5 +1,5 @@
 import { site, has } from "../lib/site";
-import { asset } from "../lib/asset";
+import { Photo } from "./Photo";
 import { BookingButton } from "./BookingButton";
 import { CheckIcon, StarIcon } from "./icons";
 
@@ -22,9 +22,10 @@ export function About() {
             className="absolute -inset-3 -z-10 translate-x-3 translate-y-3 rounded-[2rem] bg-gradient-to-br from-sage to-accent-soft"
           />
           <div className="relative aspect-[4/5] w-full overflow-hidden rounded-[2rem] shadow-2xl ring-4 ring-white">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src={asset("/images/portrait.jpg")}
+            <Photo
+              src="/images/portrait.jpg"
+              sizes="(min-width: 1024px) 448px, (min-width: 420px) 384px, 92vw"
+              ratio={4 / 5}
               alt={`${has(site.artisanName) ? site.artisanName + ", " : ""}travaux de peinture AES SERVICES à ${site.city}`}
               className="h-full w-full object-cover"
               loading="lazy"

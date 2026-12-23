@@ -5,7 +5,7 @@ import useEmblaCarousel from "embla-carousel-react";
 import Autoplay from "embla-carousel-autoplay";
 import { gallery, galleryCategories, type GalleryCategory } from "../lib/site";
 import Link from "next/link";
-import { asset } from "../lib/asset";
+import { Photo } from "./Photo";
 import { pageSlugByService } from "../lib/pages-locales";
 import { RollerIcon } from "./icons";
 
@@ -65,7 +65,7 @@ export function Gallery() {
               Réalisations
             </p>
             <h2 className="mt-2 font-serif text-3xl font-bold text-ink sm:text-4xl">
-              Nos chantiers récents
+              Mes chantiers récents
             </h2>
           </div>
 
@@ -96,9 +96,10 @@ export function Gallery() {
                     className="group relative aspect-[4/3] min-w-0 flex-[0_0_85%] overflow-hidden rounded-2xl sm:flex-[0_0_45%] lg:flex-[0_0_31%]"
                   >
                     <Link href={pageFor(img.category)} className="block h-full w-full" draggable={false}>
-                      {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img
-                        src={asset(img.src)}
+                      <Photo
+                        src={img.src}
+                        sizes="(min-width: 1152px) 350px, (min-width: 640px) 45vw, 85vw"
+                        ratio={4 / 3}
                         alt={img.alt}
                         loading="lazy"
                         decoding="async"

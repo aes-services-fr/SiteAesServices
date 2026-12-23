@@ -30,7 +30,7 @@ Les bandes assurent trois choses :
 
 ## Les étapes d'un traitement de joints
 
-1. **Contrôle des plaques.** Nous vérifions la pose, les vis et l'état des chants. Si une plaque est mal fixée, on le signale avant de commencer.
+1. **Contrôle des plaques.** Je vérifie la pose, les vis et l'état des chants. Si une plaque est mal fixée, on le signale avant de commencer.
 2. **Enduit de collage et bande.** L'enduit est appliqué dans le joint, la bande est posée et marouflée pour chasser l'air.
 3. **Passes de finition.** Une ou plusieurs passes d'enduit, plus larges à chaque fois, pour noyer la jonction dans le mur.
 4. **Séchage.** Chaque passe doit être sèche avant la suivante. Le temps dépend de l'épaisseur et de la pièce.
@@ -47,7 +47,7 @@ Sur des plaques neuves, le ratissage se fait directement, sans primaire d'accroc
 
 ## Bandes à placo, ratissage et peinture : un seul intervenant
 
-Ces travaux s'enchaînent : bandes, ponçage, sous-couche, puis [mise en peinture](/blog/mise-en-peinture-bourges/). Les confier à un seul intervenant évite les temps morts, les reprises entre deux corps de métier et les discussions sur « à qui la faute » quand un défaut apparaît. Chez AES SERVICES, nous réalisons toutes ces étapes, jusqu'à la peinture.
+Ces travaux s'enchaînent : bandes, ponçage, sous-couche, puis [mise en peinture](/blog/mise-en-peinture-bourges/). Les confier à un seul intervenant évite les temps morts, les reprises entre deux corps de métier et les discussions sur « à qui la faute » quand un défaut apparaît. Chez AES SERVICES, je réalise toutes ces étapes, jusqu'à la peinture.
 
 ## Combien coûte la pose de bandes à placo à Bourges ?
 
@@ -72,7 +72,7 @@ Non. Les joints doivent être poncés puis recouverts d'une sous-couche : l'endu
 
 ### Combien de temps faut-il pour traiter les joints ?
 
-Pour une pièce, il faut compter plusieurs passes avec un temps de séchage entre chacune. Nous vous donnons un délai précis sur le devis, selon la surface et la pièce.
+Pour une pièce, il faut compter plusieurs passes avec un temps de séchage entre chacune. Je vous donne un délai précis sur le devis, selon la surface et la pièce.
 
 ### Faut-il un primaire d'accrochage sur placo neuf ?
 
@@ -80,12 +80,12 @@ Non. Sur des plaques neuves, le support est sain : on peut ratisser directement.
 
 ### Intervenez-vous seulement à Bourges ?
 
-Non. Nous intervenons à Bourges et dans les communes situées dans un rayon de 30 km.
+Non. J'interviens à Bourges et dans les communes situées dans un rayon de 30 km.
 
 ## Bandes à placo à Bourges et dans le Cher
 
-Nous traitons les joints de placo à Bourges et dans les communes voisines : Saint-Doulchard, Marmagne, Trouy, La Chapelle-Saint-Ursin, Saint-Germain-du-Puy, Plaimpied-Givaudins, Mehun-sur-Yèvre, Saint-Florent-sur-Cher et jusqu'à 30 km autour de Bourges. Dites-nous où se trouve votre chantier : nous confirmons le déplacement et le devis sous 24 h.
+Je traite les joints de placo à Bourges et dans les communes voisines : Saint-Doulchard, Marmagne, Trouy, La Chapelle-Saint-Ursin, Saint-Germain-du-Puy, Plaimpied-Givaudins, Mehun-sur-Yèvre, Saint-Florent-sur-Cher et jusqu'à 30 km autour de Bourges. Dites-moi où se trouve votre chantier : je confirme le déplacement et le devis sous 24 h.
 
 ## Du placo neuf à Bourges ?
 
-Contactez-nous pour un devis gratuit : nous venons voir vos plaques, nous vous disons ce dont elles ont réellement besoin et nous vous répondons sous 24 h. Pour en savoir plus, consultez notre page [bandes à placo à Bourges](/bandes-placo-bourges/).
+Contactez-moi pour un devis gratuit : je viens voir vos plaques, je vous dis ce dont elles ont réellement besoin et je vous réponds sous 24 h. Pour en savoir plus, consultez la page [bandes à placo à Bourges](/bandes-placo-bourges/).

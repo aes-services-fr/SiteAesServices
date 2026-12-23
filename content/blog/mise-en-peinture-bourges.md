@@ -52,7 +52,7 @@ Pour vous donner une idée : une chambre de 12 m² représente environ 30 m² de
 
 ## Les murs des logements anciens : un point d'attention
 
-Dans les logements anciens, les murs sont souvent irréguliers ou ont reçu plusieurs couches de peinture et de papier peint au fil des années. Dans ce cas, une simple mise en peinture ne suffit pas toujours : un [ratissage des murs](/ratissage-bourges/) permet de repartir sur une surface lisse. Lors du devis, nous vous disons franchement si votre support en a besoin ou non.
+Dans les logements anciens, les murs sont souvent irréguliers ou ont reçu plusieurs couches de peinture et de papier peint au fil des années. Dans ce cas, une simple mise en peinture ne suffit pas toujours : un [ratissage des murs](/ratissage-bourges/) permet de repartir sur une surface lisse. Lors du devis, je vous dis franchement si votre support en a besoin ou non.
 
 ## Comment choisir son peintre à Bourges
 
@@ -73,11 +73,11 @@ C'est déconseillé : la peinture peut cloquer et le résultat vieillit mal. Le 
 
 ### Dois-je vider la pièce ?
 
-Pas forcément. Nous protégeons les sols et le mobilier. Plus la pièce est dégagée, plus le chantier avance vite.
+Pas forcément. Je protège les sols et le mobilier. Plus la pièce est dégagée, plus le chantier avance vite.
 
 ### Combien coûte la peinture d'une pièce à Bourges ?
 
-La mise en peinture démarre à partir de 25 €/m². Le prix dépend de la surface, de l'état des murs et des préparations nécessaires. Nous nous déplaçons gratuitement pour établir un devis précis.
+La mise en peinture démarre à partir de 25 €/m². Le prix dépend de la surface, de l'état des murs et des préparations nécessaires. Je me déplace gratuitement pour établir un devis précis.
 
 ### Combien de temps dure un chantier ?
 
@@ -85,8 +85,8 @@ Cela dépend de la surface, de l'état des murs et du nombre de pièces. La dur�
 
 ## Un peintre à Bourges et autour
 
-AES SERVICES est basé à La Chapelle-Saint-Ursin et intervient à Bourges et dans un rayon de 30 km : Saint-Doulchard, Saint-Germain-du-Puy, Trouy, Marmagne, Plaimpied-Givaudins, Saint-Florent-sur-Cher, Mehun-sur-Yèvre, Levet, Saint-Just, Avord, Baugy, Dun-sur-Auron et les communes voisines du Cher. Votre commune n'est pas dans la liste ? Contactez-nous, nous étudions chaque demande.
+AES SERVICES est basé à La Chapelle-Saint-Ursin et intervient à Bourges et dans un rayon de 30 km : Saint-Doulchard, Saint-Germain-du-Puy, Trouy, Marmagne, Plaimpied-Givaudins, Saint-Florent-sur-Cher, Mehun-sur-Yèvre, Levet, Saint-Just, Avord, Baugy, Dun-sur-Auron et les communes voisines du Cher. Votre commune n'est pas dans la liste ? Contactez-moi, j'étudie chaque demande.
 
 ## Un projet de peinture à Bourges ?
 
-Nous nous déplaçons gratuitement à Bourges et dans un rayon de 30 km pour voir vos murs et établir un devis clair, sans engagement. Pour en savoir plus sur la prestation, consultez notre page [peinture intérieure à Bourges](/peinture-interieure-bourges/). Vous avez des murs abîmés à reprendre avant de peindre ? Lisez aussi notre article sur le [ratissage à Marmagne](/blog/ratissage-marmagne/).
+Je me déplace gratuitement à Bourges et dans un rayon de 30 km pour voir vos murs et établir un devis clair, sans engagement. Pour en savoir plus sur la prestation, consultez la page [peinture intérieure à Bourges](/peinture-interieure-bourges/). Vous avez des murs abîmés à reprendre avant de peindre ? Lisez aussi mon article sur le [ratissage à Marmagne](/blog/ratissage-marmagne/).

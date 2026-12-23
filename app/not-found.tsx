@@ -1,15 +1,15 @@
 import Link from "next/link";
 import { site } from "./lib/site";
-import { asset } from "./lib/asset";
+import { Photo } from "./components/Photo";
 import { PhoneIcon } from "./components/icons";
 import { TrackedPhoneLink } from "./components/TrackedPhoneLink";
 
 export default function NotFound() {
   return (
     <main className="flex min-h-screen flex-col items-center justify-center gap-6 bg-bg px-6 text-center">
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img
-        src={asset("/images/logo.png")}
+      <Photo
+        src="/images/logo.png"
+        sizes="110px"
         alt={`${site.name}`}
         className="h-11 w-auto"
       />
@@ -20,7 +20,7 @@ export default function NotFound() {
         </h1>
         <p className="mt-2 max-w-md text-ink-soft">
           La page que vous cherchez a peut-être été déplacée. Retournez à
-          l&apos;accueil ou contactez-nous directement.
+          l&apos;accueil ou contactez-moi directement.
         </p>
       </div>
       <div className="flex flex-col gap-3 sm:flex-row">

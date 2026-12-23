@@ -2,7 +2,7 @@
 
 import { useEffect } from "react";
 import { site, gallery } from "../lib/site";
-import { asset } from "../lib/asset";
+import { Photo } from "./Photo";
 import { trackEvent } from "../lib/analytics";
 import { brand } from "../lib/brand";
 import { InstagramIcon } from "./icons";
@@ -109,9 +109,10 @@ export function InstagramFeed() {
                     aria-label={`Voir sur Instagram : ${g.alt}`}
                     className="group relative block aspect-square overflow-hidden rounded-xl bg-ink"
                   >
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img
-                      src={asset(g.src)}
+                    <Photo
+                      src={g.src}
+                      sizes="(min-width: 896px) 270px, 30vw"
+                      ratio={1}
                       alt={g.alt}
                       loading="lazy"
                       className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"

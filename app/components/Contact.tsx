@@ -22,11 +22,11 @@ export function Contact() {
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <div className="mb-12 text-center">
           <h2 className="font-serif text-3xl font-bold text-ink sm:text-5xl">
-            Contactez-nous
+            Contactez-moi
           </h2>
           <span aria-hidden className="mx-auto mt-4 block h-1 w-16 rounded-full bg-cta" />
           <p className="mx-auto mt-5 max-w-xl text-lg text-ink-soft">
-            Parlez-nous de votre projet : nous revenons vers vous rapidement avec
+            Parlez-moi de votre projet : je reviens vers vous rapidement avec
             un devis gratuit, clair et sans engagement.
           </p>
         </div>

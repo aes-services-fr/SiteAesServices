@@ -25,7 +25,7 @@ const intents: Intent[] = [
     chip: "💶 Tarifs",
     reply: () => ({
       text:
-        "Voici nos tarifs de base :\n• Mise en peinture : dès 20 €/m²\n• Ratissage & ponçage : dès 20 €/m²\n• Pose de bandes à placo : dès 10 €/m²\n• Pose de sol : dès 40 €/m²\n• Projet déco complet & peinture extérieure : sur devis\n\nLe plus juste reste un devis gratuit adapté à votre chantier.",
+        "Voici les tarifs de base :\n• Mise en peinture : dès 25 €/m²\n• Ratissage & ponçage : dès 25 €/m²\n• Pose de bandes à placo : dès 10 €/m²\n• Pose de sol : dès 40 €/m²\n• Projet déco complet & peinture extérieure : sur devis\n\nLe plus juste reste un devis gratuit adapté à votre chantier.",
       actions: [{ kind: "devis" }, { kind: "tel" }],
     }),
   },
@@ -33,7 +33,7 @@ const intents: Intent[] = [
     id: "zone",
     chip: "📍 Zone",
     reply: () => ({
-      text: `Nous intervenons à ${site.city} et dans un rayon d'environ ${site.radiusKm} km : Saint-Doulchard, Saint-Germain-du-Puy, Mehun-sur-Yèvre, Saint-Florent-sur-Cher, Saint-Martin-d'Auxigny, Vierzon, Trouy… Dites-moi votre commune, je vous confirme !`,
+      text: `Sébastien intervient à ${site.city} et dans un rayon d'environ ${site.radiusKm} km : Saint-Doulchard, Saint-Germain-du-Puy, Mehun-sur-Yèvre, Saint-Florent-sur-Cher, Saint-Martin-d'Auxigny, Vierzon, Trouy… Dites-moi votre commune, je vous confirme !`,
       actions: [
         { kind: "scroll", label: "Voir la zone", target: "zone" },
         { kind: "devis" },
@@ -56,7 +56,7 @@ const intents: Intent[] = [
     id: "realisations",
     chip: "🖼️ Réalisations",
     reply: () => ({
-      text: `Découvrez nos chantiers (avant/après inclus) et nos avis clients (${site.google.rating} ★ sur Google).`,
+      text: `Découvrez les chantiers de Sébastien (avant/après inclus) et les avis de ses clients (${site.google.rating} ★ sur Google).`,
       actions: [
         { kind: "scroll", label: "Voir les réalisations", target: "realisations" },
         { kind: "scroll", label: "Voir les avis", target: "avis" },
@@ -76,7 +76,7 @@ const intents: Intent[] = [
 
 const delaiReply = (): Omit<Msg, "from"> => ({
   text:
-    "La durée dépend de la surface et de l'état des supports ; elle est précisée sur votre devis. Nous tenons les délais annoncés et laissons le chantier propre.",
+    "La durée dépend de la surface et de l'état des supports ; elle est précisée sur votre devis. Sébastien tient les délais annoncés et laisse le chantier propre.",
   actions: [{ kind: "devis" }],
 });
 

@@ -1,12 +1,12 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
-import { asset } from "../lib/asset";
+import { Photo } from "./Photo";
 
-type Photo = { src: string; alt: string };
+type GalleryPhoto = { src: string; alt: string };
 
 // Grille de photos de chantier + visionneuse plein écran.
-export function PhotoGallery({ photos }: { photos: Photo[] }) {
+export function PhotoGallery({ photos }: { photos: GalleryPhoto[] }) {
   const [open, setOpen] = useState<number | null>(null);
   const strip = useRef<HTMLUListElement>(null);
   const scrollBy = (d: number) => {
@@ -53,9 +53,10 @@ export function PhotoGallery({ photos }: { photos: Photo[] }) {
                 className="group relative block w-full rounded-[1.7rem] bg-white p-1.5 shadow-lg shadow-accent/15 ring-1 ring-accent/15 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:ring-cta"
               >
                 <span className="relative block aspect-[4/3] overflow-hidden rounded-[1.3rem]">
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
-                    src={asset(p.src)}
+                  <Photo
+                    src={p.src}
+                    sizes="(min-width: 1152px) 350px, (min-width: 640px) 44vw, 78vw"
+                    ratio={4 / 3}
                     alt={p.alt}
                     loading="lazy"
                     decoding="async"
@@ -84,8 +85,7 @@ export function PhotoGallery({ photos }: { photos: Photo[] }) {
           <button type="button" onClick={close} aria-label="Fermer" className="absolute right-4 top-4 flex h-11 w-11 items-center justify-center rounded-full bg-white/15 text-2xl text-white hover:bg-white/25">×</button>
           <button type="button" aria-label="Photo précédente" onClick={(e) => { e.stopPropagation(); step(-1); }} className="absolute left-3 top-1/2 flex h-12 w-12 -translate-y-1/2 items-center justify-center rounded-full bg-accent text-2xl text-white shadow-lg">‹</button>
           <button type="button" aria-label="Photo suivante" onClick={(e) => { e.stopPropagation(); step(1); }} className="absolute right-3 top-1/2 flex h-12 w-12 -translate-y-1/2 items-center justify-center rounded-full bg-accent text-2xl text-white shadow-lg">›</button>
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={asset(cur.src)} alt={cur.alt} onClick={(e) => e.stopPropagation()} className="max-h-[88vh] max-w-full rounded-2xl object-contain shadow-2xl" />
+          <Photo src={cur.src} sizes="92vw" alt={cur.alt} onClick={(e) => e.stopPropagation()} className="max-h-[88vh] max-w-full rounded-2xl object-contain shadow-2xl" />
         </div>
       )}
     </>

@@ -10,7 +10,7 @@ imageAlt: "Ratissage d'un mur à la lisseuse dans le Cher"
 
 Vous habitez Marmagne et vos murs ont mal vieilli : papier peint à enlever, fissures, enduit irrégulier ? Avant de repeindre, il faut souvent passer par une étape que l'on voit peu une fois le chantier terminé, mais qui décide de tout : le ratissage.
 
-Marmagne se trouve à environ 9 km de Bourges et fait partie de notre zone d'intervention : nous nous déplaçons gratuitement pour voir vos murs et établir le devis.
+Marmagne se trouve à environ 9 km de Bourges et fait partie de ma zone d'intervention : je me déplace gratuitement pour voir vos murs et établir le devis.
 
 ## Le ratissage, c'est quoi ?
 
@@ -32,7 +32,7 @@ Une peinture, même de bonne qualité, ne masque ni les fissures, ni les anciens
 
 Tout n'a pas besoin d'être ratissé. Sur un mur sain, avec quelques trous ou de petites fissures, un rebouchage et une sous-couche suffisent. Le ratissage devient utile quand l'état général du support est dégradé ou irrégulier.
 
-Quand un ratissage est nécessaire, l'ordre compte : rebouchage, primaire d'accrochage sur les murs en rénovation, enduit, puis ponçage. C'est le premier point que nous regardons lors de la visite : mieux vaut vous dire que votre mur n'a pas besoin d'être ratissé que de vous facturer une étape inutile.
+Quand un ratissage est nécessaire, l'ordre compte : rebouchage, primaire d'accrochage sur les murs en rénovation, enduit, puis ponçage. C'est le premier point que je regarde lors de la visite : mieux vaut vous dire que votre mur n'a pas besoin d'être ratissé que de vous facturer une étape inutile.
 
 ## Les étapes d'un ratissage
 
@@ -72,7 +72,7 @@ Sur des murs existants, en rénovation, oui : le primaire d'accrochage est appli
 
 ### Le ratissage fait-il beaucoup de poussière ?
 
-Le ponçage en produit, c'est inévitable. Nous protégeons la pièce, puis nous dépoussiérons soigneusement avant de passer à la peinture.
+Le ponçage en produit, c'est inévitable. Je protège la pièce, puis je dépoussière soigneusement avant de passer à la peinture.
 
 ### Peut-on peindre juste après le ratissage ?
 
@@ -84,12 +84,12 @@ Le ratissage et le ponçage démarrent à partir de 25 €/m². Le tarif exact d
 
 ### Intervenez-vous à Marmagne ?
 
-Oui. Marmagne est dans notre zone d'intervention, comme Bourges et les communes situées dans un rayon de 30 km.
+Oui. Marmagne est dans ma zone d'intervention, comme Bourges et les communes situées dans un rayon de 30 km.
 
 ## Ratissage à Marmagne, Bourges et dans le Cher
 
-Nous réalisons les travaux de ratissage et de ponçage à Marmagne, à Bourges et dans les communes voisines : Saint-Doulchard, Trouy, La Chapelle-Saint-Ursin, Saint-Germain-du-Puy, Plaimpied-Givaudins, Mehun-sur-Yèvre, Saint-Florent-sur-Cher et jusqu'à 30 km autour de Bourges. Dites-nous où se trouve votre logement : nous confirmons le déplacement et le devis sous 24 h.
+Je réalise les travaux de ratissage et de ponçage à Marmagne, à Bourges et dans les communes voisines : Saint-Doulchard, Trouy, La Chapelle-Saint-Ursin, Saint-Germain-du-Puy, Plaimpied-Givaudins, Mehun-sur-Yèvre, Saint-Florent-sur-Cher et jusqu'à 30 km autour de Bourges. Dites-moi où se trouve votre logement : je confirme le déplacement et le devis sous 24 h.
 
 ## Un ratissage à prévoir à Marmagne ?
 
-Contactez-nous pour un devis gratuit : nous venons voir vos murs, nous vous disons ce dont ils ont réellement besoin et nous vous répondons sous 24 h. Pour en savoir plus, consultez notre page [ratissage de murs et plafonds à Bourges](/ratissage-bourges/).
+Contactez-moi pour un devis gratuit : je viens voir vos murs, je vous dis ce dont ils ont réellement besoin et je vous réponds sous 24 h. Pour en savoir plus, consultez la page [ratissage de murs et plafonds à Bourges](/ratissage-bourges/).

@@ -47,7 +47,7 @@ export function Services() {
     <section id="prestations" className="mx-auto max-w-6xl px-4 py-20 sm:px-6">
       <div className="mb-12 text-center">
         <h2 className="font-serif text-3xl font-bold text-ink sm:text-5xl">
-          Découvrez <span className="text-accent">nos prestations</span>
+          Découvrez <span className="text-accent">mes prestations</span>
         </h2>
         <span aria-hidden className="mx-auto mt-4 block h-1 w-16 rounded-full bg-cta" />
       </div>

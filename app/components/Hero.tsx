@@ -1,39 +1,26 @@
-"use client";
-
-import { motion, useReducedMotion, type Variants } from "framer-motion";
 import { site } from "../lib/site";
-import { asset } from "../lib/asset";
 import { BookingButton } from "./BookingButton";
+import { Photo } from "./Photo";
 import { GoogleRating } from "./GoogleRating";
 import { CheckIcon } from "./icons";
 
-// Full-screen hero: signature photo (Ken Burns) behind a charcoal scrim, with
-// a staggered entrance for the content.
+// Bannière d'accueil. Le texte est lisible dès le premier affichage, sans attendre le
+// JavaScript : l'entrée animée (.animate-rise, en CSS) ne fait que le déplacer.
 export function Hero() {
-  const reduce = useReducedMotion();
   const valueProps = [
     "Devis gratuit",
     "Assuré RC Pro",
     "Entreprise locale de confiance",
   ];
 
-  const container: Variants = {
-    hidden: {},
-    show: { transition: { staggerChildren: 0.12, delayChildren: 0.15 } },
-  };
-  const item: Variants = {
-    hidden: { opacity: 0, y: 18 },
-    show: { opacity: 1, y: 0, transition: { duration: 0.55, ease: "easeOut" } },
-  };
-
   return (
     <section id="top" className="relative isolate overflow-hidden bg-[#66794d] text-bg">
       {/* Bannière panoramique : photo entière (logo sur le mur + peintre de dos), centrée,
           qui se fond en bas dans la couleur du mur ; le texte est placé dessous. */}
       <div className="relative md:absolute md:inset-0">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src={asset("/images/hero-bandeau-vert.jpg")}
+        <Photo
+          src="/images/hero-bandeau-vert.jpg"
+          sizes="100vw"
           alt="Peintre AES SERVICES de dos avec son rouleau devant un mur vert"
           className="mx-auto block h-auto w-full md:h-full md:object-cover md:object-center"
           fetchPriority="high"
@@ -47,24 +34,19 @@ export function Hero() {
 
       <div aria-hidden className="absolute inset-0 hidden bg-[#1f3a1b]/45 md:block" />
 
-      <motion.div
-        variants={container}
-        initial={reduce ? false : "hidden"}
-        animate={reduce ? false : "show"}
+      <div
         className="mx-auto flex max-w-4xl flex-col items-center gap-5 px-4 pb-12 pt-4 md:relative md:gap-4 md:pb-20 md:pt-14 lg:pb-24 lg:pt-16 text-center [text-shadow:0_1px_14px_rgba(0,0,0,0.5)] sm:px-6"
       >
         {site.google.hasReviews && (
-          <motion.div
-            variants={item}
-            className="rounded-full bg-white/10 px-4 py-1.5 ring-1 ring-white/15"
+          <div
+            className="animate-rise rounded-full bg-white/10 px-4 py-1.5 ring-1 ring-white/15"
           >
             <GoogleRating variant="dark" />
-          </motion.div>
+          </div>
         )}
 
-        <motion.h1
-          variants={item}
-          className="font-serif text-4xl font-bold leading-[1.05] sm:text-5xl lg:text-6xl"
+        <h1
+          className="animate-rise font-serif text-4xl font-bold leading-[1.05] sm:text-5xl lg:text-6xl"
         >
           Votre{" "}
           <span className="relative inline-block text-cta [text-shadow:0_2px_16px_rgba(0,0,0,0.35)]">
@@ -77,24 +59,24 @@ export function Hero() {
           <br />
           à {site.city}
           <span className="text-accent-soft"> et {site.radiusKm} km autour</span>
-        </motion.h1>
+        </h1>
 
-        <motion.p variants={item} className="max-w-2xl text-lg text-bg/90">
+        <p className="animate-rise max-w-2xl text-lg text-bg/90">
           Peinture intérieure et ratissage, pose de bandes à placo, pose de sol et projet
           déco complet. Un travail propre, des délais tenus et un devis gratuit sans
           engagement.
-        </motion.p>
+        </p>
 
-        <motion.ul variants={item} className="flex flex-wrap justify-center gap-x-6 gap-y-2">
+        <ul className="animate-rise flex flex-wrap justify-center gap-x-6 gap-y-2">
           {valueProps.map((vp) => (
             <li key={vp} className="flex items-center gap-2 text-sm text-bg/90">
               <CheckIcon className="text-base text-accent-soft" />
               {vp}
             </li>
           ))}
-        </motion.ul>
+        </ul>
 
-        <motion.div variants={item} className="flex flex-col gap-3 sm:flex-row">
+        <div className="animate-rise flex flex-col gap-3 sm:flex-row">
           <BookingButton source="hero" action="form" variant="primary" withArrow>
             Demander un devis gratuit
           </BookingButton>
@@ -107,24 +89,24 @@ export function Hero() {
           >
             Appeler le {site.phoneDisplay}
           </BookingButton>
-        </motion.div>
+        </div>
 
         {/* Pastille discrète : portrait + prénom, mène à « À propos » */}
-        <motion.a
-          variants={item}
+        <a
           href="#a-propos"
           aria-label={`Découvrir ${site.artisanName || "votre peintre"}, à propos`}
-          className="mt-1 inline-flex items-center gap-2 rounded-full bg-white/10 py-1 pl-1 pr-3 text-xs font-medium text-bg/90 ring-2 ring-cta backdrop-blur-sm transition-colors hover:bg-white/20"
+          className="animate-rise mt-1 inline-flex items-center gap-2 rounded-full bg-white/10 py-1 pl-1 pr-3 text-xs font-medium text-bg/90 ring-2 ring-cta backdrop-blur-sm transition-colors hover:bg-white/20"
         >
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src={asset("/images/portrait.jpg")}
+          <Photo
+            src="/images/portrait.jpg"
+            sizes="28px"
+            ratio={1}
             alt=""
             className="h-7 w-7 rounded-full object-cover object-[50%_25%] ring-2 ring-cta"
           />
           Sébastien, votre peintre
-        </motion.a>
-      </motion.div>
+        </a>
+      </div>
     </section>
   );
 }

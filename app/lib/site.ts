@@ -387,11 +387,11 @@ export const faqs: Faq[] = [
   },
   {
     q: "Intervenez-vous chez les particuliers et les professionnels ?",
-    a: "Nous travaillons principalement pour les particuliers, et intervenons aussi pour les professionnels (commerces, bureaux, locaux). N'hésitez pas à nous décrire votre projet.",
+    a: "Je travaille principalement pour les particuliers, et j'interviens aussi pour les professionnels (commerces, bureaux, locaux). N'hésitez pas à me décrire votre projet.",
   },
   {
     q: "Dans quel secteur vous déplacez-vous ?",
-    a: "Nous intervenons à Bourges et dans les communes alentour, dans un rayon d'environ 30 km : Saint-Doulchard, Saint-Germain-du-Puy, Mehun-sur-Yèvre, Saint-Florent-sur-Cher, Saint-Martin-d'Auxigny, Vierzon, Trouy et les villages voisins.",
+    a: "J'interviens à Bourges et dans les communes alentour, dans un rayon d'environ 30 km : Saint-Doulchard, Saint-Germain-du-Puy, Mehun-sur-Yèvre, Saint-Florent-sur-Cher, Saint-Martin-d'Auxigny, Vierzon, Trouy et les villages voisins.",
   },
   {
     q: "Combien de temps dure un chantier de peinture ?",
@@ -399,11 +399,11 @@ export const faqs: Faq[] = [
   },
   {
     q: "Fournissez-vous les peintures et matériaux ?",
-    a: "Oui, nous fournissons des produits professionnels adaptés à chaque support. Nous pouvons aussi travailler avec vos produits si vous le souhaitez.",
+    a: "Oui, je fournis des produits professionnels adaptés à chaque support. Je peux aussi travailler avec vos produits si vous le souhaitez.",
   },
   {
     q: "Comment se déroule la prise de rendez-vous ?",
-    a: "Le plus simple est de nous appeler ou de nous écrire sur WhatsApp au 06 71 43 44 83. Vous pouvez aussi remplir le formulaire de devis : nous vous recontactons rapidement.",
+    a: "Le plus simple est de m'appeler ou de m'écrire sur WhatsApp au 06 71 43 44 83. Vous pouvez aussi remplir le formulaire de devis : je vous recontacte rapidement.",
   },
 ];
 

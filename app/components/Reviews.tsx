@@ -53,12 +53,12 @@ export function Reviews({ bg = "bg-sage-soft" }: { bg?: string } = {}) {
           <GoogleRating variant="light" />
         </div>
         <h2 className="mt-4 font-serif text-3xl font-bold sm:text-4xl">
-          Ils nous ont fait confiance
+          Ils m'ont fait confiance
         </h2>
         <p className="mx-auto mt-3 max-w-xl text-ink-soft">
           {site.google.hasReviews
-            ? `${site.google.reviewCount} clients nous ont laissé un avis sur Google, avec une note moyenne de ${site.google.rating}/5.`
-            : "Découvrez les retours de nos clients."}
+            ? `${site.google.reviewCount} clients m'ont laissé un avis sur Google, avec une note moyenne de ${site.google.rating}/5.`
+            : "Découvrez les retours de mes clients."}
         </p>
 
         {site.trustindex.widgetId ? (

@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { categories, type Cat } from "../lib/realisations-categories";
-import { asset } from "../lib/asset";
+import { Photo } from "./Photo";
 import { pageSlugByService } from "../lib/pages-locales";
 
 function pageFor(category: string): string {
@@ -37,9 +37,10 @@ function Strip({ cat, onOpen }: { cat: Cat; onOpen: (i: number) => void }) {
               aria-label={`Agrandir : ${img.alt}`}
               className="group relative block aspect-[3/4] w-full overflow-hidden rounded-3xl shadow-lg shadow-accent/15 ring-1 ring-accent/10"
             >
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src={asset(img.src)}
+              <Photo
+                src={img.src}
+                sizes="(min-width: 1152px) 270px, (min-width: 640px) 34vw, 62vw"
+                ratio={3 / 4}
                 alt={img.alt}
                 loading="lazy"
                 decoding="async"
@@ -105,7 +106,7 @@ export function RealisationsExplorer() {
                   {c.count} photo{c.count > 1 ? "s" : ""}
                 </span>
                 <h2 className="mt-3 font-serif text-3xl font-bold text-ink sm:text-4xl">
-                  {c.name} : <span className="text-accent">nos chantiers</span>
+                  {c.name} : <span className="text-accent">mes chantiers</span>
                 </h2>
                 <span aria-hidden className="mt-3 block h-1 w-14 rounded-full bg-cta" />
               </div>
@@ -154,9 +155,9 @@ export function RealisationsExplorer() {
           >
             ›
           </button>
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src={asset(current.src)}
+          <Photo
+            src={current.src}
+            sizes="92vw"
             alt={current.alt}
             onClick={(e) => e.stopPropagation()}
             className="max-h-[78vh] max-w-full rounded-2xl object-contain shadow-2xl"
