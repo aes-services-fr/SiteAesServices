@@ -24,7 +24,7 @@ export default function FaqPage() {
         <PageHero
           title="Vos questions"
           accent="fréquentes"
-          intro="Prix, délais, préparation des murs, déroulement du chantier : retrouvez les réponses aux questions que l'on nous pose le plus souvent."
+          intro="Prix, délais, préparation des murs, déroulement du chantier : retrouvez les réponses aux questions que l'on me pose le plus souvent."
         />
         <Faq />
         <Contact />
