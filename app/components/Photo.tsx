@@ -34,6 +34,8 @@ export function Photo({ src, sizes, ratio, alt = "", ...rest }: Props) {
   return (
     // eslint-disable-next-line @next/next/no-img-element
     <img
+      // Dimensions annoncées : le navigateur réserve la place avant l'arrivée de la photo.
+      {...(info && { width: info.w, height: info.h })}
       {...rest}
       {...(info && {
         sizes: adjust(sizes, info, ratio),

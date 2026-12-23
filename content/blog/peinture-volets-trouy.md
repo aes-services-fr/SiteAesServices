@@ -22,7 +22,7 @@ Sur un élément extérieur, la peinture ne tient que si elle accroche à un sup
 2. **Nettoyage.** Lavage pour retirer poussière, pollution, toiles et traces grasses. Si de la mousse ou des algues se sont installées, je prévois un traitement anti-mousse.
 3. **Décapage des parties qui s'écaillent.** Tout ce qui ne tient plus est enlevé, pour repartir d'un support stable.
 4. **Ponçage.** Il matifie la surface pour que la nouvelle peinture accroche, et lisse les bords de la peinture restante.
-5. **Réparations légères.** Petits trous, fentes ou éclats sont rebouchés avant la peinture. Un bois pourri en profondeur, lui, est signalé : on ne peint pas par-dessus.
+5. **Réparations légères.** Petits trous, fentes ou éclats sont rebouchés avant la peinture. Un bois pourri en profondeur, lui, est signalé : je ne peins pas par-dessus.
 6. **Sous-couche adaptée au support.** Le bois, le métal et le PVC n'ont pas les mêmes besoins. La sous-couche assure l'accroche et la protection du matériau.
 7. **Peinture de finition.** Deux couches de peinture extérieure, avec le temps de séchage entre chacune, pour un rendu régulier et durable.
 
@@ -74,7 +74,7 @@ Cela dépend du matériau, de l'exposition et de la qualité de la préparation.
 
 ### Dois-je enlever mes volets pour les peindre ?
 
-Selon leur état et leur accès, ils peuvent être peints en place ou démontés. Nous voyons cela ensemble sur place, volet par volet.
+Selon leur état et leur accès, ils peuvent être peints en place ou démontés. Je regarde cela avec vous sur place, volet par volet.
 
 ### Intervenez-vous à Trouy ?
 

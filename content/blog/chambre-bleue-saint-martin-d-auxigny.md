@@ -36,9 +36,9 @@ Le détail qui fait la différence : la porte bleu marine, entourée d'un encadr
 
 ![Porte bleu marine dans un encadrement arrondi peint sur un mur beige](/images/realisations/chambre-bleue-porte-arrondie.jpg)
 
-## Comment on réalise ce type de chantier
+## Comment je réalise ce type de chantier
 
-1. **Le conseil et le tracé.** Nous définissons ensemble la teinte, la taille de l'arche et son emplacement. On la trace sur le mur avant de peindre, pour la valider à l'œil.
+1. **Le conseil et le tracé.** Je définis avec vous la teinte, la taille de l'arche et son emplacement. Je la trace sur le mur avant de peindre, pour la valider à l'œil.
 2. **La préparation des murs.** C'est l'étape décisive : un bleu marine ne pardonne aucun défaut. Rebouchage, ponçage et, si besoin, [ratissage](/blog/ratissage-marmagne/) pour obtenir une surface parfaitement lisse.
 3. **La sous-couche.** Elle garantit une couleur uniforme et un bon rendu de la teinte, surtout sur un grand aplat comme un plafond.
 4. **Les couches de finition.** Plusieurs couches croisées, avec un masquage précis à chaque limite entre deux couleurs, pour des bords nets et un aplat régulier.
@@ -86,4 +86,4 @@ Je réalise des chambres, séjours, cages d'escalier et couloirs en peinture dé
 
 ## Un projet de chambre déco près de Bourges ?
 
-Contactez-moi pour un devis gratuit : je viens voir votre pièce, nous échangeons sur vos envies et je vous réponds sous 24 h. Pour en savoir plus, consultez la page [projet déco complet à Bourges](/decoration-peinture-bourges/).
+Contactez-moi pour un devis gratuit : je viens voir votre pièce, j'échange avec vous sur vos envies et je vous réponds sous 24 h. Pour en savoir plus, consultez la page [projet déco complet à Bourges](/decoration-peinture-bourges/).

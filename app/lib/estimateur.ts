@@ -46,8 +46,8 @@ export const tasks: {
     label: "Pose de sol",
     hint: "Parquet stratifié ou lames PVC clipsables (pose seule)",
     surface: "sol",
-    min: 40,
-    max: 50,
+    min: 50,
+    max: 70,
   },
 ];
 

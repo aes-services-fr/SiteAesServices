@@ -160,7 +160,7 @@ export function RealisationsExplorer() {
             sizes="92vw"
             alt={current.alt}
             onClick={(e) => e.stopPropagation()}
-            className="max-h-[78vh] max-w-full rounded-2xl object-contain shadow-2xl"
+            className="h-auto max-h-[78vh] w-auto max-w-full rounded-2xl object-contain shadow-2xl"
           />
           <div className="mt-4 flex flex-wrap items-center justify-center gap-3" onClick={(e) => e.stopPropagation()}>
             <span className="rounded-full bg-white px-4 py-1.5 text-sm font-bold text-ink">{current.category}</span>

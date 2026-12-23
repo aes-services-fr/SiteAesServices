@@ -1,6 +1,6 @@
 ---
 title: "Projet déco complet à Bourges : du conseil couleur au chantier de peinture"
-description: "Conseil déco, planche visuelle et chantier de peinture avec une seule équipe : comment se déroule un projet déco complet à Bourges, étapes, couleurs et devis gratuit."
+description: "Conseil déco, planche visuelle et chantier de peinture avec un seul interlocuteur : comment se déroule un projet déco complet à Bourges, étapes, couleurs et devis gratuit."
 date: 2026-12-07
 category: projet-deco-complet
 city: Bourges
@@ -8,7 +8,7 @@ image: /images/realisations/escalier-chene-terracotta-vert.jpg
 imageAlt: "Cage d'escalier en chêne avec mur terracotta et porte de placard vert olive, projet déco à Bourges (18)"
 ---
 
-Choisir une couleur est facile devant un nuancier, beaucoup moins une fois les murs peints. Beaucoup de projets de décoration s'enlisent au même endroit : on a une idée, mais pas de moyen de voir le résultat, puis il faut trouver quelqu'un pour tout réaliser. Le projet déco complet répond à ça : un conseil, une image du résultat avant de commencer, puis le chantier, avec la même équipe du début à la fin.
+Choisir une couleur est facile devant un nuancier, beaucoup moins une fois les murs peints. Beaucoup de projets de décoration s'enlisent au même endroit : on a une idée, mais pas de moyen de voir le résultat, puis il faut trouver quelqu'un pour tout réaliser. Le projet déco complet répond à ça : un conseil, une image du résultat avant de commencer, puis le chantier, avec un seul interlocuteur du début à la fin.
 
 Je le propose à Bourges et dans un rayon de 30 km, avec ma décoratrice pour l'ambiance et les couleurs ; je m'occupe de la réalisation.
 
@@ -23,15 +23,15 @@ Il convient à ceux qui veulent repenser l'ambiance d'une pièce, pas seulement 
 
 ## Les trois étapes d'un projet déco
 
-1. **Le conseil déco.** Nous définissons ensemble votre projet : l'ambiance recherchée, les couleurs, l'esprit de chaque pièce. On tient compte de la lumière, des meubles que vous gardez et de ce que vous aimez vraiment.
+1. **Le conseil déco.** Je définis avec vous votre projet : l'ambiance recherchée, les couleurs, l'esprit de chaque pièce. Je tiens compte de la lumière, des meubles que vous gardez et de ce que vous aimez vraiment.
 2. **La planche visuelle.** Une planche visuelle vous permet de voir l'ambiance prévue avant de lancer les travaux. C'est elle qui évite les mauvaises surprises : vous validez un rendu, pas une promesse.
 3. **Le chantier déco.** Les travaux de peinture et de mise en couleur sont réalisés en suivant le projet validé : préparation des murs, sous-couche, couleurs, finitions.
 
 ![Cage d'escalier en bois avec porte de placard sous l'escalier peinte en vert olive](/images/realisations/escalier-porte-verte-placard.jpg)
 
-## Pourquoi tout confier à la même équipe ?
+## Pourquoi garder un seul interlocuteur ?
 
-Quand le conseil et les travaux sont séparés, l'idée se perd en route : la couleur validée sur un nuancier ne rend pas pareil sur un grand mur, les raccords entre pièces ne sont pas pensés, et en cas de défaut personne n'est responsable. Avec une seule équipe, le projet validé est celui qui est réalisé, et la préparation des murs est faite avec le niveau de finition que demande la couleur choisie.
+Quand le conseil et les travaux sont séparés, l'idée se perd en route : la couleur validée sur un nuancier ne rend pas pareil sur un grand mur, les raccords entre pièces ne sont pas pensés, et en cas de défaut personne n'est responsable. Avec un seul interlocuteur, le projet validé est celui qui est réalisé, et la préparation des murs est faite avec le niveau de finition que demande la couleur choisie.
 
 C'est important pour les teintes soutenues. Un vert foncé ou un bleu marine pardonnent beaucoup moins qu'un blanc : la moindre irrégularité du mur se voit. La préparation, avec au besoin un [ratissage](/blog/ratissage-marmagne/), fait la différence. Pour le déroulé d'une peinture bien préparée, voir mon article sur la [mise en peinture](/blog/mise-en-peinture-bourges/).
 
@@ -63,7 +63,7 @@ Le devis est gratuit, sans engagement, et détaillé ligne par ligne. Pour une p
 
 ### En quoi consiste le projet déco complet ?
 
-Un conseil déco pour définir l'ambiance et les couleurs, une planche visuelle pour voir le résultat prévu, puis le chantier de peinture et de mise en couleur. Une seule équipe, de l'idée aux travaux.
+Un conseil déco pour définir l'ambiance et les couleurs, une planche visuelle pour voir le résultat prévu, puis le chantier de peinture et de mise en couleur. Un seul interlocuteur, de l'idée aux travaux.
 
 ### Dois-je savoir à l'avance quelles couleurs je veux ?
 
@@ -83,4 +83,4 @@ Je réalise des projets de décoration et de mise en couleur à Bourges et dans 
 
 ## Un projet déco à Bourges ?
 
-Contactez-moi pour un devis gratuit : je viens voir vos pièces, nous échangeons sur vos envies et je vous réponds sous 24 h. Pour en savoir plus, consultez la page [projet déco complet à Bourges](/decoration-peinture-bourges/).
+Contactez-moi pour un devis gratuit : je viens voir vos pièces, j'échange avec vous sur vos envies et je vous réponds sous 24 h. Pour en savoir plus, consultez la page [projet déco complet à Bourges](/decoration-peinture-bourges/).

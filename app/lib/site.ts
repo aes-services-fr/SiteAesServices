@@ -227,7 +227,7 @@ export const services: Service[] = [
     title: "Pose de sol",
     description:
       "Parquet stratifié, lames PVC clipsables : un sol neuf posé proprement, en complément de vos travaux de peinture.",
-    price: "À partir de 40 €/m²",
+    price: "À partir de 50 €/m²",
     category: "Intérieur",
   },
   {

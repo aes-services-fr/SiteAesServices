@@ -37,13 +37,13 @@ Quand un ratissage est nécessaire, l'ordre compte : rebouchage, primaire d'accr
 ## Les étapes d'un ratissage
 
 1. **Protection et préparation.** Sols et mobilier sont protégés, le papier peint est déposé si besoin, les trous et fissures rebouchés.
-2. **Primaire d'accrochage (murs en rénovation).** Sur un mur existant, on applique d'abord un primaire d'accrochage, avant de poser l'enduit. Il permet à l'enduit de bien adhérer au support et de durer. C'est une étape essentielle en rénovation : on ne la saute pas.
+2. **Primaire d'accrochage (murs en rénovation).** Sur un mur existant, j'applique d'abord un primaire d'accrochage, avant de poser l'enduit. Il permet à l'enduit de bien adhérer au support et de durer. C'est une étape essentielle en rénovation : je ne la saute pas.
 3. **Enduit en une à deux couches.** Il est appliqué à la lisseuse selon l'état du support, pour retrouver des surfaces planes.
 4. **Séchage.** L'enduit doit être sec avant d'être poncé. Le temps dépend de l'épaisseur appliquée et des conditions de la pièce.
 5. **Ponçage.** Il enlève les surépaisseurs et les traces pour obtenir un rendu lisse au toucher.
 6. **Dépoussiérage.** Le ponçage produit beaucoup de poussière fine : les murs sont nettoyés avant la sous-couche et la peinture.
 
-> **Placo neuf : pas de primaire.** Sur des plaques de plâtre neuves, avec leurs bandes, le support est neuf et sain : on ratisse directement, sans primaire d'accrochage. Le primaire concerne les murs existants, en rénovation.
+> **Placo neuf : pas de primaire.** Sur des plaques de plâtre neuves, avec leurs bandes, le support est neuf et sain : je ratisse directement, sans primaire d'accrochage. Le primaire concerne les murs existants, en rénovation.
 
 ## Combien coûte un ratissage à Marmagne ?
 

@@ -80,4 +80,4 @@ Je peins des locaux professionnels à Bourges et dans les communes proches : La 
 
 ## Des locaux à repeindre à Bourges ?
 
-Contactez-moi pour un devis gratuit : je viens voir vos locaux, nous échangeons sur vos besoins et je vous réponds sous 24 h. Pour en savoir plus, consultez la page [peinture intérieure](/peinture-interieure-bourges/).
+Contactez-moi pour un devis gratuit : je viens voir vos locaux, j'échange avec vous sur vos besoins et je vous réponds sous 24 h. Pour en savoir plus, consultez la page [peinture intérieure](/peinture-interieure-bourges/).

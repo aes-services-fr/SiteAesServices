@@ -44,7 +44,7 @@ Une cuisine n'est pas une pièce comme les autres : vapeur, projections de grais
 
 ## Les étapes du chantier
 
-1. **Le conseil couleur.** On choisit ensemble la teinte, le mur à colorer et le niveau de finition, en tenant compte de la lumière de la pièce.
+1. **Le conseil couleur.** Je choisis avec vous la teinte, le mur à colorer et le niveau de finition, en tenant compte de la lumière de la pièce.
 2. **La protection du chantier.** Sol, plan de travail, meubles et électroménager sont protégés avant toute intervention.
 3. **La préparation des murs.** Dégraissage, rebouchage, ponçage. Si le support est abîmé, un [ratissage](/ratissage-bourges/) donne une surface lisse, indispensable avec une teinte soutenue.
 4. **La sous-couche puis deux couches de finition.** Couches croisées, avec des angles et des raccords nets entre le terracotta et les murs clairs.
@@ -80,4 +80,4 @@ Je réalise des mises en couleur et des projets de décoration à Mehun-sur-Yèv
 
 ## Une cuisine à mettre en couleur ?
 
-Contactez-moi pour un devis gratuit : je viens voir votre cuisine, nous échangeons sur vos envies et je vous réponds sous 24 h. Pour en savoir plus, consultez la page [peinture intérieure](/peinture-interieure-bourges/).
+Contactez-moi pour un devis gratuit : je viens voir votre cuisine, j'échange avec vous sur vos envies et je vous réponds sous 24 h. Pour en savoir plus, consultez la page [peinture intérieure](/peinture-interieure-bourges/).
