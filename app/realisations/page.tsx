@@ -5,7 +5,9 @@ import { Footer } from "../components/Footer";
 import { BeforeAfter } from "../components/BeforeAfter";
 import { RealisationsExplorer } from "../components/RealisationsExplorer";
 import { categories } from "../lib/realisations-categories";
-import { BookingButton } from "../components/BookingButton";
+import { PageHero } from "../components/PageHero";
+import { Bloc } from "../components/Bloc";
+import { Boutons } from "../components/Boutons";
 import { Contact } from "../components/Contact";
 import { WhatsAppButton } from "../components/WhatsAppButton";
 import { MobileStickyCta } from "../components/MobileStickyCta";
@@ -19,72 +21,43 @@ export const metadata: Metadata = {
 };
 
 export default function RealisationsPage() {
-    return (
+  return (
     <>
       <Header home={false} />
       <main>
-        {/* Bandeau titre */}
-        <section className="relative overflow-hidden bg-gradient-to-br from-accent via-[#406a37] to-[#2f4d29] py-12 text-center text-white sm:py-14">
-          <div aria-hidden className="pointer-events-none absolute -right-24 -top-24 h-96 w-96 rounded-full bg-white/5" />
-          <div aria-hidden className="pointer-events-none absolute -bottom-32 -left-20 h-96 w-96 rounded-full bg-cta/10" />
-          <div className="relative mx-auto max-w-3xl px-4 sm:px-6">
-            <h1 className="font-serif text-4xl font-bold leading-tight sm:text-6xl">
-              Mes <span className="text-cta">réalisations</span>
-            </h1>
-            <span aria-hidden className="mx-auto mt-4 block h-1 w-20 rounded-full bg-cta" />
-            <p className="mx-auto mt-4 max-w-2xl text-lg text-white/90 sm:text-xl">
-              Salon, cuisine, chambre, couloir, cage d&apos;escalier, locaux professionnels, façade et volets :
-              découvrez en images les chantiers de peinture que je réalise à {site.address.city},
-              Bourges et dans tout le Cher.
-            </p>
-            <p className="mx-auto mt-2 max-w-2xl text-base text-white/75 sm:text-lg">
-              Choisissez une catégorie, faites défiler les photos et cliquez pour les agrandir.
-            </p>
-            <nav aria-label="Catégories de pièces" className="mt-6">
-              <ul className="flex flex-wrap items-center justify-center gap-3">
-                {categories.map((c) => (
-                  <li key={c.id}>
-                    <a
-                      href={`#${c.id}`}
-                      className="inline-block rounded-full bg-white/10 px-5 py-2.5 text-sm font-bold text-white ring-1 ring-cta/70 backdrop-blur-sm transition-all hover:bg-cta hover:text-ink"
-                    >
-                      {c.name}
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            </nav>
-          </div>
-        </section>
+        <PageHero
+          title="Mes"
+          accent="réalisations"
+          intro={`Salon, cuisine, chambre, couloir, cage d'escalier, locaux professionnels, façade et volets : découvrez en images les chantiers de peinture que je réalise à ${site.address.city}, Bourges et dans tout le Cher.`}
+          note="Choisissez une catégorie, faites défiler les photos et cliquez pour les agrandir."
+        >
+          <nav aria-label="Catégories de pièces" className="mt-8">
+            <ul className="flex flex-wrap items-center justify-center gap-2 sm:gap-3">
+              {categories.map((c) => (
+                <li key={c.id}>
+                  <a
+                    href={`#${c.id}`}
+                    className="inline-flex min-h-12 items-center rounded-full bg-white px-5 text-base font-semibold text-ink transition-colors hover:bg-accent-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent sm:px-6"
+                  >
+                    {c.name}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        </PageHero>
 
         <RealisationsExplorer />
-        <BeforeAfter />
-
-        <section className="bg-gradient-to-br from-accent via-[#406a37] to-[#2f4d29] py-20 text-center text-white">
-          <div className="mx-auto max-w-3xl px-4 sm:px-6">
-            <h2 className="font-serif text-3xl font-bold sm:text-5xl">
-              Un projet <span className="text-cta">en tête ?</span>
-            </h2>
-            <span aria-hidden className="mx-auto mt-4 block h-1 w-16 rounded-full bg-cta" />
-            <p className="mx-auto mt-5 max-w-xl text-lg text-white/90">
-              Recevez votre devis gratuit, sans engagement, pour votre prochain chantier de peinture.
-            </p>
-            <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
-              <BookingButton source="realisations_cta" action="form" variant="primary" withArrow>
-                Demander un devis gratuit
-              </BookingButton>
-              <BookingButton
-                source="realisations_cta"
-                action="phone"
-                variant="ghost"
-                withIcon
-                className="!text-white !ring-white/40 hover:!bg-white/10"
-              >
-                Appeler le {site.phoneDisplay}
-              </BookingButton>
-            </div>
-          </div>
-        </section>
+        <BeforeAfter bg={categories.length % 2 ? "bg-bg" : "bg-white"} />
+        <div className="fond-vert">
+          <Bloc
+            titre="Un projet"
+            accent="en tête ?"
+            sous="Recevez votre devis gratuit, sans engagement, pour votre prochain chantier de peinture."
+          >
+            <Boutons source="realisations_cta" className="-mt-3 sm:-mt-7" />
+          </Bloc>
+        </div>
 
         <Contact />
       </main>

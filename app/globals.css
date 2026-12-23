@@ -7,9 +7,11 @@
 /* bouton sur fond blanc ou foncé (contraste WCAG AA).                  */
 /* ------------------------------------------------------------------ */
 @theme {
-  /* Fond de page très légèrement teinté (les cartes restent en blanc pur). */
-  --color-bg: #f7f9f5;
-  --color-bg-soft: #eef2ea;
+  /* Fond vert clair des parties teintées (les cartes restent en blanc pur). */
+  --color-bg: #e9f2e4;
+  --color-bg-soft: #dfebd9;
+  --color-foret: #2f4d29; /* grands aplats et bas de page */
+  --color-noir: #2c2e30; /* texte des boutons orange, quel que soit le fond */
   --color-ink: #2c2e30;
   --color-ink-soft: #565b57;
   --color-accent: #4a7340; /* vert lisible (WCAG AA) pour texte, liens, libellés */
@@ -18,7 +20,7 @@
   --color-sage-soft: #d8e9d1;
   --color-cta: #f5a721; /* couleur des boutons d'appel à l'action */
   --color-muted: #686d67; /* lisible sur blanc (WCAG AA) */
-  --color-line: #e3e8df;
+  --color-line: #cbdac4;
 
   /* Police Helvetica (comme le logo) sur tout le site. */
   --font-sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
@@ -32,11 +34,11 @@
 html {
   scroll-behavior: smooth;
   /* offset for sticky header when jumping to anchors */
-  scroll-padding-top: 6.5rem;
+  scroll-padding-top: 4rem;
 }
 @media (min-width: 64rem) {
   html {
-    scroll-padding-top: 7.5rem;
+    scroll-padding-top: 4.75rem;
   }
 }
 
@@ -52,6 +54,72 @@ h1, h2, h3, h4 {
   font-family: var(--font-sans);
   font-weight: 700;
   letter-spacing: -0.02em;
+}
+
+/* Grands titres épurés. */
+.titre-accueil,
+.titre,
+.titre-moyen {
+  letter-spacing: -0.042em;
+  line-height: 1.04;
+  text-wrap: balance;
+}
+.titre-accueil {
+  font-size: clamp(2.6rem, 1.3rem + 5.4vw, 5.5rem);
+}
+.titre {
+  font-size: clamp(2.35rem, 1.45rem + 3.8vw, 4.5rem);
+}
+.titre-moyen {
+  font-size: clamp(2.35rem, 1.6rem + 2.4vw, 3.5rem);
+}
+.sous-titre {
+  font-size: clamp(1.125rem, 1rem + 0.55vw, 1.4rem);
+  line-height: 1.4;
+  text-wrap: balance;
+}
+
+/* Grand aplat vert de la charte : les textes passent en blanc, la fin du titre en orange. */
+.fond-vert {
+  --color-ink: #ffffff;
+  --color-ink-soft: #e3ecdf;
+  --color-muted: #cfdcc9;
+  --color-accent: #cfe6c8;
+  --color-line: rgb(255 255 255 / 0.22);
+  --color-bg-soft: #3b6033;
+  background-color: var(--color-foret);
+  color: #ffffff;
+}
+.fond-vert .titre .text-accent,
+.fond-vert .titre-moyen .text-accent {
+  color: var(--color-cta);
+}
+/* Carte blanche posée sur un aplat vert : couleurs habituelles. */
+.fond-vert .fond-clair {
+  --color-ink: #2c2e30;
+  --color-ink-soft: #565b57;
+  --color-muted: #686d67;
+  --color-accent: #4a7340;
+  --color-line: #cbdac4;
+  --color-bg-soft: #dfebd9;
+  color: #2c2e30;
+}
+
+/* La grande photo s'agrandit doucement au défilement. En CSS seul ; sur un navigateur
+   ancien ou en mode « animations réduites », elle reste simplement fixe. */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .photo-grandit {
+      animation: grandit linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 45%;
+    }
+  }
+}
+@keyframes grandit {
+  from {
+    transform: scale(0.9);
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -89,6 +157,17 @@ h1, h2, h3, h4 {
 }
 .animate-rise {
   animation: rise 0.55s ease-out;
+}
+
+/* Contenu remplacé après un choix : léger fondu. */
+@keyframes apparait {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+.apparait {
+  animation: apparait 0.45s ease-out;
 }
 
 /* Chat "is typing" indicator: three gently bouncing dots. */

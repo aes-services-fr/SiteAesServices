@@ -1,6 +1,6 @@
 import { Header } from "./components/Header";
 import { Hero } from "./components/Hero";
-import { OffreFetes } from "./components/OffreFetes";
+import { OffreFetes, OffreLigne } from "./components/OffreFetes";
 import { offreEnCours } from "./lib/offre";
 import { Services } from "./components/Services";
 import { BeforeAfter } from "./components/BeforeAfter";
@@ -22,18 +22,19 @@ export default function Home() {
   return (
     <>
       <JsonLd />
+      {offreEnCours() && <OffreLigne />}
       <Header />
       <main>
         <Hero />
-        {offreEnCours() && <OffreFetes />}
         <Reveal><Services /></Reveal>
         <Reveal><UnSeulInterlocuteur /></Reveal>
-        <Reveal><Reviews /></Reveal>
         <Reveal><BeforeAfter /></Reveal>
-        <Reveal><ServiceArea /></Reveal>
         <Reveal><About /></Reveal>
-        <div className="bg-bg-soft"><Reveal><ChantierVideos /></Reveal></div>
+        <Reveal><Reviews /></Reveal>
+        <Reveal><ServiceArea /></Reveal>
+        <Reveal><ChantierVideos /></Reveal>
         <Reveal><InstagramFeed /></Reveal>
+        {offreEnCours() && <OffreFetes />}
         <Contact />
       </main>
       <Footer />

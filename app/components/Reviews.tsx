@@ -4,19 +4,18 @@ import { ReviewsCarousel } from "./ReviewsCarousel";
 import { TrustindexWidget } from "./TrustindexWidget";
 import { StarIcon } from "./icons";
 
-// Reviews section on a full-width charcoal band (marks a section change), with
-// white review cards.
-export function Reviews({ bg = "bg-sage-soft" }: { bg?: string } = {}) {
+// Avis Google : note, puis cartes blanches à faire défiler.
+export function Reviews({ bg = "bg-bg" }: { bg?: string } = {}) {
   if (!site.google.hasReviews && googleReviews.length === 0) return null;
 
   return (
-    <section id="avis" className={`${bg} py-20 text-ink`}>
-      <div className="mx-auto max-w-6xl px-4 text-center sm:px-6">
-        <h2 className="font-serif text-3xl font-bold sm:text-4xl">
+    <section id="avis" className={`${bg} py-20 text-ink sm:py-32`}>
+      <div className="mx-auto max-w-6xl px-5 text-center sm:px-6">
+        <h2 className="titre">
           Ils m'ont fait confiance
         </h2>
         {site.google.hasReviews ? (
-          <div className="mt-5 flex items-center justify-center gap-4">
+          <div className="mt-8 flex items-center justify-center gap-4">
             <GoogleG className="h-11 w-11 shrink-0" />
             <span className="font-serif text-5xl font-bold leading-none">{site.google.rating}</span>
             <span className="text-left">
@@ -40,15 +39,15 @@ export function Reviews({ bg = "bg-sage-soft" }: { bg?: string } = {}) {
           <ReviewsCarousel reviews={googleReviews} />
         )}
 
-        <div className="mt-10 flex flex-wrap items-center justify-center gap-3">
+        <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
           {site.google.writeReviewUrl && (
             <a
               href={site.google.writeReviewUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-semibold text-ink ring-1 ring-accent/40 transition-colors hover:bg-white/60"
+              className="inline-flex items-center gap-2 rounded-full min-h-11 px-3 text-base font-semibold text-accent underline-offset-4 hover:underline"
             >
-              Laisser un avis sur Google
+              Laisser un avis sur Google&nbsp;›
             </a>
           )}
           {site.google.reviewUrl && (
@@ -56,9 +55,9 @@ export function Reviews({ bg = "bg-sage-soft" }: { bg?: string } = {}) {
               href={site.google.reviewUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-semibold text-ink ring-1 ring-accent/40 transition-colors hover:bg-white/60"
+              className="inline-flex items-center gap-2 rounded-full min-h-11 px-3 text-base font-semibold text-accent underline-offset-4 hover:underline"
             >
-              {site.google.hasReviews ? `Lire les ${site.google.reviewCount} avis sur Google` : "Lire les avis sur Google"}
+              {site.google.hasReviews ? `Lire les ${site.google.reviewCount} avis sur Google` : "Lire les avis sur Google"}&nbsp;›
             </a>
           )}
         </div>

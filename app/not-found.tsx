@@ -1,41 +1,32 @@
 import Link from "next/link";
 import { site } from "./lib/site";
 import { Photo } from "./components/Photo";
-import { PhoneIcon } from "./components/icons";
 import { TrackedPhoneLink } from "./components/TrackedPhoneLink";
 
 export default function NotFound() {
   return (
-    <main className="flex min-h-screen flex-col items-center justify-center gap-6 bg-bg px-6 text-center">
-      <Photo
-        src="/images/logo.png"
-        sizes="110px"
-        alt={`${site.name}`}
-        className="h-11 w-auto"
-      />
-      <p className="font-serif text-7xl font-bold text-line">404</p>
-      <div>
-        <h1 className="font-serif text-2xl font-bold text-ink">
-          Cette page n&apos;existe pas
-        </h1>
-        <p className="mt-2 max-w-md text-ink-soft">
-          La page que vous cherchez a peut-être été déplacée. Retournez à
-          l&apos;accueil ou contactez-moi directement.
-        </p>
-      </div>
-      <div className="flex flex-col gap-3 sm:flex-row">
+    <main className="flex min-h-screen flex-col items-center justify-center bg-bg px-5 py-16 text-center sm:px-6">
+      <Photo src="/images/logo.png" sizes="110px" alt={`${site.name}`} className="h-14 w-auto" />
+      <p className="mt-14 text-8xl font-bold leading-none tracking-tight text-sage sm:text-9xl">404</p>
+      <h1 className="titre-moyen mt-5 text-ink">
+        Cette page <span className="text-accent">n&apos;existe pas</span>
+      </h1>
+      <p className="sous-titre mt-5 max-w-2xl text-ink-soft">
+        La page que vous cherchez a peut-être été déplacée. Retournez à l&apos;accueil ou contactez-moi
+        directement.
+      </p>
+      <div className="mt-9 flex flex-col items-center gap-2 sm:flex-row sm:gap-5">
         <Link
           href="/"
-          className="inline-flex items-center justify-center rounded-full bg-cta px-6 py-3 text-sm font-semibold text-ink transition-colors hover:bg-[color-mix(in_srgb,var(--color-cta)_88%,black)]"
+          className="inline-flex items-center justify-center rounded-full bg-cta px-8 py-4 text-lg font-semibold text-noir transition-colors hover:bg-[color-mix(in_srgb,var(--color-cta)_88%,black)]"
         >
           Retour à l&apos;accueil
         </Link>
         <TrackedPhoneLink
           source="404"
-          className="inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold text-ink ring-1 ring-line hover:bg-bg-soft"
+          className="inline-flex min-h-11 items-center px-2 text-lg font-semibold text-accent underline-offset-4 hover:underline"
         >
-          <PhoneIcon className="text-base text-accent" />
-          {site.phoneDisplay}
+          Appeler le {site.phoneDisplay}&nbsp;›
         </TrackedPhoneLink>
       </div>
     </main>

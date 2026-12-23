@@ -19,7 +19,7 @@ export function WhatsAppButton() {
       rel="noopener noreferrer"
       aria-label="M'écrire sur WhatsApp"
       onClick={() => trackEvent("whatsapp_click", { source: "whatsapp_float" })}
-      className="fixed right-6 bottom-6 z-40 hidden h-14 w-14 items-center justify-center rounded-full text-white shadow-lg transition-transform hover:scale-105 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white lg:flex"
+      className="fixed right-6 bottom-6 z-40 hidden h-14 w-14 items-center justify-center rounded-full text-white transition-transform hover:scale-105 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white lg:flex"
       style={{ backgroundColor: "#25d366" }}
     >
       <WhatsAppIcon className="text-[30px]" />

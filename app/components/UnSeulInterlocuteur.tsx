@@ -1,5 +1,4 @@
 import { site } from "../lib/site";
-import { Photo } from "./Photo";
 import { BookingButton } from "./BookingButton";
 
 const ETAPES = [
@@ -8,47 +7,39 @@ const ETAPES = [
   { titre: "Votre chantier", texte: "Je protège, je prépare, je peins et je laisse la pièce propre." },
 ];
 
-// Accueil : ce qui distingue AES SERVICES, juste après les prestations.
+// Accueil : ce qui distingue AES SERVICES.
 export function UnSeulInterlocuteur() {
   return (
-    <section id="un-seul-interlocuteur" className="bg-white py-14 sm:py-20">
-      <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <div className="flex items-center gap-4 sm:gap-6">
-          <Photo
-            src="/images/portrait.jpg"
-            sizes="112px"
-            ratio={1}
-            alt=""
-            loading="lazy"
-            className="h-20 w-20 shrink-0 rounded-full object-cover object-[50%_25%] ring-4 ring-cta sm:h-28 sm:w-28"
-          />
-          <h2 className="font-serif text-3xl font-bold leading-tight text-ink sm:text-5xl">
+    <section id="un-seul-interlocuteur" className="fond-vert px-5 py-20 sm:px-6 sm:py-32">
+      <div className="mx-auto max-w-6xl">
+        <div className="text-center">
+          <h2 className="titre text-ink">
             Un seul interlocuteur, <span className="text-accent">du début à la fin</span>
           </h2>
+          <p className="sous-titre mx-auto mt-6 max-w-3xl text-ink-soft">
+            Je m&apos;appelle Sébastien. La personne à qui vous parlez au téléphone est celle qui
+            travaille chez vous.
+          </p>
         </div>
-        <p className="mt-5 max-w-2xl text-lg text-ink-soft">
-          Je m&apos;appelle Sébastien. La personne à qui vous parlez au téléphone est celle qui
-          travaille chez vous.
-        </p>
-        <ol className="mt-8 grid gap-x-10 gap-y-5 md:grid-cols-3">
+        <ol className="mt-12 grid gap-10 sm:mt-20 md:grid-cols-3 md:gap-12">
           {ETAPES.map((e, i) => (
-            <li key={e.titre} className="flex gap-4 border-t-2 border-sage pt-4 md:flex-col md:gap-3">
-              <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-accent font-bold text-white">
+            <li key={e.titre} className="flex gap-5 md:block">
+              <span aria-hidden className="w-10 shrink-0 text-6xl font-bold leading-none tracking-tight text-sage md:block md:w-auto md:text-8xl">
                 {i + 1}
               </span>
-              <span>
-                <span className="block font-serif text-xl font-bold text-ink">{e.titre}</span>
-                <span className="mt-1 block text-base text-ink-soft">{e.texte}</span>
-              </span>
+              <div>
+                <h3 className="text-2xl font-bold text-ink md:mt-5">{e.titre}</h3>
+                <p className="mt-2 text-lg leading-snug text-ink-soft">{e.texte}</p>
+              </div>
             </li>
           ))}
         </ol>
-        <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-          <BookingButton source="interlocuteur" action="form" withArrow>
+        <div className="mt-12 flex flex-col items-center justify-center gap-2 sm:mt-16 sm:flex-row sm:gap-5">
+          <BookingButton source="interlocuteur" action="form" className="!py-4 !text-lg sm:!px-8">
             Demander un devis gratuit
           </BookingButton>
-          <BookingButton source="interlocuteur" action="phone" variant="ghost" withIcon>
-            Appeler le {site.phoneDisplay}
+          <BookingButton source="interlocuteur" action="phone" variant="link" className="!text-lg">
+            Appeler le {site.phoneDisplay}&nbsp;›
           </BookingButton>
         </div>
       </div>

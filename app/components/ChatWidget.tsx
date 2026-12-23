@@ -25,7 +25,7 @@ type Intent = { id: string; chip: string; reply: () => Omit<Msg, "from"> };
 const intents: Intent[] = [
   {
     id: "tarifs",
-    chip: "💶 Tarifs",
+    chip: "Tarifs",
     reply: () => ({
       text:
         "Voici les tarifs de base :\n• Mise en peinture : dès 25 €/m²\n• Ratissage & ponçage : dès 25 €/m²\n• Pose de bandes à placo : dès 10 €/m²\n• Pose de sol : dès 50 €/m²\n• Projet déco complet & peinture extérieure : sur devis\n\nLe plus juste reste un devis gratuit adapté à votre chantier.",
@@ -34,7 +34,7 @@ const intents: Intent[] = [
   },
   {
     id: "zone",
-    chip: "📍 Zone",
+    chip: "Zone",
     reply: () => ({
       text: `Sébastien intervient à ${site.city} et dans un rayon d'environ ${site.radiusKm} km : Saint-Doulchard, Saint-Germain-du-Puy, Mehun-sur-Yèvre, Saint-Florent-sur-Cher, Saint-Martin-d'Auxigny, Vierzon, Trouy… Dites-moi votre commune, je vous confirme !`,
       actions: [
@@ -45,10 +45,10 @@ const intents: Intent[] = [
   },
   {
     id: "prestations",
-    chip: "🎨 Prestations",
+    chip: "Prestations",
     reply: () => ({
       text:
-        "AES SERVICES réalise : mise en peinture, ratissage & ponçage, pose de bandes/placo, décoration & mise en couleur, pose de sol, et peinture extérieure.",
+        "Je réalise : mise en peinture, ratissage & ponçage, pose de bandes/placo, décoration & mise en couleur, pose de sol, et peinture extérieure.",
       actions: [
         { kind: "scroll", label: "Voir les prestations", target: "prestations" },
         { kind: "devis" },
@@ -57,7 +57,7 @@ const intents: Intent[] = [
   },
   {
     id: "realisations",
-    chip: "🖼️ Réalisations",
+    chip: "Réalisations",
     reply: () => ({
       text: `Découvrez les chantiers de Sébastien (avant/après inclus) et les avis de ses clients (${site.google.rating} ★ sur Google).`,
       actions: [
@@ -68,7 +68,7 @@ const intents: Intent[] = [
   },
   {
     id: "devis",
-    chip: "📅 Devis",
+    chip: "Devis",
     reply: () => ({
       text:
         "Avec plaisir ! Le devis est gratuit et sans engagement. Comment préférez-vous ?",
@@ -109,7 +109,7 @@ function route(input: string): Omit<Msg, "from"> {
     return intents[3].reply();
   if (has("bonjour", "salut", "coucou", "hello", "bonsoir"))
     return {
-      text: "Bonjour 👋 Comment puis-je vous aider ? Choisissez un sujet ou posez votre question.",
+      text: "Bonjour ! Comment puis-je vous aider ? Choisissez un sujet ou posez votre question.",
     };
   return fallbackReply();
 }
@@ -120,7 +120,7 @@ export function ChatWidget() {
   const [messages, setMessages] = useState<Msg[]>([
     {
       from: "bot",
-      text: `Bonjour 👋 Je suis l'assistant d'${site.name}. Posez votre question ou choisissez un sujet.`,
+      text: `Bonjour ! Je suis l'assistant d'${site.name}. Posez votre question ou choisissez un sujet.`,
     },
   ]);
   const [input, setInput] = useState("");
@@ -177,14 +177,14 @@ export function ChatWidget() {
 
   const renderAction = (a: Action, i: number) => {
     const cls =
-      "inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-semibold transition-colors";
+      "inline-flex min-h-11 items-center gap-2 rounded-full px-4 text-base font-semibold transition-colors";
     if (a.kind === "tel")
       return (
         <a
           key={i}
           href={`tel:${site.phone}`}
           onClick={() => trackEvent("cta_call", { source: "chat" })}
-          className={`${cls} bg-cta text-ink hover:bg-[color-mix(in_srgb,var(--color-cta)_88%,black)]`}
+          className={`${cls} bg-bg text-ink hover:bg-accent-soft`}
         >
           <PhoneIcon className="text-sm" /> Appeler
         </a>
@@ -212,7 +212,7 @@ export function ChatWidget() {
             trackEvent("cta_quote", { source: "chat" });
             goScroll("contact");
           }}
-          className={`${cls} bg-ink text-bg hover:bg-[color-mix(in_srgb,var(--color-ink)_88%,black)]`}
+          className={`${cls} bg-cta text-noir hover:bg-[color-mix(in_srgb,var(--color-cta)_88%,black)]`}
         >
           Demander un devis
         </button>
@@ -222,7 +222,7 @@ export function ChatWidget() {
         key={i}
         type="button"
         onClick={() => goScroll(a.target)}
-        className={`${cls} bg-bg-soft text-ink ring-1 ring-line hover:bg-bg`}
+        className={`${cls} bg-bg text-ink hover:bg-accent-soft`}
       >
         {a.label}
       </button>
@@ -239,14 +239,13 @@ export function ChatWidget() {
           setOpen((v) => !v);
           if (!open) trackEvent("chat_open", { source: "chat" });
         }}
-        className="fixed left-6 bottom-6 z-40 hidden h-14 w-14 items-center justify-center rounded-full bg-ink text-bg shadow-lg transition-transform hover:scale-105 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent lg:flex"
+        className="fixed left-6 bottom-6 z-40 hidden h-14 w-14 items-center justify-center rounded-full bg-accent text-white transition-transform hover:scale-105 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent lg:flex"
       >
         {open ? (
           <CloseIcon className="text-2xl" />
         ) : (
           <RobotIcon className="text-[28px]" aria-hidden />
         )}
-        <span className="absolute right-0 top-0 h-3 w-3 rounded-full bg-sage ring-2 ring-bg" />
       </button>
 
       <AnimatePresence>
@@ -256,18 +255,18 @@ export function ChatWidget() {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={reduce ? { opacity: 0 } : { opacity: 0, y: 20, scale: 0.98 }}
             transition={{ duration: 0.2 }}
-            className="fixed inset-x-3 bottom-[calc(5rem+env(safe-area-inset-bottom))] z-50 flex max-h-[72vh] flex-col overflow-hidden rounded-2xl border border-line bg-bg shadow-2xl sm:inset-x-auto sm:left-6 sm:w-[22rem] lg:bottom-6"
+            className="fixed inset-x-3 bottom-[calc(5rem+env(safe-area-inset-bottom))] z-50 flex max-h-[76vh] flex-col overflow-hidden rounded-3xl bg-white shadow-[0_12px_60px_rgba(44,46,48,0.22)] sm:inset-x-auto sm:left-6 sm:w-[25rem] lg:bottom-6"
           >
             {/* Header */}
-            <div className="flex items-center justify-between bg-ink px-4 py-3 text-bg">
+            <div className="flex items-center justify-between border-b border-line px-5 py-4 text-ink">
               <div className="flex items-center gap-2">
-                <span className="flex h-9 w-9 items-center justify-center rounded-full bg-sage text-ink">
+                <span className="flex h-11 w-11 items-center justify-center rounded-full bg-accent text-white">
                   <RobotIcon className="text-xl" />
                 </span>
                 <span className="leading-tight">
-                  <span className="block text-sm font-semibold">Assistant AES</span>
-                  <span className="flex items-center gap-1 text-[11px] text-bg/70">
-                    <span className="h-1.5 w-1.5 rounded-full bg-sage" /> en ligne
+                  <span className="block text-lg font-bold">Assistant AES</span>
+                  <span className="flex items-center gap-1 text-base text-ink-soft">
+                    <span className="h-2 w-2 rounded-full bg-accent" /> en ligne
                   </span>
                 </span>
               </div>
@@ -275,22 +274,22 @@ export function ChatWidget() {
                 type="button"
                 aria-label="Fermer"
                 onClick={() => setOpen(false)}
-                className="rounded-full p-1 text-bg/80 hover:bg-white/10"
+                className="flex h-11 w-11 items-center justify-center rounded-full bg-ink/[0.07] text-ink hover:bg-ink/[0.13]"
               >
                 <CloseIcon className="text-xl" />
               </button>
             </div>
 
             {/* Messages */}
-            <div ref={scrollRef} className="flex-1 space-y-3 overflow-y-auto bg-bg-soft px-3 py-4">
+            <div ref={scrollRef} className="flex-1 space-y-3 overflow-y-auto px-5 py-5">
               {messages.map((m, i) => (
                 <div key={i} className={m.from === "user" ? "flex justify-end" : "flex justify-start"}>
-                  <div className="max-w-[85%]">
+                  <div className="max-w-[88%]">
                     <div
-                      className={`whitespace-pre-line rounded-2xl px-3 py-2 text-sm ${
+                      className={`whitespace-pre-line rounded-3xl px-4 py-3 text-base leading-snug ${
                         m.from === "user"
-                          ? "rounded-br-sm bg-ink text-bg"
-                          : "rounded-bl-sm bg-white text-ink ring-1 ring-line"
+                          ? "rounded-br-lg bg-accent text-white"
+                          : "rounded-bl-lg bg-bg text-ink"
                       }`}
                     >
                       {m.text}
@@ -306,7 +305,7 @@ export function ChatWidget() {
 
               {typing && (
                 <div className="flex justify-start" aria-label="L'assistant écrit…">
-                  <div className="flex items-center gap-1 rounded-2xl rounded-bl-sm bg-white px-3 py-3 ring-1 ring-line">
+                  <div className="flex items-center gap-1 rounded-3xl rounded-bl-lg bg-bg px-4 py-4">
                     <span className="typing-dot" />
                     <span className="typing-dot" />
                     <span className="typing-dot" />
@@ -316,13 +315,13 @@ export function ChatWidget() {
             </div>
 
             {/* Quick replies */}
-            <div className="flex shrink-0 flex-wrap gap-2 border-t border-line bg-bg px-3 py-3">
+            <div className="flex shrink-0 flex-wrap gap-2 border-t border-line px-5 py-4">
               {intents.map((it) => (
                 <button
                   key={it.id}
                   type="button"
                   onClick={() => handleIntent(it)}
-                  className="rounded-full bg-bg-soft px-3 py-1.5 text-xs font-medium text-ink ring-1 ring-line transition-colors hover:bg-sage-soft"
+                  className="min-h-11 rounded-full bg-bg px-4 text-base font-semibold text-ink transition-colors hover:bg-accent-soft"
                 >
                   {it.chip}
                 </button>
@@ -335,18 +334,18 @@ export function ChatWidget() {
                 e.preventDefault();
                 handleSend();
               }}
-              className="flex items-center gap-2 border-t border-line bg-bg p-2"
+              className="flex items-center gap-2 px-5 pb-5"
             >
               <input
                 value={input}
                 onChange={(e) => setInput(e.target.value)}
                 placeholder="Votre question…"
-                className="min-w-0 flex-1 rounded-full border border-line bg-white px-3 py-2 text-base text-ink outline-none placeholder:text-muted sm:text-sm focus:border-accent"
+                className="min-w-0 flex-1 min-h-12 rounded-full border border-[#aab3a5] bg-white px-5 text-base text-ink outline-none placeholder:text-muted focus:border-accent focus:ring-2 focus:ring-accent/20"
               />
               <button
                 type="submit"
                 aria-label="Envoyer"
-                className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-accent text-white hover:bg-[color-mix(in_srgb,var(--color-accent)_88%,black)]"
+                className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-accent text-white hover:bg-[color-mix(in_srgb,var(--color-accent)_88%,black)]"
               >
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
                   <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" />

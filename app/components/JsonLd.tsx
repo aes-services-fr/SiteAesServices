@@ -2,7 +2,7 @@ import { site, faqs, services, reviews, has } from "../lib/site";
 import { baseUrl, abs } from "../lib/seo";
 
 // Three distinct JSON-LD blocks: the business (HousePainter, more precise than
-// LocalBusiness for this trade), the artisan (Person) and the FAQ (FAQPage).
+// LocalBusiness for this trade), the owner (Person) and the FAQ (FAQPage).
 export function JsonLd() {
   const sameAs = [site.social.instagram, site.social.facebook].filter(Boolean);
 
@@ -85,7 +85,7 @@ export function JsonLd() {
     "@context": "https://schema.org",
     "@type": "Person",
     "@id": `${baseUrl}/#artisan`,
-    name: has(site.artisanName) ? site.artisanName : site.name,
+    name: has(site.nomDirigeant) ? site.nomDirigeant : site.name,
     jobTitle: site.trade,
     worksFor: { "@id": `${baseUrl}/#business` },
     address: {

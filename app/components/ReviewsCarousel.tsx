@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import type { GoogleReview } from "../lib/site";
 import { GoogleG } from "./GoogleG";
+import { Fleche } from "./Fleche";
 import { StarIcon } from "./icons";
 
 // Avis Google enregistrés dans content/avis-google.json : textes exacts, prénom et initiale.
@@ -35,7 +36,7 @@ function Card({ r, couleur, depuis }: { r: GoogleReview; couleur: string; depuis
   }, [ouvert]);
 
   return (
-    <article className="rounded-2xl bg-white px-5 pb-2 pt-5 shadow-[0_2px_10px_rgba(44,46,48,0.10)]">
+    <article className="rounded-3xl bg-white px-6 pb-3 pt-6 ring-1 ring-ink/[0.06]">
       <header className="flex items-center gap-3">
         <span
           aria-hidden
@@ -108,11 +109,8 @@ export function ReviewsCarousel({ reviews }: { reviews: GoogleReview[] }) {
     const calme = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     el.scrollBy({ left: sens * el.clientWidth * 0.9, behavior: calme ? "auto" : "smooth" });
   };
-  const fleche =
-    "flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-white text-ink shadow-[0_2px_10px_rgba(44,46,48,0.14)] transition-opacity disabled:opacity-40";
-
   return (
-    <div className="mt-8">
+    <div className="mt-10 sm:mt-14">
       <ul
         ref={piste}
         tabIndex={0}
@@ -126,17 +124,9 @@ export function ReviewsCarousel({ reviews }: { reviews: GoogleReview[] }) {
         ))}
       </ul>
       <div className="mt-2 flex items-center justify-center gap-4">
-        <button type="button" aria-label="Avis précédents" disabled={bord.debut} onClick={() => defiler(-1)} className={fleche}>
-          <svg aria-hidden viewBox="0 0 24 24" className="h-6 w-6" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-            <path d="M15 5l-7 7 7 7" />
-          </svg>
-        </button>
+        <Fleche sens="gauche" label="Avis précédents" disabled={bord.debut} onClick={() => defiler(-1)} />
         <p className="text-sm text-ink-soft">Sélection de {reviews.length} avis publiés sur Google</p>
-        <button type="button" aria-label="Avis suivants" disabled={bord.fin} onClick={() => defiler(1)} className={fleche}>
-          <svg aria-hidden viewBox="0 0 24 24" className="h-6 w-6" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-            <path d="M9 5l7 7-7 7" />
-          </svg>
-        </button>
+        <Fleche sens="droite" label="Avis suivants" disabled={bord.fin} onClick={() => defiler(1)} />
       </div>
     </div>
   );

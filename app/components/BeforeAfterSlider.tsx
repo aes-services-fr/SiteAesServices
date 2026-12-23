@@ -57,7 +57,7 @@ export function BeforeAfterSlider({
       aria-valuemin={0}
       aria-valuemax={100}
       tabIndex={0}
-      className="relative aspect-[4/3] w-full cursor-ew-resize touch-none select-none overflow-hidden rounded-[0.9rem]"
+      className="relative aspect-[4/3] w-full cursor-ew-resize touch-none select-none overflow-hidden rounded-3xl sm:rounded-[2rem]"
       onPointerDown={(e) => {
         dragging.current = true;
         e.currentTarget.setPointerCapture(e.pointerId);
@@ -74,7 +74,7 @@ export function BeforeAfterSlider({
       {/* After (full) */}
       <Photo
         src={after}
-        sizes="(min-width: 1152px) 700px, (min-width: 1024px) 62vw, (min-width: 640px) 80vw, 92vw"
+        sizes="(min-width: 1460px) 936px, (min-width: 1024px) 65vw, (min-width: 640px) 80vw, 92vw"
         ratio={4 / 3}
         alt={afterAlt}
         draggable={false}
@@ -85,7 +85,7 @@ export function BeforeAfterSlider({
       {/* Before (clipped to the left of the handle) */}
       <Photo
         src={before}
-        sizes="(min-width: 1152px) 700px, (min-width: 1024px) 62vw, (min-width: 640px) 80vw, 92vw"
+        sizes="(min-width: 1460px) 936px, (min-width: 1024px) 65vw, (min-width: 640px) 80vw, 92vw"
         ratio={4 / 3}
         alt={beforeAlt}
         draggable={false}
@@ -98,7 +98,7 @@ export function BeforeAfterSlider({
       <span className="pointer-events-none absolute left-3 top-3 rounded-full bg-ink/80 px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wide text-bg">
         Avant
       </span>
-      <span className="pointer-events-none absolute right-3 top-3 rounded-full bg-cta px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wide text-ink">
+      <span className="pointer-events-none absolute right-3 top-3 rounded-full bg-cta px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wide text-noir">
         Après
       </span>
 
@@ -108,7 +108,7 @@ export function BeforeAfterSlider({
         style={{ left: `${pos}%` }}
       >
         <div className="absolute inset-y-0 -ml-[1.5px] w-[3px] bg-cta shadow-[0_0_6px_rgba(0,0,0,0.35)]" />
-        <div className="absolute top-1/2 -ml-5 -mt-5 flex h-10 w-10 items-center justify-center rounded-full bg-cta text-ink shadow-lg ring-2 ring-white">
+        <div className="absolute top-1/2 -ml-5 -mt-5 flex h-10 w-10 items-center justify-center rounded-full bg-cta text-noir shadow-lg ring-2 ring-white">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round">
             <path d="M9 7l-5 5 5 5M15 7l5 5-5 5" />
           </svg>

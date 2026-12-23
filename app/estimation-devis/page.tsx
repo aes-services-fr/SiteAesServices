@@ -32,21 +32,14 @@ export default function EstimationPage() {
         <PageHero
           title="Estimez le budget de"
           accent="vos travaux"
-          wide
           intro="Indiquez votre pièce, vos travaux et vos surfaces : vous obtenez un ordre d'idée de la prestation."
           note="Estimation approximative, hors fournitures, protection et bâchage. Seul un devis officiel fait foi."
         >
-          <ul className="mt-8 flex flex-wrap justify-center gap-3 text-sm font-semibold">
-            {["2 minutes chrono", "Gratuit", "Sans engagement"].map((t) => (
-              <li key={t} className="rounded-full bg-white/12 px-5 py-2 ring-1 ring-white/25 backdrop-blur-sm">
-                ✓ {t}
-              </li>
-            ))}
-          </ul>
+          <p className="mt-6 text-balance text-lg font-semibold text-accent">2 minutes chrono, gratuit, sans engagement.</p>
         </PageHero>
 
-        <section className="bg-bg-soft py-16">
-          <div className="mx-auto max-w-3xl px-4 sm:px-6">
+        <section className="fond-vert px-3 py-12 sm:px-6 sm:py-20">
+          <div className="mx-auto max-w-4xl">
             <Estimateur />
           </div>
         </section>

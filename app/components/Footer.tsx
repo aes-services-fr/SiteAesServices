@@ -2,14 +2,14 @@ import Link from "next/link";
 import { site } from "../lib/site";
 import { localPages } from "../lib/pages-locales";
 import { Photo } from "./Photo";
-import { PhoneIcon, MailIcon, MapPinIcon, InstagramIcon, FacebookIcon, TikTokIcon, LinkedInIcon } from "./icons";
+import { ClockIcon, PhoneIcon, MailIcon, MapPinIcon, InstagramIcon, FacebookIcon, TikTokIcon, LinkedInIcon } from "./icons";
 import { brand } from "../lib/brand";
 import { ManageCookiesButton } from "./Analytics";
 import { TrackedPhoneLink } from "./TrackedPhoneLink";
 
 const socials = [
   { label: "Instagram", href: site.social.instagram, Icon: InstagramIcon, bg: brand.instagram.button, shadow: "none" },
-  { label: "Facebook", href: site.social.facebook, Icon: FacebookIcon, bg: "#1877f2", shadow: "none" },
+  { label: "Facebook", href: site.social.facebook, Icon: FacebookIcon, bg: "#0f66d8", shadow: "none" },
   { label: "TikTok", href: site.social.tiktok, Icon: TikTokIcon, bg: brand.tiktok.button, shadow: "-2px -2px 0 #25f4ee, 2px 2px 0 #fe2c55" },
   { label: "LinkedIn", href: site.social.linkedin, Icon: LinkedInIcon, bg: brand.linkedin.button, shadow: "none" },
 ];
@@ -18,22 +18,22 @@ export function Footer() {
   const year = "2026"; // build-time constant (export statique)
 
   return (
-    <footer className="border-t-4 border-cta bg-sage-soft text-ink">
+    <footer className="fond-vert">
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-3">
         {/* Brand */}
         <div className="md:col-span-2">
           <Photo
-            src="/images/logo.png"
+            src="/images/logo-light.png"
             sizes="190px"
             alt={`${site.name}, travaux de peinture`}
             className="h-20 w-auto"
           />
-          <p className="mt-3 max-w-sm text-sm text-ink-soft">
+          <p className="mt-5 max-w-sm text-base text-ink-soft">
             Peinture intérieure et ratissage, pose de bandes à placo, pose de sol et projet déco
             complet. Un travail propre, des délais tenus et un devis gratuit sans engagement.
           </p>
 
-          <div className="mt-5 flex flex-col gap-2 text-sm">
+          <div className="mt-5 flex flex-col gap-2.5 text-base">
             <TrackedPhoneLink source="footer" className="flex items-center gap-2 text-ink hover:text-accent">
               <PhoneIcon className="text-base text-cta" /> {site.phoneDisplay}
             </TrackedPhoneLink>
@@ -43,6 +43,9 @@ export function Footer() {
             <span className="flex items-center gap-2 text-ink-soft">
               <MapPinIcon className="text-base text-cta" />
               {site.address.city} ({site.address.postalCode.slice(0, 2)})
+            </span>
+            <span className="flex items-center gap-2 text-ink-soft">
+              <ClockIcon className="text-base text-cta" /> {site.hours.display}
             </span>
           </div>
 
@@ -69,17 +72,17 @@ export function Footer() {
 
         {/* Areas */}
         <div>
-          <h3 className="font-serif text-sm font-bold uppercase tracking-wide text-accent">
+          <h3 className="text-lg font-bold text-ink">
             Secteur
           </h3>
-          <p className="mt-4 text-sm text-ink-soft">
+          <p className="mt-3 text-base leading-relaxed text-ink-soft">
             {site.areas.slice(0, 10).join(", ")} et alentours.
           </p>
 
-          <h3 className="mt-6 font-serif text-sm font-bold uppercase tracking-wide text-accent">
+          <h3 className="mt-8 text-lg font-bold text-ink">
             Prestations
           </h3>
-          <ul className="mt-4 space-y-1.5 text-sm">
+          <ul className="mt-3 space-y-2 text-base">
             {localPages.map((lp) => (
               <li key={lp.slug}>
                 <Link href={`/${lp.slug}/`} className="text-ink-soft hover:text-accent">
@@ -89,10 +92,10 @@ export function Footer() {
             ))}
           </ul>
 
-          <h3 className="mt-6 font-serif text-sm font-bold uppercase tracking-wide text-accent">
+          <h3 className="mt-8 text-lg font-bold text-ink">
             Blog
           </h3>
-          <ul className="mt-4 space-y-1.5 text-sm">
+          <ul className="mt-3 space-y-2 text-base">
             <li>
               <Link href="/blog/" className="text-ink-soft hover:text-accent">
                 Conseils et actualités de chantiers
@@ -102,8 +105,8 @@ export function Footer() {
         </div>
       </div>
 
-      <div className="border-t border-accent/15">
-        <div className="mx-auto flex max-w-6xl flex-col gap-2 px-4 pt-5 pb-28 text-xs text-ink-soft sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:pb-5">
+      <div className="border-t border-line">
+        <div className="mx-auto flex max-w-6xl flex-col gap-2 px-4 pt-5 pb-28 text-sm text-ink-soft sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:pb-5">
           <span>
             © {year} {site.name}. Tous droits réservés.
           </span>

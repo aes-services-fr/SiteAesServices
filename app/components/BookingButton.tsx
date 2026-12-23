@@ -5,7 +5,7 @@ import { site } from "../lib/site";
 import { trackEvent } from "../lib/analytics";
 import { PhoneIcon } from "./icons";
 
-type Variant = "primary" | "secondary" | "ghost";
+type Variant = "primary" | "secondary" | "ghost" | "link";
 type Action = "phone" | "form";
 
 // Warm, conversion-focused CTA used everywhere. `source` is passed to GA so we
@@ -33,10 +33,11 @@ export function BookingButton({
 }) {
   const styles: Record<Variant, string> = {
     primary:
-      "bg-cta text-ink shadow-sm hover:bg-[color-mix(in_srgb,var(--color-cta)_88%,black)]",
+      "bg-cta text-noir hover:bg-[color-mix(in_srgb,var(--color-cta)_88%,black)]",
     secondary:
       "bg-ink text-bg hover:bg-[color-mix(in_srgb,var(--color-ink)_88%,black)]",
     ghost: "bg-transparent text-ink ring-1 ring-line hover:bg-bg-soft",
+    link: "!px-2 text-accent underline-offset-4 hover:underline",
   };
 
   const base =

@@ -204,9 +204,9 @@ export function ContactForm({ travaux: coche }: { travaux?: Travaux } = {}) {
     )}&body=${encodeURIComponent(body)}`;
   };
 
-  const label = "block text-[15px] font-semibold text-ink";
+  const label = "block text-base font-semibold text-ink";
   const field =
-    "mt-1.5 w-full rounded-xl border border-[#aab3a5] bg-white px-4 py-3 text-base font-normal text-ink outline-none placeholder:text-muted focus:border-accent focus:ring-2 focus:ring-accent/20 aria-[invalid=true]:border-red-600";
+    "mt-2 w-full rounded-xl border border-[#aab3a5] bg-white px-4 py-3.5 text-lg font-normal text-ink outline-none placeholder:text-muted focus:border-accent focus:ring-2 focus:ring-accent/20 aria-[invalid=true]:border-red-600";
 
   // Une fois l'erreur affichée, elle disparaît dès que le champ est bien rempli.
   const control = (name: FieldName) => ({
@@ -227,7 +227,7 @@ export function ContactForm({ travaux: coche }: { travaux?: Travaux } = {}) {
   };
   const problem = (name: FieldName | "travaux") =>
     errors[name] && (
-      <span id={`erreur-${name}`} className="mt-1.5 block text-sm font-medium text-red-700">
+      <span id={`erreur-${name}`} className="mt-2 block text-base font-medium leading-snug text-red-700">
         {errors[name]}
       </span>
     );
@@ -240,11 +240,11 @@ export function ContactForm({ travaux: coche }: { travaux?: Travaux } = {}) {
         role="status"
         className="flex h-full scroll-mt-40 flex-col items-center justify-center gap-3 py-8 text-center outline-none"
       >
-        <span className="flex h-12 w-12 items-center justify-center rounded-full bg-accent/15 text-2xl text-accent">
+        <span className="flex h-16 w-16 items-center justify-center rounded-full bg-accent text-3xl text-white">
           ✓
         </span>
-        <p className="font-serif text-lg font-bold text-ink">Demande envoyée !</p>
-        <p className="max-w-xs text-sm text-ink-soft">
+        <p className="mt-2 text-3xl font-bold text-ink">Demande envoyée !</p>
+        <p className="max-w-sm text-lg leading-snug text-ink-soft">
           {useApi
             ? "Merci, j'ai bien reçu votre demande et je vous recontacte sous 24h."
             : "Votre logiciel de messagerie va s'ouvrir. Si rien ne se passe, écrivez-moi à " +
@@ -256,7 +256,7 @@ export function ContactForm({ travaux: coche }: { travaux?: Travaux } = {}) {
   }
 
   return (
-    <form ref={formRef} onSubmit={onSubmit} noValidate className="grid gap-4">
+    <form ref={formRef} onSubmit={onSubmit} noValidate className="grid gap-6">
       {/* Honeypot anti-spam */}
       <input
         type="checkbox"
@@ -267,34 +267,34 @@ export function ContactForm({ travaux: coche }: { travaux?: Travaux } = {}) {
         aria-hidden
       />
       {offre && (
-        <div className="flex items-center justify-between gap-3 rounded-xl bg-accent px-4 py-2.5 text-sm font-semibold text-white ring-2 ring-cta">
-          <span>🎄 Offre de fin d&apos;année : -10 % sur votre devis</span>
+        <div className="flex items-center justify-between gap-3 rounded-2xl bg-accent px-5 py-3 text-base font-semibold text-white">
+          <span>Offre de fin d&apos;année : -10 % sur votre devis</span>
           <button
             type="button"
             onClick={() => setOffre(false)}
-            className="shrink-0 text-xs font-medium text-white/80 underline hover:text-white"
+            className="min-h-11 shrink-0 text-base font-medium underline underline-offset-4"
           >
             Retirer
           </button>
         </div>
       )}
-      <div className="flex items-center gap-3 rounded-2xl bg-bg-soft p-3">
+      <div className="flex items-center gap-4">
         <Photo
           src="/images/portrait.jpg"
-          sizes="56px"
+          sizes="64px"
           ratio={1}
           alt=""
           loading="lazy"
-          className="h-14 w-14 shrink-0 rounded-full object-cover object-[50%_25%] ring-2 ring-cta"
+          className="h-16 w-16 shrink-0 rounded-full object-cover object-[50%_25%]"
         />
-        <p className="text-[15px] leading-snug text-ink">
+        <p className="text-base leading-snug text-ink">
           <b>Un seul interlocuteur&nbsp;: moi, Sébastien.</b> De votre demande à la dernière finition,
           c&apos;est moi qui m&apos;occupe de votre chantier.
         </p>
       </div>
       <fieldset ref={travauxRef} aria-describedby={errors.travaux ? "erreur-travaux" : undefined}>
         <legend className={label}>Vos travaux *</legend>
-        <div className="mt-2 flex flex-wrap gap-2">
+        <div className="mt-3 flex flex-wrap gap-2">
           {TRAVAUX.map((t) => {
             const on = travaux.includes(t);
             return (
@@ -303,8 +303,8 @@ export function ContactForm({ travaux: coche }: { travaux?: Travaux } = {}) {
                 type="button"
                 aria-pressed={on}
                 onClick={() => basculer(t)}
-                className={`min-h-11 rounded-full px-4 text-[15px] font-semibold ring-1 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent ${
-                  on ? "bg-accent text-white ring-accent" : "bg-white text-ink ring-[#aab3a5] hover:bg-sage-soft"
+                className={`min-h-12 rounded-full px-5 text-base font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent ${
+                  on ? "bg-accent text-white" : "bg-bg text-ink hover:bg-accent-soft"
                 }`}
               >
                 {t}
@@ -347,17 +347,17 @@ export function ContactForm({ travaux: coche }: { travaux?: Travaux } = {}) {
       <button
         type="submit"
         disabled={status === "loading"}
-        className="inline-flex items-center justify-center rounded-full bg-cta px-6 py-3.5 text-base font-bold text-ink transition-colors hover:bg-[color-mix(in_srgb,var(--color-cta)_88%,black)] disabled:opacity-60"
+        className="inline-flex items-center justify-center rounded-full bg-cta px-6 py-4 text-lg font-semibold text-noir transition-colors hover:bg-[color-mix(in_srgb,var(--color-cta)_88%,black)] disabled:opacity-60"
       >
         {status === "loading" ? "Envoi…" : "Envoyer ma demande de devis"}
       </button>
       {status === "error" && (
-        <p role="alert" className="rounded-xl bg-red-50 p-3 text-sm font-medium text-red-700">
+        <p role="alert" className="rounded-2xl bg-red-50 p-4 text-base font-medium text-red-700">
           Votre demande n&apos;est pas partie. Vérifiez votre connexion et réessayez, ou appelez-moi
           au {site.phoneDisplay}.
         </p>
       )}
-      <p className="text-sm text-ink-soft">
+      <p className="text-base leading-snug text-ink-soft">
         Gratuit et sans engagement. Je vous recontacte sous 24&nbsp;h. Les champs marqués d&apos;un * sont
         obligatoires.
       </p>

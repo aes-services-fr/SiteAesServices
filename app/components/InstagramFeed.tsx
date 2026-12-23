@@ -4,20 +4,17 @@ import { useEffect } from "react";
 import { site, gallery } from "../lib/site";
 import { Photo } from "./Photo";
 import { trackEvent } from "../lib/analytics";
-import { brand } from "../lib/brand";
 import { InstagramIcon } from "./icons";
-import { BrandAvatar } from "./SocialCards";
 
-// Section Instagram de l'accueil : vitrine du compte, aux couleurs d'Instagram
-// mais dans le thème du site. Si un flux Behold est renseigné (site.instagramFeed),
+// Section Instagram de l'accueil. Si un flux Behold est renseigné (site.instagramFeed),
 // les vraies publications s'affichent ; sinon, une sélection de photos de chantier.
+// La première est la grande photo du milieu.
 const TILES = [
   "r42",
   "chambre-bleue-lit-arche",
-  "escalier-terracotta-montee",
-  "r37",
-  "vierzon-couloir-mur-plafond",
   "volets-trouy-18",
+  "escalier-terracotta-montee",
+  "vierzon-couloir-mur-plafond",
 ];
 
 const HANDLE = "@aesservices____";
@@ -48,100 +45,63 @@ export function InstagramFeed() {
   const click = (where: string) => trackEvent("instagram_click", { source: `feed_${where}` });
 
   return (
-    <section id="instagram" className="relative overflow-hidden bg-sage-soft py-20 sm:py-24">
-      <div
-        aria-hidden
-        className="pointer-events-none absolute -left-24 top-10 h-72 w-72 rounded-full opacity-25 blur-3xl"
-        style={{ background: brand.instagram.ring }}
-      />
-      <div
-        aria-hidden
-        className="pointer-events-none absolute -right-24 bottom-10 h-72 w-72 rounded-full bg-cta/25 blur-3xl"
-      />
-      <div className="relative mx-auto max-w-6xl px-4 sm:px-6">
-        <div className="mb-10 text-center">
-          <h2 className="font-serif text-3xl font-bold text-ink sm:text-5xl">
-            Mes chantiers sur <span className="text-accent">Instagram</span>
-          </h2>
-          <span aria-hidden className="mx-auto mt-4 block h-1 w-16 rounded-full bg-cta" />
-          <p className="mx-auto mt-4 max-w-xl text-ink-soft">
-            Avant/après, chantiers en cours et finitions : retrouvez mon travail au quotidien.
-          </p>
-        </div>
+    <section id="instagram" className="fond-vert px-5 py-20 sm:px-6 sm:py-32">
+      <div className="mx-auto max-w-6xl text-center">
+        <Photo
+          src="/images/instagram-profile.jpg"
+          sizes="96px"
+          ratio={1}
+          alt=""
+          loading="lazy"
+          className="mx-auto h-24 w-24 rounded-full object-cover ring-4 ring-cta ring-offset-4 ring-offset-foret"
+        />
+        <h2 className="titre mt-8 text-ink">
+          Mes chantiers sur <span className="text-accent">Instagram</span>
+        </h2>
+        <p className="sous-titre mx-auto mt-6 max-w-3xl text-ink-soft">
+          Avant/après, chantiers en cours et finitions&nbsp;: retrouvez mon travail au quotidien.
+        </p>
 
-        <div className="mx-auto max-w-4xl rounded-[2.1rem] bg-gradient-to-br from-cta via-[#ffe08f] to-cta p-[3px] shadow-[0_20px_60px_-15px_rgba(245,167,33,0.6)]">
-        <div className="rounded-[2rem] bg-white p-5 sm:p-8">
-          <div className="flex flex-col items-center gap-5 text-center sm:flex-row sm:text-left">
-            <BrandAvatar network="instagram" size="h-24 w-24 sm:h-28 sm:w-28" alt="AES SERVICES sur Instagram" />
-            <div className="min-w-0 flex-1">
-              <p className="inline-flex items-center gap-2 font-serif text-xl font-bold text-ink sm:text-2xl">
-                <InstagramIcon style={{ color: brand.instagram.icon }} className="text-2xl" />
-                AES SERVICES
-              </p>
-              <p className="mt-0.5 text-sm font-semibold text-accent">{HANDLE}</p>
-              <p className="mt-2 text-sm text-ink-soft">
-                Travaux de peinture à Bourges et 30 km autour : mes réalisations, jour après jour.
-              </p>
-            </div>
-            <a
-              href={url}
-              target="_blank"
-              rel="noopener noreferrer"
-              onClick={() => click("header")}
-              className="inline-flex shrink-0 items-center gap-2 rounded-full px-6 py-3 text-sm font-bold text-white transition-transform hover:scale-105"
-              style={{ background: brand.instagram.button, boxShadow: brand.instagram.buttonShadow }}
-            >
-              <InstagramIcon className="text-lg" /> Suivre sur Instagram
-            </a>
-          </div>
+        {site.instagramFeed.beholdId ? (
+          <Live id={site.instagramFeed.beholdId} />
+        ) : (
+          <ul className="mt-10 grid grid-flow-row-dense grid-cols-2 gap-3 sm:mt-14 sm:grid-cols-4 sm:gap-4">
+            {tiles.map((g, i) => (
+              <li key={g.src} className={i === 0 ? "col-span-2 sm:col-start-2 sm:row-span-2 sm:row-start-1" : i < 3 ? "sm:col-start-1" : "sm:col-start-4"}>
+                <a
+                  href={url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => click("photo")}
+                  aria-label={`Voir sur Instagram : ${g.alt}`}
+                  className="group relative block aspect-square overflow-hidden rounded-2xl bg-bg-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent sm:rounded-3xl"
+                >
+                  <Photo
+                    src={g.src}
+                    sizes={i === 0 ? "(min-width: 1152px) 568px, (min-width: 640px) 47vw, 92vw" : "(min-width: 1152px) 276px, (min-width: 640px) 23vw, 45vw"}
+                    ratio={1}
+                    alt={g.alt}
+                    loading="lazy"
+                    className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
+                  />
+                  <span className="absolute bottom-2.5 left-2.5 rounded-full bg-white px-3 py-1 text-sm font-semibold text-foret sm:bottom-3 sm:left-3">
+                    {g.category}
+                  </span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        )}
 
-          {site.instagramFeed.beholdId ? (
-            <Live id={site.instagramFeed.beholdId} />
-          ) : (
-            <ul className="mt-7 grid grid-cols-3 gap-1.5 sm:gap-3">
-              {tiles.map((g) => (
-                <li key={g.src}>
-                  <a
-                    href={url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    onClick={() => click("photo")}
-                    aria-label={`Voir sur Instagram : ${g.alt}`}
-                    className="group relative block aspect-square overflow-hidden rounded-xl bg-ink"
-                  >
-                    <Photo
-                      src={g.src}
-                      sizes="(min-width: 896px) 270px, 30vw"
-                      ratio={1}
-                      alt={g.alt}
-                      loading="lazy"
-                      className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
-                    />
-                    <span
-                      aria-hidden
-                      className="absolute inset-0 flex items-center justify-center bg-ink/45 opacity-0 transition-opacity duration-300 group-hover:opacity-100"
-                    >
-                      <InstagramIcon className="text-4xl text-white" />
-                    </span>
-                  </a>
-                </li>
-              ))}
-            </ul>
-          )}
-
-          <div className="mt-7 text-center">
-            <a
-              href={url}
-              target="_blank"
-              rel="noopener noreferrer"
-              onClick={() => click("footer")}
-              className="inline-flex items-center gap-2 rounded-full bg-accent px-7 py-3.5 text-sm font-bold text-white shadow-md shadow-accent/30 transition-transform hover:scale-105"
-            >
-              Voir toutes mes publications →
-            </a>
-          </div>
-        </div>
-        </div>
+        <a
+          href={url}
+          target="_blank"
+          rel="noopener noreferrer"
+          onClick={() => click("footer")}
+          className="mt-10 inline-flex min-h-14 items-center gap-2.5 rounded-full bg-white px-7 text-lg font-bold text-foret transition-colors hover:bg-accent-soft focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+        >
+          <InstagramIcon className="text-2xl" /> Suivre {HANDLE}&nbsp;›
+        </a>
       </div>
     </section>
   );
