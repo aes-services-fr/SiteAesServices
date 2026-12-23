@@ -42,7 +42,7 @@ export function BlogList({
       <main>
         <PageHero title={h1} accent={accentWord} intro={intro} />
 
-        <section className="bg-white px-5 pb-20 pt-10 sm:px-6 sm:pb-32 sm:pt-16">
+        <section className="bg-bg px-5 pb-20 pt-4 sm:px-6 sm:pb-32 sm:pt-6">
           <div className="mx-auto max-w-6xl">
             <BlogFilter categories={items} total={all.length} active={active} />
 
@@ -52,9 +52,9 @@ export function BlogList({
                   <FeaturedPost post={posts[0]} />
                 </div>
                 {posts.length > 1 && (
-                  <div className="mt-14 flex flex-wrap justify-center gap-x-6 gap-y-14 sm:mt-24 lg:gap-x-8">
+                  <div className="mt-10 flex flex-wrap justify-center gap-6 sm:mt-16 lg:gap-8">
                     {posts.slice(1).map((p) => (
-                      <div key={p.slug} className="w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1.34rem)]">
+                      <div key={p.slug} className="w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc((100%-4rem)/3)]">
                         <PostCard post={p} />
                       </div>
                     ))}
