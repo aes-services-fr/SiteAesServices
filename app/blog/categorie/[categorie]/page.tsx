@@ -51,7 +51,7 @@ export default async function BlogCategoryPage({
       posts={postsByCategory(cat.id)}
       active={cat.id}
       h1={`${cat.label} :`}
-      accent="nos articles"
+      accent="mes articles"
       intro={`Conseils, prix et exemples de chantiers autour de la prestation « ${cat.label} », à ${site.city} et dans le Cher.`}
     />
   );
