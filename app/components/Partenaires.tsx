@@ -35,7 +35,7 @@ export function Partenaires() {
     <section className="border-y border-accent/10 bg-white py-16 sm:py-20">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <h2 className="text-center font-serif text-3xl font-bold text-ink sm:text-4xl">
-          Nos fournisseurs <span className="text-accent">partenaires</span>
+          Mes fournisseurs <span className="text-accent">partenaires</span>
         </h2>
         <span aria-hidden className="mx-auto mt-4 block h-1 w-16 rounded-full bg-cta" />
         <p className="mx-auto mt-4 max-w-xl text-center text-ink-soft">

@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { animate, useInView, useReducedMotion } from "framer-motion";
-import { asset } from "../lib/asset";
+import { Photo } from "./Photo";
 
 // Interactive before/after "curtain" slider: drag the handle to reveal the
 // after image over the before one. Works best when both photos share the same
@@ -72,9 +72,10 @@ export function BeforeAfterSlider({
       }}
     >
       {/* After (full) */}
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img
-        src={asset(after)}
+      <Photo
+        src={after}
+        sizes="(min-width: 1152px) 700px, (min-width: 1024px) 62vw, (min-width: 640px) 80vw, 92vw"
+        ratio={4 / 3}
         alt={afterAlt}
         draggable={false}
         loading="lazy"
@@ -82,9 +83,10 @@ export function BeforeAfterSlider({
         className="pointer-events-none absolute inset-0 h-full w-full object-cover"
       />
       {/* Before (clipped to the left of the handle) */}
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img
-        src={asset(before)}
+      <Photo
+        src={before}
+        sizes="(min-width: 1152px) 700px, (min-width: 1024px) 62vw, (min-width: 640px) 80vw, 92vw"
+        ratio={4 / 3}
         alt={beforeAlt}
         draggable={false}
         loading="lazy"

@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { site } from "../lib/site";
 import { localPages } from "../lib/pages-locales";
-import { asset } from "../lib/asset";
+import { Photo } from "./Photo";
 import { PhoneIcon, MailIcon, MapPinIcon, InstagramIcon, FacebookIcon, TikTokIcon, LinkedInIcon } from "./icons";
 import { brand } from "../lib/brand";
 import { ManageCookiesButton } from "./Analytics";
@@ -22,9 +22,9 @@ export function Footer() {
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-3">
         {/* Brand */}
         <div className="md:col-span-2">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src={asset("/images/logo.png")}
+          <Photo
+            src="/images/logo.png"
+            sizes="190px"
             alt={`${site.name}, travaux de peinture`}
             className="h-20 w-auto"
           />

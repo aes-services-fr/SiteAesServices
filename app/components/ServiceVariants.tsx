@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef, useState } from "react";
-import { asset } from "../lib/asset";
+import { Photo } from "./Photo";
 import { BookingButton } from "./BookingButton";
 
 type V = { icon: string; title: string; text: string; photos: { src: string; alt: string }[] };
@@ -63,8 +63,7 @@ export function ServiceVariants({ variants, source }: { variants: V[]; source: s
           <ul className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-4">
             {cur.photos.map((p) => (
               <li key={p.src} className="overflow-hidden rounded-2xl ring-1 ring-accent/10">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={asset(p.src)} alt={p.alt} loading="lazy" className="aspect-[3/4] w-full object-cover" />
+                <Photo src={p.src} sizes="(min-width: 1152px) 260px, (min-width: 640px) 23vw, 43vw" ratio={3 / 4} alt={p.alt} loading="lazy" className="aspect-[3/4] w-full object-cover" />
               </li>
             ))}
           </ul>

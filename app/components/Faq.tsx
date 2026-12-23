@@ -94,7 +94,7 @@ export function Faq({
           })}
           {shown === 0 && (
             <p className="rounded-3xl bg-white p-8 text-center text-ink-soft shadow-lg">
-              Aucune question ne correspond. Appelez-nous, on vous répond directement.
+              Aucune question ne correspond. Appelez-moi, je vous réponds directement.
             </p>
           )}
         </div>
@@ -106,7 +106,7 @@ export function Faq({
             Une autre <span className="text-cta">question ?</span>
           </p>
           <p className="mx-auto mt-2 max-w-md text-white/85">
-            Appelez-nous ou demandez votre devis gratuit : on vous répond rapidement.
+            Appelez-moi ou demandez votre devis gratuit : je vous réponds rapidement.
           </p>
           <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
             <a

@@ -35,7 +35,7 @@ export function BeforeAfter() {
         <div className="flex gap-10 sm:gap-12">
           {beforeAfter.map((pair) => (
             <figure
-              key={pair.title}
+              key={pair.after}
               className="min-w-0 flex-[0_0_92%] sm:flex-[0_0_80%] lg:flex-[0_0_62%]"
             >
               <div className="rounded-[1.1rem] bg-cta p-[3px] shadow-xl shadow-black/10">
