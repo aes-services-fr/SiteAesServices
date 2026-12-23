@@ -75,6 +75,17 @@ h1, h2, h3, h4 {
   transform-origin: 70% 30%;
 }
 
+/* Entrée de la bannière : simple glissement. Pas d'opacité ici, le titre doit être
+   lisible dès le premier affichage, même sur une connexion lente. */
+@keyframes rise {
+  from {
+    transform: translateY(14px);
+  }
+}
+.animate-rise {
+  animation: rise 0.55s ease-out;
+}
+
 /* Chat "is typing" indicator: three gently bouncing dots. */
 .typing-dot {
   width: 6px;
