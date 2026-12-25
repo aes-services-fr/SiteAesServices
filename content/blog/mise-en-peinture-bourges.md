@@ -1,6 +1,6 @@
 ---
 title: "Mise en peinture à Bourges : étapes, prix au m² et conseils"
-description: "Murs et plafonds à Bourges : préparation, sous-couche, deux couches de finition, prix à partir de 25 €/m² et conseils pratiques."
+description: "Murs et plafonds à Bourges : préparation, sous-couche, deux couches de finition, prix à partir de 27,50 € TTC/m² et conseils pratiques."
 date: 2026-11-16
 category: mise-en-peinture
 city: Bourges
@@ -40,7 +40,7 @@ C'est ce déroulé, impression, révision d'enduit et deux couches de finition, 
 
 ## Combien coûte une mise en peinture à Bourges ?
 
-Chez AES SERVICES, la mise en peinture démarre **à partir de 25 €/m²**. Le prix exact dépend de plusieurs éléments :
+Chez AES SERVICES, la mise en peinture démarre **à partir de 27,50 € TTC/m²**. Le prix exact dépend de plusieurs éléments :
 
 - la surface à peindre (murs et plafonds) ;
 - l'état des supports : des murs lisses demandent moins de préparation que des murs fissurés ou recouverts de papier peint ;
@@ -48,7 +48,7 @@ Chez AES SERVICES, la mise en peinture démarre **à partir de 25 €/m²**. Le 
 - la couleur : une teinte foncée ou très différente de l'existante demande plus de passes ;
 - les travaux annexes, comme un ratissage préalable, facturé à part.
 
-Pour vous donner une idée : une chambre de 12 m² représente environ 30 m² de murs et 12 m² de plafond, soit 42 m². Au tarif de départ, cela correspond approximativement à 1 050 €. Ce chiffre reste indicatif et sous réserve d'une visite : le prix final dépend de l'état du support, des préparations nécessaires et de vos choix. Il figure ensuite ligne par ligne sur votre devis, gratuit et sans engagement.
+Pour vous donner une idée : une chambre de 12 m² représente environ 30 m² de murs et 12 m² de plafond, soit 42 m². Au tarif de départ, cela correspond approximativement à 1 155 € TTC. Ce chiffre reste indicatif et sous réserve d'une visite : le prix final dépend de l'état du support, des préparations nécessaires et de vos choix. Il figure ensuite ligne par ligne sur votre devis, gratuit et sans engagement.
 
 ## Les murs des logements anciens : un point d'attention
 
@@ -77,7 +77,7 @@ Pas forcément. Je protège les sols et le mobilier. Plus la pièce est dégagé
 
 ### Combien coûte la peinture d'une pièce à Bourges ?
 
-La mise en peinture démarre à partir de 25 €/m². Le prix dépend de la surface, de l'état des murs et des préparations nécessaires. Je me déplace gratuitement pour établir un devis précis.
+La mise en peinture démarre à partir de 27,50 € TTC/m². Le prix dépend de la surface, de l'état des murs et des préparations nécessaires. Je me déplace gratuitement pour établir un devis précis.
 
 ### Combien de temps dure un chantier ?
 

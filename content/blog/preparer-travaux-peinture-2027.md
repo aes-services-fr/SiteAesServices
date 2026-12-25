@@ -35,12 +35,12 @@ Par exemple, une chambre de 12 m² représente environ 30 m² de murs et 12 m² 
 
 Côté budget, il faut bien séparer la peinture et la préparation :
 
-- **La mise en peinture seule : à partir de 25 €/m²**, sur des murs déjà prêts à peindre.
-- **Le ratissage, si vos murs en ont besoin : à partir de 25 €/m² en plus.** Avec la peinture, on part donc de 50 €/m².
+- **La mise en peinture seule : à partir de 27,50 € TTC/m²**, sur des murs déjà prêts à peindre.
+- **Le ratissage, si vos murs en ont besoin : à partir de 27,50 € TTC/m² en plus.** Avec la peinture, on part donc de 55 € TTC/m².
 
-> **L'ordre d'idée à retenir :** pour retrouver un mur bien lisse, 25 €/m² ne suffisent pas. Dès qu'il y a de la préparation, comptez en général au moins 40 €/m², peinture comprise. Pour notre chambre de 42 m², cela va d'environ 1 050 € en peinture seule à 2 100 € avec un ratissage complet.
+> **L'ordre d'idée à retenir :** pour retrouver un mur bien lisse, 27,50 € TTC/m² ne suffisent pas. Dès qu'il y a de la préparation, comptez en général au moins 44 € TTC/m², peinture comprise. Pour notre chambre de 42 m², cela va d'environ 1 155 € TTC en peinture seule à 2 310 € TTC avec un ratissage complet.
 
-Ces prix sont indicatifs, hors taxes et hors fournitures : le montant exact dépend de l'état de vos murs et figure sur le devis, après une visite.
+Ces prix sont indicatifs, avec la TVA à 10 % (logement de plus de deux ans), hors fournitures : le montant exact dépend de l'état de vos murs et figure sur le devis, après une visite.
 
 Pour une première idée, vous pouvez utiliser mon [estimateur de devis](/estimation-devis/).
 

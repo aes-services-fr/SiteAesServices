@@ -1,6 +1,6 @@
 ---
 title: "Peinture de locaux d'entreprise à Bourges : bureaux et espaces de travail repeints en blanc"
-description: "Bureaux, ateliers, locaux professionnels : préparation, protection des sols, deux couches de finition. Peinture de locaux d'entreprise à Bourges, à partir de 25 €/m², devis gratuit."
+description: "Bureaux, ateliers, locaux professionnels : préparation, protection des sols, deux couches de finition. Peinture de locaux d'entreprise à Bourges, à partir de 25 € HT/m², devis gratuit."
 date: 2026-12-14
 category: mise-en-peinture
 city: Bourges
@@ -46,7 +46,7 @@ Je vous conseille lors de la visite selon l'usage de chaque pièce. Pour mieux c
 
 ## Combien coûte la peinture d'un local professionnel ?
 
-Chez AES SERVICES, la mise en peinture démarre **à partir de 25 €/m²**. Le prix exact dépend de plusieurs éléments :
+Chez AES SERVICES, la mise en peinture démarre **à partir de 25 € HT/m²**. Le prix exact dépend de plusieurs éléments :
 
 - la surface à peindre, murs et plafonds éventuels ;
 - la hauteur sous plafond et les accès : un grand volume demande plus de temps et de matériel ;
