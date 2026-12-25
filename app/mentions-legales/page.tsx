@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { site } from "../lib/site";
 import { Header } from "../components/Header";
 import { PageHero } from "../components/PageHero";
 import { Footer } from "../components/Footer";
-import { GA_ID } from "../lib/analytics";
 
 export const metadata: Metadata = {
   title: "Mentions légales",
@@ -29,12 +29,12 @@ export default function MentionsLegales() {
       <div className="mx-auto max-w-3xl px-5 pb-20 sm:px-6 sm:pb-32">
       <section className="mt-14 space-y-3 text-lg leading-relaxed">
         <h2 className="pb-1 text-3xl font-bold text-ink">Éditeur du site</h2>
-        <Field label="Dénomination" value={`${site.legalName}, ${site.name}`} />
+        <Field label="Dénomination" value={`${site.legalName} EI, nom commercial ${site.name}`} />
         <Field label="Forme juridique" value={site.legal.forme} />
         <Field label="Activité" value={site.trade} />
         <Field
           label="Siège"
-          value={`${site.address.postalCode} ${site.address.city}`}
+          value={`${site.address.street}, ${site.address.postalCode} ${site.address.city}`}
         />
         <Field label="SIREN" value={site.legal.siren} />
         <Field label="SIRET (siège)" value={site.legal.siret} />
@@ -49,10 +49,19 @@ export default function MentionsLegales() {
       </section>
 
       <section className="mt-14 space-y-3 text-lg leading-relaxed">
+        <h2 className="pb-1 text-3xl font-bold text-ink">Prix et devis</h2>
+        <p className="text-ink-soft">
+          Les prix affichés sur ce site sont des prix de départ, donnés à titre indicatif. Pour les particuliers, ils
+          comprennent la TVA à 10 %, qui s&apos;applique aux logements de plus de deux ans. Dans les autres cas, le taux
+          est de 20 %. Seul le devis signé m&apos;engage. Le devis et le déplacement sont gratuits.
+        </p>
+      </section>
+
+      <section className="mt-14 space-y-3 text-lg leading-relaxed">
         <h2 className="pb-1 text-3xl font-bold text-ink">Hébergement</h2>
         <p className="text-ink-soft">
           Ce site est hébergé par GitHub Pages, GitHub Inc., 88 Colin P. Kelly
-          Jr. Street, San Francisco, CA 94107, États-Unis.
+          Jr. Street, San Francisco, CA 94107, États-Unis. Téléphone : +1 877 448 4820.
         </p>
       </section>
 
@@ -66,42 +75,15 @@ export default function MentionsLegales() {
       </section>
 
       <section id="donnees-personnelles" className="mt-14 scroll-mt-24 space-y-3 text-lg leading-relaxed">
-        <h2 className="pb-1 text-3xl font-bold text-ink">Données personnelles</h2>
+        <h2 className="pb-1 text-3xl font-bold text-ink">Données personnelles et cookies</h2>
         <p className="text-ink-soft">
-          Quand vous demandez un devis, je reçois votre nom, votre téléphone, votre email et la description de
-          votre projet. Je m&apos;en sers pour vous répondre, fixer une visite et établir votre devis.
-        </p>
-        <p className="text-ink-soft">
-          Si vous cochez la case de la newsletter, et seulement dans ce cas, j&apos;utilise votre email pour vous
-          envoyer mes conseils et mes offres, une fois par mois. Vous pouvez vous désinscrire à tout moment avec le
-          lien présent dans chaque mail, sans conséquence sur votre devis.
-        </p>
-        <p className="text-ink-soft">
-          Responsable : Sébastien Joaquim, AES SERVICES. Vos données passent par les outils que j&apos;utilise : Make
-          et Web3Forms pour le formulaire, Google pour le suivi des demandes, Brevo pour la newsletter. Certains
-          peuvent les traiter hors de l&apos;Union européenne. Je les garde trois ans après notre dernier contact,
-          sauf les devis et factures que la loi m&apos;oblige à garder plus longtemps.
-        </p>
-        <p className="text-ink-soft">
-          Vous pouvez demander à consulter, corriger ou supprimer vos données en écrivant à {site.email}. Vous pouvez
-          aussi adresser une réclamation à la CNIL (cnil.fr).
+          Ce que je fais de vos données, combien de temps je les garde et comment exercer vos droits : tout est dans ma{" "}
+          <Link href="/politique-de-confidentialite/" className="font-semibold text-accent underline-offset-4 hover:underline">
+            politique de confidentialité
+          </Link>
+          .
         </p>
       </section>
-
-      {GA_ID && (
-        <section id="cookies" className="mt-14 scroll-mt-24 space-y-3 text-lg leading-relaxed">
-          <h2 className="pb-1 text-3xl font-bold text-ink">Cookies</h2>
-          <p className="text-ink-soft">
-            Ce site utilise des cookies de mesure d&apos;audience (Google
-            Analytics) afin d&apos;analyser la fréquentation et améliorer le
-            contenu. Ces cookies ne sont déposés qu&apos;après votre
-            consentement explicite via le bandeau prévu à cet effet. Vous pouvez
-            modifier ou retirer votre choix à tout moment en cliquant sur «&nbsp;Gérer
-            les cookies&nbsp;» en bas de page. Aucun cookie publicitaire
-            n&apos;est utilisé.
-          </p>
-        </section>
-      )}
       </div>
     </main>
     <Footer />

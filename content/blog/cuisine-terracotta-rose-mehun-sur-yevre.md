@@ -52,7 +52,7 @@ Une cuisine n'est pas une pièce comme les autres : vapeur, projections de grais
 
 ## Combien coûte la mise en couleur d'une cuisine ?
 
-La mise en peinture démarre **à partir de 25 €/m²**. Le prix dépend de la surface à peindre, de l'état des murs, de la préparation nécessaire et de la teinte choisie : un terracotta soutenu demande plus de passes qu'un blanc. Un projet de décoration avec conseil couleur est établi **sur devis**.
+La mise en peinture démarre **à partir de 27,50 € TTC/m²**. Le prix dépend de la surface à peindre, de l'état des murs, de la préparation nécessaire et de la teinte choisie : un terracotta soutenu demande plus de passes qu'un blanc. Un projet de décoration avec conseil couleur est établi **sur devis**.
 
 Le devis est gratuit, sans engagement et détaillé. Pour une première idée d'une peinture classique, vous pouvez utiliser mon [estimateur de devis](/estimation-devis/).
 

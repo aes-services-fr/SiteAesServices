@@ -1,6 +1,6 @@
 ---
-title: "Bandes à placo à Bourges : étapes, intérêt et prix à partir de 10 €/m²"
-description: "Pose de bandes sur plaques de plâtre à Bourges : à quoi servent-elles, étapes de la finition, lien avec le ratissage et la peinture, tarif à partir de 10 €/m²."
+title: "Bandes à placo à Bourges : étapes, intérêt et prix à partir de 11 € TTC/m²"
+description: "Pose de bandes sur plaques de plâtre à Bourges : à quoi servent-elles, étapes de la finition, lien avec le ratissage et la peinture, tarif à partir de 11 € TTC/m²."
 date: 2026-11-23
 category: bandes-a-placo
 city: Bourges
@@ -51,14 +51,14 @@ Ces travaux s'enchaînent : bandes, ponçage, sous-couche, puis [mise en peintur
 
 ## Combien coûte la pose de bandes à placo à Bourges ?
 
-Chez AES SERVICES, les bandes à placo démarrent **à partir de 10 €/m²**. Le tarif exact dépend :
+Chez AES SERVICES, les bandes à placo démarrent **à partir de 11 € TTC/m²**. Le tarif exact dépend :
 
 - de la surface à traiter, murs et plafonds compris ;
 - de la complexité : combles avec pans inclinés, angles nombreux, fenêtres de toit ;
 - du niveau de finition attendu ;
 - de l'état des plaques posées par un autre intervenant.
 
-Pour vous donner une idée : une chambre de 12 m² représente environ 42 m² de murs et de plafond, soit approximativement 420 € au tarif de départ. Ce chiffre reste indicatif et sous réserve d'un rendez-vous sur place : le prix final dépend du support et de la complexité du chantier. Il figure ensuite ligne par ligne sur votre devis, gratuit et sans engagement.
+Pour vous donner une idée : une chambre de 12 m² représente environ 42 m² de murs et de plafond, soit approximativement 462 € TTC au tarif de départ. Ce chiffre reste indicatif et sous réserve d'un rendez-vous sur place : le prix final dépend du support et de la complexité du chantier. Il figure ensuite ligne par ligne sur votre devis, gratuit et sans engagement.
 
 ## Questions fréquentes
 

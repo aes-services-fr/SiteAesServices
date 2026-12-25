@@ -1,6 +1,6 @@
 ---
 title: "Pose de parquet à La Chapelle-Saint-Ursin : étapes, prix et conseils"
-description: "Parquet stratifié ou lames clipsables à La Chapelle-Saint-Ursin : préparation du sol, pose, finitions et tarif à partir de 50 €/m², par AES SERVICES."
+description: "Parquet stratifié ou lames clipsables à La Chapelle-Saint-Ursin : préparation du sol, pose, finitions et tarif à partir de 55 € TTC/m², par AES SERVICES."
 date: 2026-11-25
 category: pose-de-sol
 city: La Chapelle-Saint-Ursin
@@ -46,7 +46,7 @@ Je ne pose ni moquette ni lino, mais je peux vous conseiller un revêtement clip
 
 ## Combien coûte une pose de parquet à La Chapelle-Saint-Ursin ?
 
-Chez AES SERVICES, la pose de sol démarre **à partir de 50 €/m²**. Ce tarif correspond à la pose, c'est-à-dire à la main d'œuvre. Le prix final dépend :
+Chez AES SERVICES, la pose de sol démarre **à partir de 55 € TTC/m²**. Ce tarif correspond à la pose, c'est-à-dire à la main d'œuvre. Le prix final dépend :
 
 - de la surface à couvrir ;
 - de l'état du sol existant et de la préparation nécessaire ;
@@ -55,7 +55,7 @@ Chez AES SERVICES, la pose de sol démarre **à partir de 50 €/m²**. Ce tarif
 
 La fourniture des lames est chiffrée à part, sur une ligne distincte de votre devis. Je peux m'en charger, avec un nuancier de plusieurs coloris à vous présenter, ou vous pouvez choisir vos lames chez le fournisseur de votre choix : je pose alors celles que vous avez sélectionnées.
 
-Pour vous donner une idée : une chambre de 12 m² représente environ 600 € de pose au tarif de départ, hors fourniture des lames. Ce chiffre reste indicatif et sous réserve d'un rendez-vous sur place : le prix final dépend du support. Il figure ensuite ligne par ligne sur votre devis, gratuit et sans engagement.
+Pour vous donner une idée : une chambre de 12 m² représente environ 660 € TTC de pose au tarif de départ, hors fourniture des lames. Ce chiffre reste indicatif et sous réserve d'un rendez-vous sur place : le prix final dépend du support. Il figure ensuite ligne par ligne sur votre devis, gratuit et sans engagement.
 
 ## Pose de sol et peinture dans le même chantier
 

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { site, services } from "../../lib/site";
+import { site, services, PRIX_NOTE, PRIX_NOTE_PEINTURE } from "../../lib/site";
 import { pageSlugByService } from "../../lib/pages-locales";
 import { typo } from "../../lib/typo";
 import { Photo } from "../../components/Photo";
@@ -160,6 +160,12 @@ export default async function BlogPostPage({
                   <p className="text-lg font-semibold text-accent">{service.title}</p>
                   <p className="mt-1 text-3xl font-bold leading-tight text-ink">{service.price}</p>
                 </>
+              )}
+              {service && service.price !== "Sur devis" && (
+                <p className="mt-3 text-base leading-snug text-ink-soft">
+                  {service.id === "mise-en-peinture" && `${PRIX_NOTE_PEINTURE} `}
+                  {PRIX_NOTE}
+                </p>
               )}
               <p className="mt-3 text-lg leading-snug text-ink-soft">
                 Le prix exact dépend de la surface et de l&apos;état des supports. Il figure ligne

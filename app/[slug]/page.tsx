@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import type { ReactElement } from "react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { site, beforeAfter, services, chantierVideos } from "../lib/site";
+import { site, beforeAfter, services, chantierVideos, PRIX_NOTE, PRIX_NOTE_PEINTURE } from "../lib/site";
 import { localPages } from "../lib/pages-locales";
 import { Photo } from "../components/Photo";
 import { abs } from "../lib/seo";
@@ -195,6 +195,12 @@ export default async function LocalPageRoute({
       sous="Le prix exact dépend de la surface et de l'état des supports. Il figure ligne par ligne sur votre devis, gratuit et sans engagement."
     >
       <Boutons source={`local_${page.slug}_price`} className="-mt-3 sm:-mt-7" />
+      {page.price !== "Sur devis" && (
+        <p className="mx-auto mt-6 max-w-2xl text-center text-base leading-snug text-ink-soft">
+          {page.serviceId === "mise-en-peinture" && `${PRIX_NOTE_PEINTURE} `}
+          {PRIX_NOTE}
+        </p>
+      )}
     </Bloc>,
     clips.length > 0 && (
       <Bloc key="videos" titre="Le travail" accent="en vidéo" sous="Des extraits de vrais chantiers, au rythme du geste.">

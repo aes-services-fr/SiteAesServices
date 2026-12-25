@@ -106,13 +106,16 @@ export function Footer() {
       </div>
 
       <div className="border-t border-line">
-        <div className="mx-auto flex max-w-6xl flex-col gap-2 px-4 pt-5 pb-28 text-sm text-ink-soft sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:pb-5">
+        <div className="mx-auto flex max-w-6xl flex-col gap-2 px-4 pt-5 pb-28 text-sm text-ink-soft sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:pb-24 xl:pb-5">
           <span>
             © {year} {site.name}. Tous droits réservés.
           </span>
-          <div className="flex items-center gap-4">
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
             <Link href="/mentions-legales/" className="hover:text-accent">
               Mentions légales
+            </Link>
+            <Link href="/politique-de-confidentialite/" className="hover:text-accent">
+              Confidentialité
             </Link>
             <ManageCookiesButton />
           </div>

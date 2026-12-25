@@ -1,6 +1,6 @@
 ---
 title: "Refaire une chambre à La Chapelle-Saint-Ursin : ratissage, peinture et pose de sol"
-description: "Ratissage des murs, mise en peinture et pose de sol dans une chambre à La Chapelle-Saint-Ursin : ordre des travaux, durée, prix à partir de 25 €/m² et 50 €/m², un seul intervenant."
+description: "Ratissage des murs, mise en peinture et pose de sol dans une chambre à La Chapelle-Saint-Ursin : ordre des travaux, durée, prix à partir de 27,50 € TTC/m² et 55 € TTC/m², un seul intervenant."
 date: 2026-11-30
 category: mise-en-peinture
 city: La Chapelle-Saint-Ursin
@@ -38,7 +38,7 @@ Cela dépend de la surface, de l'état de départ et du temps de séchage entre 
 
 ## Combien coûte la rénovation d'une chambre ?
 
-Chez AES SERVICES, les prix démarrent **à partir de 25 €/m²** pour la mise en peinture et pour le ratissage, et **à partir de 50 €/m²** pour la pose de sol (pose seule). Pour une chambre de 12 m², cela représente à titre indicatif environ 1 050 € pour la peinture des murs et du plafond (environ 42 m²) et 600 € pour la pose du sol, ratissage en plus si vos murs en ont besoin. Ces chiffres restent indicatifs et sous réserve d'un rendez-vous sur place : le prix final dépend de l'état des supports et de la complexité du chantier.
+Chez AES SERVICES, les prix démarrent **à partir de 27,50 € TTC/m²** pour la mise en peinture et pour le ratissage, et **à partir de 55 € TTC/m²** pour la pose de sol (pose seule). Pour une chambre de 12 m², cela représente à titre indicatif environ 1 155 € TTC pour la peinture des murs et du plafond (environ 42 m²) et 660 € TTC pour la pose du sol, ratissage en plus si vos murs en ont besoin. Ces chiffres restent indicatifs et sous réserve d'un rendez-vous sur place : le prix final dépend de l'état des supports et de la complexité du chantier.
 
 Le prix dépend aussi :
 

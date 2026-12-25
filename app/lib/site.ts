@@ -193,6 +193,11 @@ export const site = {
   ] as string[],
 } as const;
 
+// Précision affichée sous les prix. La TVA à 10 % vaut pour les logements de plus de deux ans.
+export const PRIX_NOTE =
+  "Prix de la main d'œuvre, TVA 10 % incluse pour un logement de plus de deux ans, hors fournitures.";
+export const PRIX_NOTE_PEINTURE = "Mise en peinture seule : la préparation des murs, comme le ratissage, est en plus.";
+
 // --- Prestations -------------------------------------------------------------
 export const services: Service[] = [
   {
@@ -200,7 +205,7 @@ export const services: Service[] = [
     title: "Mise en peinture",
     description:
       "Impression, révision d'enduit et deux couches de finition, pour des murs et plafonds nets et durables.",
-    price: "À partir de 25 €/m²",
+    price: "À partir de 27,50 € TTC/m²",
     category: "Intérieur",
   },
   {
@@ -208,7 +213,7 @@ export const services: Service[] = [
     title: "Ratissage & ponçage",
     description:
       "Ratissage en une à deux couches puis ponçage, pour des supports parfaitement lisses avant peinture.",
-    price: "À partir de 25 €/m²",
+    price: "À partir de 27,50 € TTC/m²",
     category: "Intérieur",
   },
   {
@@ -216,7 +221,7 @@ export const services: Service[] = [
     title: "Pose de bandes à placo",
     description:
       "Collage et traitement des bandes (joints) sur placo, pour une base saine et impeccable avant peinture.",
-    price: "À partir de 10 €/m²",
+    price: "À partir de 11 € TTC/m²",
     category: "Intérieur",
   },
   {
@@ -232,7 +237,7 @@ export const services: Service[] = [
     title: "Pose de sol",
     description:
       "Parquet stratifié, lames PVC clipsables : un sol neuf posé proprement, en complément de vos travaux de peinture.",
-    price: "À partir de 50 €/m²",
+    price: "À partir de 55 € TTC/m²",
     category: "Intérieur",
   },
   {
