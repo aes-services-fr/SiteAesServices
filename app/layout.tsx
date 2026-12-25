@@ -4,6 +4,7 @@ import { site } from "./lib/site";
 import { asset } from "./lib/asset";
 import { baseUrl } from "./lib/seo";
 import { Analytics } from "./components/Analytics";
+import { OrigineVisite } from "./components/OrigineVisite";
 import { ScrollProgress } from "./components/ScrollProgress";
 
 const title = `${site.name} — ${site.trade}${
@@ -72,6 +73,7 @@ export default function RootLayout({
         <ScrollProgress />
         {children}
         <Analytics />
+        <OrigineVisite />
       </body>
     </html>
   );
