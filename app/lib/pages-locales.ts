@@ -26,7 +26,7 @@ export const localPages: LocalPage[] = [
     serviceId: "ratissage-poncage",
     title: "Ratissage de murs et plafonds à Bourges",
     description:
-      "Ratissage et ponçage de murs et plafonds à Bourges et 30 km autour : supports lisses avant peinture. À partir de 25 €/m². Devis gratuit, réponse sous 24h.",
+      "Ratissage et ponçage de murs et plafonds à Bourges et 30 km autour : supports lisses avant peinture. À partir de 27,50 € TTC/m². Devis gratuit, réponse sous 24h.",
     h1: "Ratissage de murs et plafonds à Bourges",
     intro: [
       "Le ratissage consiste à appliquer un enduit en une à deux couches sur un mur ou un plafond, puis à le poncer, pour obtenir une surface parfaitement lisse. C'est l'étape qui décide du rendu final : une peinture, même de qualité, ne cache ni les fissures, ni les anciens enduits abîmés, ni les traces de papier peint.",
@@ -56,7 +56,7 @@ export const localPages: LocalPage[] = [
         text: "Ponçage soigné, puis nettoyage des poussières avant la sous-couche et la peinture.",
       },
     ],
-    price: "À partir de 25 €/m²",
+    price: "À partir de 27,50 € TTC/m²",
     heroPhoto: {
       src: "/images/chantier-ratissage.jpg",
       alt: "Sébastien Joaquim ratisse un mur à la lisseuse, travaux de peinture à Bourges",
@@ -80,7 +80,7 @@ export const localPages: LocalPage[] = [
       },
       {
         q: "Combien coûte un ratissage ?",
-        a: "À partir de 25 €/m². Le tarif exact dépend de la surface et de l'état des supports : il figure ligne par ligne sur votre devis gratuit.",
+        a: "À partir de 27,50 € TTC/m². Le tarif exact dépend de la surface et de l'état des supports : il figure ligne par ligne sur votre devis gratuit.",
       },
     ],
   },
@@ -89,7 +89,7 @@ export const localPages: LocalPage[] = [
     serviceId: "mise-en-peinture",
     title: "Peinture intérieure à Bourges",
     description:
-      "Travaux de peinture à Bourges : peinture de murs et plafonds, impression et deux couches de finition. À partir de 25 €/m². Devis gratuit, réponse sous 24h.",
+      "Travaux de peinture à Bourges : peinture de murs et plafonds, impression et deux couches de finition. À partir de 27,50 € TTC/m². Devis gratuit, réponse sous 24h.",
     h1: "Peinture intérieure à Bourges et 30 km autour",
     intro: [
       "Une belle peinture intérieure se joue d'abord dans la préparation : impression, révision de l'enduit, deux couches de finition. C'est ce qui rend des murs et des plafonds nets et durables.",
@@ -119,7 +119,7 @@ export const localPages: LocalPage[] = [
         text: "Application soignée dans la teinte et la finition de votre choix, puis nettoyage du chantier.",
       },
     ],
-    price: "À partir de 25 €/m²",
+    price: "À partir de 27,50 € TTC/m²",
     photos: ["escalier-chene-terracotta-vert", "escalier-porte-verte-placard", "r14.jpg", "r27.jpg", "r50.jpg", "r51.jpg", "r54.jpg", "r40.jpg"],
     beforeAfter: ["r37.jpg", "r40.jpg", "r29.jpg", "r41.jpg"],
     reviewAuthors: ["Emma", "Alice", "Caroline"],
@@ -143,7 +143,7 @@ export const localPages: LocalPage[] = [
     serviceId: "bandes-placo",
     title: "Pose de bandes à placo à Bourges",
     description:
-      "Pose et traitement des bandes (joints) sur plaques de plâtre à Bourges et 30 km autour : base saine avant peinture. À partir de 10 €/m². Devis gratuit.",
+      "Pose et traitement des bandes (joints) sur plaques de plâtre à Bourges et 30 km autour : base saine avant peinture. À partir de 11 € TTC/m². Devis gratuit.",
     h1: "Pose de bandes à placo à Bourges",
     intro: [
       "Sur une cloison ou un plafond en plaques de plâtre, les joints entre les plaques doivent être traités avant toute peinture : collage de la bande, enduit, ponçage. Un joint bien fait disparaît complètement sous la peinture.",
@@ -169,7 +169,7 @@ export const localPages: LocalPage[] = [
         text: "Ponçage de l'ensemble pour une surface prête à recevoir la sous-couche.",
       },
     ],
-    price: "À partir de 10 €/m²",
+    price: "À partir de 11 € TTC/m²",
     photos: ["2FFE2C3A", "IMG_2404", "2306BCA4", "IMG_2285", "IMG_2068"],
     beforeAfter: [],
     reviewAuthors: ["Caroline", "Lilou", "Laure"],
@@ -184,7 +184,7 @@ export const localPages: LocalPage[] = [
       },
       {
         q: "Combien coûte la pose de bandes à placo ?",
-        a: "À partir de 10 €/m². Le tarif exact figure sur votre devis, selon la surface et l'état des supports.",
+        a: "À partir de 11 € TTC/m². Le tarif exact figure sur votre devis, selon la surface et l'état des supports.",
       },
     ],
   },
@@ -334,7 +334,7 @@ export const localPages: LocalPage[] = [
         text: "Contrôle final de la pièce, avec une cohérence entre le sol et la peinture des murs.",
       },
     ],
-    price: "À partir de 50 €/m²",
+    price: "À partir de 55 € TTC/m²",
     photos: ["r46.jpg", "r51.jpg", "r54.jpg", "r49.jpg"],
     beforeAfter: ["ba-escalier-apres", "ba-porte-apres"],
     reviewAuthors: [],
