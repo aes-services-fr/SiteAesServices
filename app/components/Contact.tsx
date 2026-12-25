@@ -8,6 +8,13 @@ import { ClockIcon, MailIcon, MapPinIcon, PhoneIcon, WhatsAppIcon } from "./icon
 
 const PREFILLED = `Bonjour ${site.name}, je souhaite un devis gratuit pour des travaux de peinture.`;
 
+// Ce qui se passe après la demande : délais donnés par le propriétaire, les mêmes que dans les annonces Google.
+const SUITE = [
+  "Je vous réponds sous 24\u00a0h.",
+  "Je viens voir vos travaux sous 3 à 5\u00a0jours maximum.",
+  "Vous recevez votre devis au plus tard 24\u00a0h après ma visite.",
+];
+
 const RONDS = { orange: "bg-cta text-noir", whatsapp: "bg-[#25d366] text-white" };
 
 // Un moyen de me joindre : toute la ligne se touche.
@@ -41,8 +48,8 @@ export function Contact({ travaux }: { travaux?: Travaux } = {}) {
             Contactez-<span className="text-accent">moi</span>
           </h2>
           <p className="sous-titre mx-auto mt-5 max-w-3xl text-ink-soft">
-            Parlez-moi de votre projet : je reviens vers vous rapidement avec un devis gratuit, clair
-            et sans engagement.
+            Parlez-moi de votre projet : je vous réponds sous 24&nbsp;h. Le devis est gratuit, clair et
+            sans engagement.
           </p>
         </div>
 
@@ -50,6 +57,22 @@ export function Contact({ travaux }: { travaux?: Travaux } = {}) {
           <div id="formulaire-devis" className="rounded-3xl bg-white p-5 sm:rounded-[2rem] sm:p-10">
             <h3 className="mb-6 text-2xl font-bold text-ink">Demandez votre devis gratuit</h3>
             <ContactForm travaux={travaux} />
+            <div className="mt-8 border-t border-line pt-6">
+              <h4 className="text-xl font-bold text-ink">Et ensuite&nbsp;?</h4>
+              <ol className="mt-4 space-y-3">
+                {SUITE.map((texte, i) => (
+                  <li key={texte} className="flex items-center gap-3 text-lg leading-snug text-ink">
+                    <span
+                      aria-hidden
+                      className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-accent text-base font-bold text-white"
+                    >
+                      {i + 1}
+                    </span>
+                    <span>{texte}</span>
+                  </li>
+                ))}
+              </ol>
+            </div>
           </div>
 
           <div className="fond-vert flex flex-col overflow-hidden rounded-3xl sm:rounded-[2rem]">
