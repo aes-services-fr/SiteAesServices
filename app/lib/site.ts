@@ -73,14 +73,6 @@ export const site = {
     siret: "948 744 875 00030",
     forme: "Entrepreneur individuel (micro-entreprise)",
     tva: "FR12 948 744 875",
-    // Une ligne vide n'est pas affichée sur le site.
-    assurance: {
-      type: "Responsabilité civile professionnelle",
-      assureur: "Macif",
-      adresse: "Bourges",
-      zone: "", // à reprendre de l'attestation
-    },
-    mediateur: { nom: "", adresse: "", site: "" }, // obligatoire : à remplir après l'inscription
   },
   nomDirigeant: "Sébastien Joaquim", // nom affiché sur le site
   city: "Bourges",
