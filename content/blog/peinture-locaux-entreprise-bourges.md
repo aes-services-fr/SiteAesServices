@@ -76,7 +76,7 @@ Oui. J'interviens à Bourges et dans un rayon de 30 km, de Saint-Doulchard à Me
 
 ## Peinture de locaux à Bourges et dans le Cher
 
-Je peins des locaux professionnels à Bourges et dans les communes proches : La Chapelle-Saint-Ursin, Saint-Doulchard, Asnières-lès-Bourges, Morthomiers, Saint-Germain-du-Puy, Trouy, Marmagne, Plaimpied-Givaudins et Saint-Florent-sur-Cher. Dites-moi où se trouvent vos locaux : je confirme le déplacement et le devis sous 24 h.
+Je peins des locaux professionnels à Bourges et dans les communes proches : La Chapelle-Saint-Ursin, Saint-Doulchard, Asnières-lès-Bourges, Morthomiers, Saint-Germain-du-Puy, Trouy, Marmagne, Plaimpied-Givaudins et Saint-Florent-sur-Cher. Dites-moi où se trouvent vos locaux : je vous réponds sous 24 h et je confirme le déplacement.
 
 ## Des locaux à repeindre à Bourges ?
 

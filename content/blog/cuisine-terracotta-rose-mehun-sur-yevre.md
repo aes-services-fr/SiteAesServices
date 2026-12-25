@@ -76,7 +76,7 @@ Oui. J'interviens à Mehun-sur-Yèvre, à Bourges et dans un rayon de 30 km.
 
 ## Mise en couleur à Mehun-sur-Yèvre et autour de Bourges
 
-Je réalise des mises en couleur et des projets de décoration à Mehun-sur-Yèvre et dans les communes proches : Bourges, Saint-Doulchard, Marmagne, Trouy, Saint-Florent-sur-Cher et Vierzon. Dites-moi où se trouve votre logement : je confirme le déplacement et le devis sous 24 h.
+Je réalise des mises en couleur et des projets de décoration à Mehun-sur-Yèvre et dans les communes proches : Bourges, Saint-Doulchard, Marmagne, Trouy, Saint-Florent-sur-Cher et Vierzon. Dites-moi où se trouve votre logement : je vous réponds sous 24 h et je confirme le déplacement.
 
 ## Une cuisine à mettre en couleur ?
 

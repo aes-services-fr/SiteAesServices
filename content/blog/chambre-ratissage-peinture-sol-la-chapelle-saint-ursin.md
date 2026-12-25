@@ -73,7 +73,7 @@ Oui. La Chapelle-Saint-Ursin est dans ma zone d'intervention, comme Bourges et l
 
 ## Rénovation de chambre à La Chapelle-Saint-Ursin, Bourges et dans le Cher
 
-Je rénove chambres, salons et pièces de vie à La Chapelle-Saint-Ursin, à Bourges et dans les communes voisines : Saint-Doulchard, Marmagne, Trouy, Saint-Germain-du-Puy, Plaimpied-Givaudins, Mehun-sur-Yèvre, Saint-Florent-sur-Cher et jusqu'à 30 km autour de Bourges. Dites-moi où se trouve votre logement : je confirme le déplacement et le devis sous 24 h.
+Je rénove chambres, salons et pièces de vie à La Chapelle-Saint-Ursin, à Bourges et dans les communes voisines : Saint-Doulchard, Marmagne, Trouy, Saint-Germain-du-Puy, Plaimpied-Givaudins, Mehun-sur-Yèvre, Saint-Florent-sur-Cher et jusqu'à 30 km autour de Bourges. Dites-moi où se trouve votre logement : je vous réponds sous 24 h et je confirme le déplacement.
 
 ## Une chambre à refaire à La Chapelle-Saint-Ursin ?
 

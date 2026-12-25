@@ -56,7 +56,7 @@ Chez AES SERVICES, la peinture extérieure se fait **sur devis**. Le prix dépen
 - de l'accessibilité : volets au rez-de-chaussée ou à l'étage, besoin d'un échafaudage ou non ;
 - de la finition choisie.
 
-Je viens voir vos volets, sans engagement, et je vous remets un devis gratuit détaillé ligne par ligne, sous 24 h.
+Je viens voir vos volets, sans engagement, et je vous remets un devis gratuit détaillé ligne par ligne, sous 24 h après ma visite.
 
 ## Questions fréquentes
 
@@ -82,7 +82,7 @@ Oui. Trouy est dans ma zone d'intervention, comme Bourges et les communes situé
 
 ## Peinture de volets à Trouy, Bourges et dans le Cher
 
-Je repeins volets, portes d'entrée, rambardes et éléments extérieurs à Trouy, à Bourges et dans les communes voisines : Saint-Doulchard, Marmagne, La Chapelle-Saint-Ursin, Saint-Germain-du-Puy, Plaimpied-Givaudins, Mehun-sur-Yèvre, Saint-Florent-sur-Cher et jusqu'à 30 km autour de Bourges. Dites-moi où se trouve votre maison : je confirme le déplacement et le devis sous 24 h.
+Je repeins volets, portes d'entrée, rambardes et éléments extérieurs à Trouy, à Bourges et dans les communes voisines : Saint-Doulchard, Marmagne, La Chapelle-Saint-Ursin, Saint-Germain-du-Puy, Plaimpied-Givaudins, Mehun-sur-Yèvre, Saint-Florent-sur-Cher et jusqu'à 30 km autour de Bourges. Dites-moi où se trouve votre maison : je vous réponds sous 24 h et je confirme le déplacement.
 
 ## Des volets à refaire à Trouy ?
 

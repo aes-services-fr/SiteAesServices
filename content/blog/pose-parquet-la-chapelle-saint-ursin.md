@@ -89,7 +89,7 @@ Oui. La Chapelle-Saint-Ursin est dans ma zone d'intervention, comme Bourges et l
 
 ## Pose de sol à La Chapelle-Saint-Ursin, Bourges et dans le Cher
 
-Je pose parquet stratifié et lames clipsables à La Chapelle-Saint-Ursin, à Bourges et dans les communes voisines : Saint-Doulchard, Marmagne, Trouy, Saint-Germain-du-Puy, Plaimpied-Givaudins, Mehun-sur-Yèvre, Saint-Florent-sur-Cher et jusqu'à 30 km autour de Bourges. Dites-moi où se trouve votre logement : je confirme le déplacement et le devis sous 24 h.
+Je pose parquet stratifié et lames clipsables à La Chapelle-Saint-Ursin, à Bourges et dans les communes voisines : Saint-Doulchard, Marmagne, Trouy, Saint-Germain-du-Puy, Plaimpied-Givaudins, Mehun-sur-Yèvre, Saint-Florent-sur-Cher et jusqu'à 30 km autour de Bourges. Dites-moi où se trouve votre logement : je vous réponds sous 24 h et je confirme le déplacement.
 
 ## Un sol à refaire à La Chapelle-Saint-Ursin ?
 

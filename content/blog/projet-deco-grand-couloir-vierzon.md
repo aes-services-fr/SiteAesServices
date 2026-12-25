@@ -75,7 +75,7 @@ Oui. J'interviens à Bourges et à Vierzon, ainsi que dans les communes alentour
 
 ## Peintre à Vierzon et dans le Cher
 
-Je réalise des projets de décoration et de peinture intérieure à Vierzon et autour : Mehun-sur-Yèvre, Foëcy, Méreau, Vignoux-sur-Barangeon, Saint-Hilaire-de-Court, ainsi qu'à Bourges et dans les communes voisines. Dites-moi où se trouve votre logement : je confirme le déplacement et le devis sous 24 h.
+Je réalise des projets de décoration et de peinture intérieure à Vierzon et autour : Mehun-sur-Yèvre, Foëcy, Méreau, Vignoux-sur-Barangeon, Saint-Hilaire-de-Court, ainsi qu'à Bourges et dans les communes voisines. Dites-moi où se trouve votre logement : je vous réponds sous 24 h et je confirme le déplacement.
 
 ## Un projet déco à Vierzon ?
 
