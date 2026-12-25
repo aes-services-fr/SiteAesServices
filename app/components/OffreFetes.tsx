@@ -35,6 +35,7 @@ export function OffreLigne() {
 const CONDITIONS = [
   "Remise de 10 % appliquée sur le total de votre devis.",
   "Devis accepté, signé et acompte versé au plus tard le 31 décembre 2026.",
+  "Devis signé à votre domicile : aucun acompte avant 7 jours, la remise vous reste acquise.",
   "Valable sur les nouveaux devis, à Bourges et 30 km autour.",
   "Non cumulable avec une autre offre ou remise en cours.",
 ];

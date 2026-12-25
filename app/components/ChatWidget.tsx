@@ -28,7 +28,7 @@ const intents: Intent[] = [
     chip: "Tarifs",
     reply: () => ({
       text:
-        "Voici les tarifs de base :\n• Mise en peinture : dès 25 €/m²\n• Ratissage & ponçage : dès 25 €/m²\n• Pose de bandes à placo : dès 10 €/m²\n• Pose de sol : dès 50 €/m²\n• Projet déco complet & peinture extérieure : sur devis\n\nLe plus juste reste un devis gratuit adapté à votre chantier.",
+        "Voici les tarifs de base :\n• Mise en peinture : dès 25 €/m²\n• Ratissage & ponçage : dès 25 €/m²\n• Pose de bandes à placo : dès 10 €/m²\n• Pose de sol : dès 55 € TTC/m²\n• Projet déco complet & peinture extérieure : sur devis\n\nMain d'œuvre, TVA 10 % incluse, hors fournitures. La préparation des murs est en plus de la peinture.\n\nLe plus juste reste un devis gratuit adapté à votre chantier.",
       actions: [{ kind: "devis" }, { kind: "tel" }],
     }),
   },

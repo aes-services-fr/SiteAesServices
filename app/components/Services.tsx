@@ -2,7 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import Link from "next/link";
-import { chantierVideos, services } from "../lib/site";
+import { chantierVideos, services, PRIX_NOTE, PRIX_NOTE_PEINTURE } from "../lib/site";
 import { pageSlugByService } from "../lib/pages-locales";
 import { asset } from "../lib/asset";
 import { trackEvent } from "../lib/analytics";
@@ -85,6 +85,9 @@ export function Services() {
             );
           })}
         </ul>
+        <p className="mx-auto mt-10 max-w-3xl text-center text-base leading-snug text-ink-soft">
+          {PRIX_NOTE_PEINTURE} {PRIX_NOTE}
+        </p>
 
         <div className="mt-16 text-center sm:mt-24">
           <p className="sous-titre text-balance font-bold text-ink">Un projet en tête ? Recevez votre devis gratuit.</p>

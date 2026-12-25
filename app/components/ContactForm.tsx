@@ -398,7 +398,7 @@ export function ContactForm({ travaux: coche }: { travaux?: Travaux } = {}) {
       <p className="text-base leading-snug text-ink-soft">
         Gratuit et sans engagement. Je vous recontacte sous 24&nbsp;h. Les champs marqués d&apos;un * sont
         obligatoires.{" "}
-        <a href={asset("/mentions-legales/#donnees-personnelles")} className="underline underline-offset-4 hover:text-ink">
+        <a href={asset("/politique-de-confidentialite/")} className="underline underline-offset-4 hover:text-ink">
           Ce que je fais de vos données
         </a>
       </p>

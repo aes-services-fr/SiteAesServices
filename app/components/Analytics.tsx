@@ -4,7 +4,9 @@ import { useCallback, useEffect, useState } from "react";
 import Link from "next/link";
 import {
   CONSENT_KEY,
+  CONSENT_JOURS,
   GA_ID,
+  couperMesure,
   getStoredConsent,
   setStoredConsent,
   type ConsentValue,
@@ -13,6 +15,7 @@ import {
 // Loads gtag.js once, after consent is granted.
 function loadGtag() {
   if (!GA_ID) return;
+  (window as unknown as Record<string, boolean>)[`ga-disable-${GA_ID}`] = false;
   if (document.getElementById("ga-src")) return;
   const s = document.createElement("script");
   s.id = "ga-src";
@@ -26,7 +29,7 @@ function loadGtag() {
     window.dataLayer!.push(arguments);
   };
   window.gtag("js", new Date());
-  window.gtag("config", GA_ID, { anonymize_ip: true });
+  window.gtag("config", GA_ID, { anonymize_ip: true, cookie_expires: CONSENT_JOURS * 86_400 });
 }
 
 // Custom event other components can dispatch to reopen the cookie banner.
@@ -62,6 +65,7 @@ export function Analytics() {
     setConsent(value);
     setVisible(false);
     if (value === "granted") loadGtag();
+    else couperMesure();
   }, []);
 
   // No GA id configured → analytics is disabled entirely, render nothing.
@@ -77,7 +81,7 @@ export function Analytics() {
       <p className="text-base leading-snug text-ink">
         Cookies de mesure d&apos;audience (Google Analytics).{" "}
         <Link
-          href="/mentions-legales/#cookies"
+          href="/politique-de-confidentialite/#cookies"
           className="font-semibold text-accent underline-offset-4 hover:underline"
         >
           En savoir plus
