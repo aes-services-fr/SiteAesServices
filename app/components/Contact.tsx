@@ -2,7 +2,6 @@ import type { ReactNode } from "react";
 import { site } from "../lib/site";
 import { ContactForm, type Travaux } from "./ContactForm";
 import { GoogleRating } from "./GoogleRating";
-import { Photo } from "./Photo";
 import { TrackedPhoneLink } from "./TrackedPhoneLink";
 import { ClockIcon, MailIcon, MapPinIcon, PhoneIcon, WhatsAppIcon } from "./icons";
 
@@ -54,41 +53,14 @@ export function Contact({ travaux }: { travaux?: Travaux } = {}) {
         </div>
 
         <div className="mt-10 grid gap-4 sm:mt-16 sm:gap-6 lg:grid-cols-[1.35fr_1fr]">
-          <div id="formulaire-devis" className="rounded-3xl bg-white p-5 sm:rounded-[2rem] sm:p-10">
+          <div id="formulaire-devis" className="flex flex-col rounded-3xl bg-white p-5 sm:rounded-[2rem] sm:p-10">
             <h3 className="mb-6 text-2xl font-bold text-ink">Demandez votre devis gratuit</h3>
             <ContactForm travaux={travaux} />
-            <div className="mt-8 border-t border-line pt-6">
-              <h4 className="text-xl font-bold text-ink">Et ensuite&nbsp;?</h4>
-              <ol className="mt-4 space-y-3">
-                {SUITE.map((texte, i) => (
-                  <li key={texte} className="flex items-center gap-3 text-lg leading-snug text-ink">
-                    <span
-                      aria-hidden
-                      className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-accent text-base font-bold text-white"
-                    >
-                      {i + 1}
-                    </span>
-                    <span>{texte}</span>
-                  </li>
-                ))}
-              </ol>
-            </div>
           </div>
 
-          <div className="fond-vert flex flex-col overflow-hidden rounded-3xl sm:rounded-[2rem]">
-            {/* Sur ordinateur, la photo occupe la hauteur restante : les coordonnées restent groupées. */}
-            <div className="relative order-1 hidden min-h-56 flex-1 lg:block">
-              <Photo
-                src="/images/hero-travail.jpg"
-                sizes="490px"
-                ratio={4 / 3}
-                alt=""
-                loading="lazy"
-                className="absolute inset-0 h-full w-full object-cover object-[50%_38%]"
-              />
-            </div>
+          <div className="fond-vert flex flex-col justify-center overflow-hidden rounded-3xl sm:rounded-[2rem]">
             <div className="p-4 pt-7 sm:p-8">
-              <div className="px-2 sm:px-0">
+              <div className="flex flex-col items-center text-center">
                 <h3 className="text-2xl font-bold text-ink sm:text-3xl">Parlons de votre projet</h3>
                 <GoogleRating className="min-h-11" />
               </div>
@@ -105,7 +77,7 @@ export function Contact({ travaux }: { travaux?: Travaux } = {}) {
                   <Joindre Icone={MailIcon} rond="orange" label="M'écrire un email" valeur={site.email} />
                 </a>
               </div>
-              <ul className="mt-5 space-y-2.5 px-2 text-lg leading-snug text-ink sm:px-0">
+              <ul className="mt-5 flex flex-col space-y-2.5 px-2 text-lg sm:items-center sm:px-0 leading-snug text-ink">
                 <li className="flex gap-3">
                   <MapPinIcon aria-hidden className="mt-0.5 shrink-0 text-xl text-cta" />
                   <span>
@@ -117,6 +89,22 @@ export function Contact({ travaux }: { travaux?: Travaux } = {}) {
                   <span>{site.hours.display}</span>
                 </li>
               </ul>
+              <div className="mt-6 border-t border-line pt-6">
+                <h3 className="text-center text-2xl font-bold text-ink">Et ensuite&nbsp;?</h3>
+                <ol className="mt-4 space-y-3">
+                  {SUITE.map((texte, i) => (
+                    <li key={texte} className="flex items-center gap-3 text-lg leading-snug text-ink">
+                      <span
+                        aria-hidden
+                        className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-cta text-base font-bold text-noir"
+                      >
+                        {i + 1}
+                      </span>
+                      <span>{texte}</span>
+                    </li>
+                  ))}
+                </ol>
+              </div>
             </div>
           </div>
         </div>
