@@ -35,6 +35,7 @@ const REOPEN_EVENT = "aes:open-cookie-banner";
 export function Analytics() {
   const [consent, setConsent] = useState<ConsentValue | null>(null);
   const [visible, setVisible] = useState(false);
+  const [enHaut, setEnHaut] = useState(true); // tout en haut, la barre du téléphone est masquée
 
   useEffect(() => {
     if (!GA_ID) return;
@@ -48,6 +49,14 @@ export function Analytics() {
     return () => window.removeEventListener(REOPEN_EVENT, onReopen);
   }, []);
 
+  useEffect(() => {
+    if (!visible) return;
+    const onScroll = () => setEnHaut(window.scrollY < 300);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, [visible]);
+
   const choose = useCallback((value: ConsentValue) => {
     setStoredConsent(value);
     setConsent(value);
@@ -60,10 +69,13 @@ export function Analytics() {
   if (!visible) return null;
 
   return (
-    <div className="fixed inset-x-2 bottom-2 z-50 mx-auto max-w-xl rounded-3xl bg-white p-5 shadow-[0_8px_40px_rgba(44,46,48,0.16)] sm:inset-x-auto sm:bottom-4 sm:left-1/2 sm:-translate-x-1/2 sm:p-6 max-lg:bottom-[calc(5rem+env(safe-area-inset-bottom))]">
+    <div
+      className={`fixed inset-x-2 bottom-2 z-50 mx-auto max-w-xl rounded-3xl bg-white p-4 shadow-[0_8px_40px_rgba(44,46,48,0.16)] sm:inset-x-auto sm:bottom-4 sm:left-1/2 sm:-translate-x-1/2 sm:p-6 ${
+        enHaut ? "" : "max-lg:bottom-[calc(5rem+env(safe-area-inset-bottom))]"
+      }`}
+    >
       <p className="text-base leading-snug text-ink">
-        Cookies de mesure d&apos;audience (Google Analytics) pour améliorer le
-        site.{" "}
+        Cookies de mesure d&apos;audience (Google Analytics).{" "}
         <Link
           href="/mentions-legales/#cookies"
           className="font-semibold text-accent underline-offset-4 hover:underline"
@@ -71,7 +83,7 @@ export function Analytics() {
           En savoir plus
         </Link>
       </p>
-      <div className="mt-4 flex gap-2 sm:justify-end">
+      <div className="mt-3 flex gap-2 sm:mt-4 sm:justify-end">
         <button
           type="button"
           onClick={() => choose("denied")}
