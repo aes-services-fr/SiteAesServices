@@ -21,7 +21,6 @@ function Field({ label, value }: { label: string; value: string }) {
 }
 
 export default function MentionsLegales() {
-  const { assurance, mediateur } = site.legal;
   return (
     <>
     <Header home={false} contact="/#contact" />
@@ -48,27 +47,6 @@ export default function MentionsLegales() {
           Directeur de la publication : {site.legalName}.
         </p>
       </section>
-
-      <section className="mt-14 space-y-3 text-lg leading-relaxed">
-        <h2 className="pb-1 text-3xl font-bold text-ink">Assurance professionnelle</h2>
-        <Field label="Garantie" value={assurance.type} />
-        <Field label="Assureur" value={`${assurance.assureur}, ${assurance.adresse}`} />
-        {assurance.zone && <Field label="Zone couverte" value={assurance.zone} />}
-        <p className="text-ink-soft">Mon attestation est disponible sur simple demande.</p>
-      </section>
-
-      {mediateur.nom && (
-        <section className="mt-14 space-y-3 text-lg leading-relaxed">
-          <h2 className="pb-1 text-3xl font-bold text-ink">Médiation de la consommation</h2>
-          <p className="text-ink-soft">
-            En cas de litige, écrivez-moi d&apos;abord. Si nous ne trouvons pas de solution, vous pouvez saisir
-            gratuitement le médiateur dont je dépends.
-          </p>
-          <Field label="Médiateur" value={mediateur.nom} />
-          <Field label="Adresse" value={mediateur.adresse} />
-          <Field label="Site" value={mediateur.site} />
-        </section>
-      )}
 
       <section className="mt-14 space-y-3 text-lg leading-relaxed">
         <h2 className="pb-1 text-3xl font-bold text-ink">Prix et devis</h2>
