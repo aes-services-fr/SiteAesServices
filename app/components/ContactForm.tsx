@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { site } from "../lib/site";
 import { Photo } from "./Photo";
+import { asset } from "../lib/asset";
 import { trackEvent } from "../lib/analytics";
 import { ORIGINE_LIGNE, vientDeGoogleAds } from "../lib/origine";
 import { OFFRE_EVENT, OFFRE_ID, OFFRE_LABEL, hasOffre, setOffre } from "../lib/offre";
@@ -12,6 +13,10 @@ type Status = "idle" | "loading" | "success" | "error";
 // Travaux à cocher : le client n'a plus à tout écrire.
 const TRAVAUX = ["Peinture", "Ratissage", "Bandes à placo", "Pose de sol", "Projet déco", "Extérieur"] as const;
 export type Travaux = (typeof TRAVAUX)[number];
+
+// Ajoutée au message quand le client coche la case : elle arrive avec sa demande, dans le mail et dans
+// le tableau des prospects. La date de la demande sert de preuve de son accord.
+const NEWSLETTER_LIGNE = "Newsletter : OUI, le client a coché la case d'inscription";
 
 // Un message par champ : dit quoi corriger, affiché juste sous le champ concerné.
 const FIELDS = ["firstname", "lastname", "phone", "email", "message"] as const;
@@ -47,6 +52,7 @@ export function ContactForm({ travaux: coche }: { travaux?: Travaux } = {}) {
   const [status, setStatus] = useState<Status>("idle");
   const [offre, setOffreState] = useState(false);
   const [errors, setErrors] = useState<Errors>({});
+  const [inscrit, setInscrit] = useState(false);
   const formRef = useRef<HTMLFormElement>(null);
   const doneRef = useRef<HTMLDivElement>(null);
 
@@ -116,10 +122,12 @@ export function ContactForm({ travaux: coche }: { travaux?: Travaux } = {}) {
     const name = `${firstname} ${lastname}`.trim();
     const phone = String(data.get("phone") || "");
     const email = String(data.get("email") || "");
+    const newsletter = data.get("newsletter") === "oui";
     const rawMessage = [
       travaux.length ? `Travaux : ${travaux.join(", ")}` : "",
       precisions,
       vientDeGoogleAds() ? ORIGINE_LIGNE : "",
+      newsletter ? NEWSLETTER_LIGNE : "",
     ]
       .filter(Boolean)
       .join("\n");
@@ -182,6 +190,7 @@ export function ContactForm({ travaux: coche }: { travaux?: Travaux } = {}) {
       // Make d'abord : il enregistre la demande, me prévient et confirme au client.
       // Web3Forms ne sert que de secours, pour ne pas recevoir chaque demande deux fois.
       const recue = (await envoyerMake()) || (await envoyerWeb3Forms());
+      setInscrit(newsletter);
       setStatus(recue ? "success" : "error");
       if (recue) {
         // Comptée seulement une fois la demande vraiment partie.
@@ -257,6 +266,11 @@ export function ContactForm({ travaux: coche }: { travaux?: Travaux } = {}) {
               site.email +
               "."}
         </p>
+        {inscrit && (
+          <p className="max-w-sm text-base leading-snug text-ink-soft">
+            Votre inscription à la newsletter est bien notée.
+          </p>
+        )}
       </div>
     );
   }
@@ -350,6 +364,24 @@ export function ContactForm({ travaux: coche }: { travaux?: Travaux } = {}) {
           placeholder="Pièces, surface, délai souhaité…"
         />
       </label>
+      {/* Jamais cochée d'avance : l'accord doit venir du client. */}
+      <label className="flex cursor-pointer items-start gap-4 rounded-2xl bg-bg p-4 sm:p-5">
+        <input
+          type="checkbox"
+          name="newsletter"
+          value="oui"
+          aria-describedby="newsletter-aide"
+          className="mt-0.5 h-6 w-6 shrink-0 cursor-pointer accent-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+        />
+        <span>
+          <span className="block text-base font-semibold leading-snug text-ink">
+            Je veux recevoir par mail les conseils et les offres d&apos;AES&nbsp;SERVICES.
+          </span>
+          <span id="newsletter-aide" className="mt-1 block text-base leading-snug text-ink-soft">
+            Facultatif. Un mail par mois, désinscription à tout moment.
+          </span>
+        </span>
+      </label>
       <button
         type="submit"
         disabled={status === "loading"}
@@ -365,7 +397,10 @@ export function ContactForm({ travaux: coche }: { travaux?: Travaux } = {}) {
       )}
       <p className="text-base leading-snug text-ink-soft">
         Gratuit et sans engagement. Je vous recontacte sous 24&nbsp;h. Les champs marqués d&apos;un * sont
-        obligatoires.
+        obligatoires.{" "}
+        <a href={asset("/mentions-legales/#donnees-personnelles")} className="underline underline-offset-4 hover:text-ink">
+          Ce que je fais de vos données
+        </a>
       </p>
     </form>
   );
