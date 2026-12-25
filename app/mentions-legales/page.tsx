@@ -65,6 +65,29 @@ export default function MentionsLegales() {
         </p>
       </section>
 
+      <section id="donnees-personnelles" className="mt-14 scroll-mt-24 space-y-3 text-lg leading-relaxed">
+        <h2 className="pb-1 text-3xl font-bold text-ink">Données personnelles</h2>
+        <p className="text-ink-soft">
+          Quand vous demandez un devis, je reçois votre nom, votre téléphone, votre email et la description de
+          votre projet. Je m&apos;en sers pour vous répondre, fixer une visite et établir votre devis.
+        </p>
+        <p className="text-ink-soft">
+          Si vous cochez la case de la newsletter, et seulement dans ce cas, j&apos;utilise votre email pour vous
+          envoyer mes conseils et mes offres, une fois par mois. Vous pouvez vous désinscrire à tout moment avec le
+          lien présent dans chaque mail, sans conséquence sur votre devis.
+        </p>
+        <p className="text-ink-soft">
+          Responsable : Sébastien Joaquim, AES SERVICES. Vos données passent par les outils que j&apos;utilise : Make
+          et Web3Forms pour le formulaire, Google pour le suivi des demandes, Brevo pour la newsletter. Certains
+          peuvent les traiter hors de l&apos;Union européenne. Je les garde trois ans après notre dernier contact,
+          sauf les devis et factures que la loi m&apos;oblige à garder plus longtemps.
+        </p>
+        <p className="text-ink-soft">
+          Vous pouvez demander à consulter, corriger ou supprimer vos données en écrivant à {site.email}. Vous pouvez
+          aussi adresser une réclamation à la CNIL (cnil.fr).
+        </p>
+      </section>
+
       {GA_ID && (
         <section id="cookies" className="mt-14 scroll-mt-24 space-y-3 text-lg leading-relaxed">
           <h2 className="pb-1 text-3xl font-bold text-ink">Cookies</h2>
