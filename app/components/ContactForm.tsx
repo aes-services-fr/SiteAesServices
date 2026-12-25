@@ -252,7 +252,7 @@ export function ContactForm({ travaux: coche }: { travaux?: Travaux } = {}) {
         <p className="mt-2 text-3xl font-bold text-ink">Demande envoyée !</p>
         <p className="max-w-sm text-lg leading-snug text-ink-soft">
           {useApi
-            ? "Merci, j'ai bien reçu votre demande et je vous recontacte sous 24h."
+            ? "Merci, j'ai bien reçu votre demande. Je vous recontacte sous 24 h pour fixer un rendez-vous."
             : "Votre logiciel de messagerie va s'ouvrir. Si rien ne se passe, écrivez-moi à " +
               site.email +
               "."}

@@ -42,7 +42,7 @@ const TRAVAUX_PAR_PRESTATION: Record<string, Travaux> = {
 const AVANTAGES = [
   { title: "Un seul interlocuteur", text: "Le même peintre du devis à la finition." },
   { title: "Chantier propre", text: "Sols et mobilier protégés, nettoyage en fin de chantier." },
-  { title: "Devis sous 24 h", text: "Clair, détaillé, gratuit et sans engagement." },
+  { title: "Réponse sous 24 h", text: "Puis un devis clair, détaillé, gratuit et sans engagement." },
   { title: "Assuré RC Pro", text: "Vous êtes couvert pendant toute l'intervention." },
 ];
 
@@ -291,7 +291,7 @@ export default async function LocalPageRoute({
       ))}
       <Header home={false} />
       <main>
-        <PageHero texte={page.h1} intro={`${page.price === "Sur devis" ? "" : `${page.price}. `}Devis gratuit sous 24\u00a0h, un seul interlocuteur du début à la fin.`}>
+        <PageHero texte={page.h1} intro={`${page.price === "Sur devis" ? "" : `${page.price}. `}Devis gratuit, réponse sous 24\u00a0h. Un seul interlocuteur du début à la fin.`}>
           <Boutons source={`local_${page.slug}`} className="mt-8" />
           <GoogleRating className="mt-3 min-h-11" />
         </PageHero>

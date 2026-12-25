@@ -79,7 +79,7 @@ Non. J'interviens à Bourges et dans les communes situées dans un rayon de 30 k
 
 ## Projet déco à Bourges et dans le Cher
 
-Je réalise des projets de décoration et de mise en couleur à Bourges et dans les communes voisines : Saint-Doulchard, Marmagne, Trouy, La Chapelle-Saint-Ursin, Saint-Germain-du-Puy, Plaimpied-Givaudins, Mehun-sur-Yèvre, Saint-Florent-sur-Cher et jusqu'à 30 km autour de Bourges. Dites-moi où se trouve votre logement : je confirme le déplacement et le devis sous 24 h.
+Je réalise des projets de décoration et de mise en couleur à Bourges et dans les communes voisines : Saint-Doulchard, Marmagne, Trouy, La Chapelle-Saint-Ursin, Saint-Germain-du-Puy, Plaimpied-Givaudins, Mehun-sur-Yèvre, Saint-Florent-sur-Cher et jusqu'à 30 km autour de Bourges. Dites-moi où se trouve votre logement : je vous réponds sous 24 h et je confirme le déplacement.
 
 ## Un projet déco à Bourges ?
 

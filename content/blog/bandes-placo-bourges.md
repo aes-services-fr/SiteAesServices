@@ -84,7 +84,7 @@ Non. J'interviens à Bourges et dans les communes situées dans un rayon de 30 k
 
 ## Bandes à placo à Bourges et dans le Cher
 
-Je traite les joints de placo à Bourges et dans les communes voisines : Saint-Doulchard, Marmagne, Trouy, La Chapelle-Saint-Ursin, Saint-Germain-du-Puy, Plaimpied-Givaudins, Mehun-sur-Yèvre, Saint-Florent-sur-Cher et jusqu'à 30 km autour de Bourges. Dites-moi où se trouve votre chantier : je confirme le déplacement et le devis sous 24 h.
+Je traite les joints de placo à Bourges et dans les communes voisines : Saint-Doulchard, Marmagne, Trouy, La Chapelle-Saint-Ursin, Saint-Germain-du-Puy, Plaimpied-Givaudins, Mehun-sur-Yèvre, Saint-Florent-sur-Cher et jusqu'à 30 km autour de Bourges. Dites-moi où se trouve votre chantier : je vous réponds sous 24 h et je confirme le déplacement.
 
 ## Du placo neuf à Bourges ?
 

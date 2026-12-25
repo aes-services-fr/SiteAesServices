@@ -26,7 +26,7 @@ export const localPages: LocalPage[] = [
     serviceId: "ratissage-poncage",
     title: "Ratissage de murs et plafonds à Bourges",
     description:
-      "Ratissage et ponçage de murs et plafonds à Bourges et 30 km autour : supports lisses avant peinture. À partir de 25 €/m². Devis gratuit sous 24h.",
+      "Ratissage et ponçage de murs et plafonds à Bourges et 30 km autour : supports lisses avant peinture. À partir de 25 €/m². Devis gratuit, réponse sous 24h.",
     h1: "Ratissage de murs et plafonds à Bourges",
     intro: [
       "Le ratissage consiste à appliquer un enduit en une à deux couches sur un mur ou un plafond, puis à le poncer, pour obtenir une surface parfaitement lisse. C'est l'étape qui décide du rendu final : une peinture, même de qualité, ne cache ni les fissures, ni les anciens enduits abîmés, ni les traces de papier peint.",
@@ -89,7 +89,7 @@ export const localPages: LocalPage[] = [
     serviceId: "mise-en-peinture",
     title: "Peinture intérieure à Bourges",
     description:
-      "Travaux de peinture à Bourges : peinture de murs et plafonds, impression et deux couches de finition. À partir de 25 €/m². Devis gratuit sous 24h.",
+      "Travaux de peinture à Bourges : peinture de murs et plafonds, impression et deux couches de finition. À partir de 25 €/m². Devis gratuit, réponse sous 24h.",
     h1: "Peinture intérieure à Bourges et 30 km autour",
     intro: [
       "Une belle peinture intérieure se joue d'abord dans la préparation : impression, révision de l'enduit, deux couches de finition. C'est ce qui rend des murs et des plafonds nets et durables.",
@@ -193,7 +193,7 @@ export const localPages: LocalPage[] = [
     serviceId: "peinture-exterieure",
     title: "Peinture extérieure à Bourges : volets, portes, rambardes",
     description:
-      "Peinture extérieure à Bourges et 30 km autour : volets, portes d'entrée, rambardes, clôtures et façades en bon état. Devis gratuit sous 24h.",
+      "Peinture extérieure à Bourges et 30 km autour : volets, portes d'entrée, rambardes, clôtures et façades en bon état. Devis gratuit, réponse sous 24h.",
     h1: "Peinture extérieure à Bourges : volets, portes, rambardes et façades",
     intro: [
       "Volets, porte d'entrée, rambarde, clôture : les éléments extérieurs subissent la pluie, le soleil et le gel. Une peinture qui tient demande un support propre : nettoyage, traitement anti-mousse si besoin, puis une peinture extérieure adaptée.",
@@ -251,7 +251,7 @@ export const localPages: LocalPage[] = [
     serviceId: "decoration-couleur",
     title: "Projet déco complet à Bourges : conseil, planche visuelle et chantier",
     description:
-      "Décoration d'intérieur à Bourges et 30 km autour : conseil déco, planche visuelle et chantier de peinture et mise en couleur, avec un seul interlocuteur. Devis gratuit sous 24h.",
+      "Décoration d'intérieur à Bourges et 30 km : conseil déco, planche visuelle, peinture et mise en couleur, un seul interlocuteur. Devis gratuit, réponse sous 24h.",
     h1: "Projet déco complet à Bourges : du conseil au chantier",
     intro: [
       "Choisir les couleurs, imaginer l'ambiance d'une pièce, puis trouver quelqu'un pour tout réaliser : c'est souvent là que les projets de décoration s'enlisent. Avec le projet déco complet, vous gardez un seul interlocuteur, de l'idée jusqu'aux travaux.",
@@ -308,7 +308,7 @@ export const localPages: LocalPage[] = [
     serviceId: "pose-de-sol",
     title: "Pose de sol à Bourges : parquet stratifié et lames PVC",
     description:
-      "Pose de parquet stratifié et de lames PVC clipsables à Bourges et 30 km autour, en complément de vos travaux de peinture. Devis gratuit sous 24h.",
+      "Pose de parquet stratifié et de lames PVC clipsables à Bourges et 30 km autour, en complément de vos travaux de peinture. Devis gratuit, réponse sous 24h.",
     h1: "Pose de sol à Bourges",
     intro: [
       "Après la peinture, le sol donne le ton final d'une pièce. Je pose parquet stratifié et lames PVC clipsables, pour un résultat net et durable.",

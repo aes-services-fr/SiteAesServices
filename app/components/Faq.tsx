@@ -89,7 +89,7 @@ export function Faq({
           Une autre <span className="text-accent">question ?</span>
         </p>
         <p className="sous-titre mx-auto mt-5 max-w-xl text-ink-soft">
-          Appelez-moi ou demandez votre devis gratuit : je vous réponds rapidement.
+          Appelez-moi ou demandez votre devis gratuit : je vous réponds sous 24&nbsp;h.
         </p>
         <Boutons source="faq" className="mt-8" />
       </section>

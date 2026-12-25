@@ -50,7 +50,7 @@ export function OffreFetes() {
         </h2>
         <p className="sous-titre mx-auto mt-6 max-w-2xl text-ink-soft">
           Profitez des fêtes pour lancer votre projet : peinture intérieure, ratissage, bandes à
-          placo, pose de sol ou déco complète. Devis gratuit sous 24&nbsp;h.
+          placo, pose de sol ou déco complète. Devis gratuit, réponse sous 24&nbsp;h.
         </p>
         <div className="mt-8 flex flex-col items-center justify-center gap-2 sm:flex-row sm:gap-5">
           <BookingButton source="offre_fetes" action="form" className="!px-5 !py-4 sm:!px-8 sm:!text-lg" onClick={() => setOffre(true)}>
