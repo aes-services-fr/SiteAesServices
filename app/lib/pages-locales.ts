@@ -63,10 +63,10 @@ export const localPages: LocalPage[] = [
       caption: "Ratissage d'un mur à Bourges",
     },
     heroPhoto2: {
-      src: "/videos/ratissage-piece.jpg",
-      alt: "Sébastien ratisse un mur à la lisseuse : passe d'enduit en cours, travaux de peinture à Bourges",
+      src: "/images/realisations/IMG_7587.jpeg",
+      alt: "Chambre à La Chapelle-Saint-Ursin aux murs blancs après ratissage et mise en peinture, parquet foncé",
     },
-    photos: ["IMG_2068", "IMG_7587", "IMG_7775", "52438BFC", "A2439E8A", "18729B2F"],
+    photos: ["IMG_2068", "IMG_7587", "IMG_7775", "52438BFC", "90D8208C", "couloir-mur-bleu-carrelage"],
     beforeAfter: ["041D4FBB", "818087FC", "5EAED12A", "AF7DE31D", "324F4D3B", "90D8208C"],
     reviewAuthors: ["Laure", "Lilou", "Frédérique"],
     faqs: [
@@ -220,7 +220,7 @@ export const localPages: LocalPage[] = [
       },
     ],
     price: "Sur devis",
-    photos: ["r22.jpg", "AFAE382C", "6EC6D516"],
+    photos: ["r22.jpg", "6B186399"],
     beforeAfter: ["r22.jpg", "6B186399"],
     reviewAuthors: ["Frédérique", "Caroline", "Laure"],
     faqs: [
