@@ -244,7 +244,7 @@ export function ContactForm({ travaux: coche }: { travaux?: Travaux } = {}) {
         ref={doneRef}
         tabIndex={-1}
         role="status"
-        className="flex h-full scroll-mt-40 flex-col items-center justify-center gap-3 py-8 text-center outline-none"
+        className="flex flex-1 scroll-mt-40 flex-col items-center justify-center gap-3 py-8 text-center outline-none"
       >
         <span className="flex h-16 w-16 items-center justify-center rounded-full bg-accent text-3xl text-white">
           ✓
@@ -252,7 +252,7 @@ export function ContactForm({ travaux: coche }: { travaux?: Travaux } = {}) {
         <p className="mt-2 text-3xl font-bold text-ink">Demande envoyée !</p>
         <p className="max-w-sm text-lg leading-snug text-ink-soft">
           {useApi
-            ? "Merci, j'ai bien reçu votre demande. Je vous recontacte sous 24 h pour fixer un rendez-vous."
+            ? "Merci, j'ai bien reçu votre demande. Je vous recontacte sous 24 h pour fixer une visite."
             : "Votre logiciel de messagerie va s'ouvrir. Si rien ne se passe, écrivez-moi à " +
               site.email +
               "."}
