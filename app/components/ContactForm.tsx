@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { site } from "../lib/site";
 import { Photo } from "./Photo";
 import { trackEvent } from "../lib/analytics";
+import { ORIGINE_LIGNE, vientDeGoogleAds } from "../lib/origine";
 import { OFFRE_EVENT, OFFRE_ID, OFFRE_LABEL, hasOffre, setOffre } from "../lib/offre";
 
 type Status = "idle" | "loading" | "success" | "error";
@@ -115,7 +116,11 @@ export function ContactForm({ travaux: coche }: { travaux?: Travaux } = {}) {
     const name = `${firstname} ${lastname}`.trim();
     const phone = String(data.get("phone") || "");
     const email = String(data.get("email") || "");
-    const rawMessage = [travaux.length ? `Travaux : ${travaux.join(", ")}` : "", precisions]
+    const rawMessage = [
+      travaux.length ? `Travaux : ${travaux.join(", ")}` : "",
+      precisions,
+      vientDeGoogleAds() ? ORIGINE_LIGNE : "",
+    ]
       .filter(Boolean)
       .join("\n");
     const message = offre ? `[${OFFRE_LABEL}, via le bouton de l'offre]\n${rawMessage}` : rawMessage;
@@ -174,12 +179,13 @@ export function ContactForm({ travaux: coche }: { travaux?: Travaux } = {}) {
       e.preventDefault();
       if (data.get("botcheck")) return; // honeypot
       setStatus("loading");
-      trackEvent("quote_submit", offre ? { source: "contact_form", offre: OFFRE_ID } : { source: "contact_form" });
       // Make d'abord : il enregistre la demande, me prévient et confirme au client.
       // Web3Forms ne sert que de secours, pour ne pas recevoir chaque demande deux fois.
       const recue = (await envoyerMake()) || (await envoyerWeb3Forms());
       setStatus(recue ? "success" : "error");
       if (recue) {
+        // Comptée seulement une fois la demande vraiment partie.
+        trackEvent("quote_submit", offre ? { source: "contact_form", offre: OFFRE_ID } : { source: "contact_form" });
         form.reset();
         setOffre(false);
       }
