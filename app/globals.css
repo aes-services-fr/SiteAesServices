@@ -170,6 +170,19 @@ h1, h2, h3, h4 {
   animation: apparait 0.45s ease-out;
 }
 
+/* Fenêtre d'inscription : tant que le choix des cookies n'est pas fait, elle laisse sa place au bandeau du bas. */
+.voile {
+  animation: voile 0.25s ease-out;
+}
+body:has([data-bandeau-cookies]) .voile {
+  padding-bottom: 10.5rem;
+}
+@keyframes voile {
+  from {
+    opacity: 0;
+  }
+}
+
 /* Chat "is typing" indicator: three gently bouncing dots. */
 .typing-dot {
   width: 6px;

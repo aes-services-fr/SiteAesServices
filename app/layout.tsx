@@ -4,6 +4,7 @@ import { site } from "./lib/site";
 import { asset } from "./lib/asset";
 import { baseUrl } from "./lib/seo";
 import { Analytics } from "./components/Analytics";
+import { FenetreNewsletter } from "./components/FenetreNewsletter";
 import { OrigineVisite } from "./components/OrigineVisite";
 import { ScrollProgress } from "./components/ScrollProgress";
 
@@ -74,6 +75,7 @@ export default function RootLayout({
         {children}
         <Analytics />
         <OrigineVisite />
+        <FenetreNewsletter />
       </body>
     </html>
   );
