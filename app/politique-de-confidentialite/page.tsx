@@ -43,7 +43,7 @@ const USAGES = [
   {
     titre: "La newsletter",
     donnees: "Prénom, nom, email, et si vous ouvrez les mails ou cliquez sur leurs liens.",
-    droit: "Votre accord, donné en cochant la case ou en me répondant oui.",
+    droit: "Votre accord, donné en cochant la case, en vous inscrivant dans la fenêtre du site ou en me répondant oui.",
     duree: "Jusqu'à votre désinscription, avec le lien présent dans chaque mail.",
   },
   {
@@ -127,6 +127,11 @@ export default function PolitiqueDeConfidentialite() {
               Le site garde aussi dans votre navigateur, le temps de la visite, votre estimation et l&apos;offre choisie.
               Ces informations ne servent qu&apos;à remplir le formulaire.
             </p>
+            <p>
+              Si vous fermez la fenêtre d&apos;inscription à la newsletter, il s&apos;en souvient 30 jours pour ne pas vous la
+              remontrer. Si vous vous inscrivez, il garde la date d&apos;inscription, pour rappeler votre remise dans la
+              demande de devis.
+            </p>
           </Partie>
 
           <Partie titre="Vos droits">
@@ -139,7 +144,7 @@ export default function PolitiqueDeConfidentialite() {
               Écrivez-moi à {site.email} : je vous réponds sous un mois au plus tard. Si ma réponse ne vous convient pas,
               vous pouvez vous adresser à la CNIL, sur cnil.fr.
             </p>
-            <p className="text-base">Dernière mise à jour : 25 décembre 2026.</p>
+            <p className="text-base">Dernière mise à jour : 30 décembre 2026.</p>
           </Partie>
         </div>
       </main>
