@@ -164,7 +164,8 @@ export const site = {
   // À générer gratuitement sur https://web3forms.com (reçu par email).
   formAccessKey: "b3ab4d53-8446-45d7-8aa3-936a81b38ece",
   // Webhook Make : reçoit chaque demande de devis en premier (tableur, mail qui me prévient,
-  // confirmation au client).
+  // confirmation au client). Reçoit aussi les inscriptions à la newsletter, repérées par
+  // « formulaire=newsletter », que Make range à part.
   formWebhookUrl: "https://hook.eu2.make.com/e7bixse3fq5vwl6ngu0mm2st4ydhpm9c",
 
   // --- Analytics -------------------------------------------------------------

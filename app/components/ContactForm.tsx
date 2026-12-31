@@ -6,6 +6,7 @@ import { Photo } from "./Photo";
 import { asset } from "../lib/asset";
 import { trackEvent } from "../lib/analytics";
 import { ORIGINE_LIGNE, vientDeGoogleAds } from "../lib/origine";
+import { NEWSLETTER_EVENT, demandeEnvoyee, remiseNewsletter } from "../lib/newsletter";
 import { OFFRE_EVENT, OFFRE_ID, OFFRE_LABEL, hasOffre, setOffre } from "../lib/offre";
 
 type Status = "idle" | "loading" | "success" | "error";
@@ -51,6 +52,7 @@ export function ContactForm({ travaux: coche }: { travaux?: Travaux } = {}) {
   const travauxRef = useRef<HTMLFieldSetElement>(null);
   const [status, setStatus] = useState<Status>("idle");
   const [offre, setOffreState] = useState(false);
+  const [remise, setRemise] = useState<string | null>(null); // date d'inscription par la fenêtre, si les 5 % restent à utiliser
   const [errors, setErrors] = useState<Errors>({});
   const [inscrit, setInscrit] = useState(false);
   const formRef = useRef<HTMLFormElement>(null);
@@ -72,6 +74,14 @@ export function ContactForm({ travaux: coche }: { travaux?: Travaux } = {}) {
       window.removeEventListener(OFFRE_EVENT, sync);
       clearInterval(t);
     };
+  }, []);
+
+  // Remise de 5 % gagnée en s'inscrivant à la newsletter par la fenêtre.
+  useEffect(() => {
+    const sync = () => setRemise(remiseNewsletter());
+    sync();
+    window.addEventListener(NEWSLETTER_EVENT, sync);
+    return () => window.removeEventListener(NEWSLETTER_EVENT, sync);
   }, []);
 
   // Pré-remplit le message avec l'estimation faite sur /estimation-devis/.
@@ -128,6 +138,7 @@ export function ContactForm({ travaux: coche }: { travaux?: Travaux } = {}) {
       precisions,
       vientDeGoogleAds() ? ORIGINE_LIGNE : "",
       newsletter ? NEWSLETTER_LIGNE : "",
+      remise && !offre ? `REMISE NEWSLETTER -5 % : inscrit par la fenêtre du site le ${remise}` : "",
     ]
       .filter(Boolean)
       .join("\n");
@@ -197,6 +208,7 @@ export function ContactForm({ travaux: coche }: { travaux?: Travaux } = {}) {
         trackEvent("quote_submit", offre ? { source: "contact_form", offre: OFFRE_ID } : { source: "contact_form" });
         form.reset();
         setOffre(false);
+        demandeEnvoyee(newsletter);
       }
       return;
     }
@@ -297,6 +309,11 @@ export function ContactForm({ travaux: coche }: { travaux?: Travaux } = {}) {
             Retirer
           </button>
         </div>
+      )}
+      {remise && !offre && (
+        <p className="rounded-2xl bg-accent px-5 py-3.5 text-base font-semibold text-white">
+          Votre inscription à la newsletter : -5&nbsp;% sur votre devis
+        </p>
       )}
       <div className="flex items-center gap-4">
         <Photo
