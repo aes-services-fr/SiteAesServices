@@ -2,7 +2,7 @@ import Link from "next/link";
 import { site } from "../lib/site";
 import { localPages } from "../lib/pages-locales";
 import { Photo } from "./Photo";
-import { ClockIcon, PhoneIcon, MailIcon, MapPinIcon, InstagramIcon, FacebookIcon, TikTokIcon, LinkedInIcon } from "./icons";
+import { ClockIcon, PhoneIcon, MailIcon, MapPinIcon, InstagramIcon, FacebookIcon, TikTokIcon, YouTubeIcon, LinkedInIcon } from "./icons";
 import { brand } from "../lib/brand";
 import { ManageCookiesButton } from "./Analytics";
 import { TrackedPhoneLink } from "./TrackedPhoneLink";
@@ -11,6 +11,7 @@ const socials = [
   { label: "Instagram", href: site.social.instagram, Icon: InstagramIcon, bg: brand.instagram.button, shadow: "none" },
   { label: "Facebook", href: site.social.facebook, Icon: FacebookIcon, bg: "#0f66d8", shadow: "none" },
   { label: "TikTok", href: site.social.tiktok, Icon: TikTokIcon, bg: brand.tiktok.button, shadow: "-2px -2px 0 #25f4ee, 2px 2px 0 #fe2c55" },
+  { label: "YouTube", href: site.social.youtube, Icon: YouTubeIcon, bg: "#cc0000", shadow: "none" },
   { label: "LinkedIn", href: site.social.linkedin, Icon: LinkedInIcon, bg: brand.linkedin.button, shadow: "none" },
 ];
 
