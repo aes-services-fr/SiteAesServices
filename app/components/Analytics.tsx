@@ -74,7 +74,8 @@ export function Analytics() {
 
   return (
     <div
-      className={`fixed inset-x-2 bottom-2 z-50 mx-auto max-w-xl rounded-3xl bg-white p-4 shadow-[0_8px_40px_rgba(44,46,48,0.16)] sm:inset-x-auto sm:bottom-4 sm:left-1/2 sm:-translate-x-1/2 sm:p-6 ${
+      data-bandeau-cookies
+      className={`fixed inset-x-2 bottom-2 z-[56] mx-auto max-w-xl rounded-3xl bg-white p-4 shadow-[0_8px_40px_rgba(44,46,48,0.16)] sm:inset-x-auto sm:bottom-4 sm:left-1/2 sm:-translate-x-1/2 sm:p-6 ${
         enHaut ? "" : "max-lg:bottom-[calc(5rem+env(safe-area-inset-bottom))]"
       }`}
     >
